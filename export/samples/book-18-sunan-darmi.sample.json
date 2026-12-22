@@ -1,0 +1,2250 @@
+[
+  {
+    "id": "sunan-darmi:1",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ مَا كَانَ عَلَيْهِ النَّاسُ قَبْلَ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْجَهْلِ وَالضَّلَالَةِ",
+      "title_ur": "نبی کریم صلی اللہ علیہ وسلم کی بعثت سے پہلے لوگ جس جہالت و گمراہی میں مبتلا تھے اس کا بیان",
+      "title_en": "Chapter: The State of Ignorance and Misguidance Before the Prophet's Mission"
+    },
+    "hadith_number": "1",
+    "numbering": {
+      "scheme": "default",
+      "number": 1,
+      "suffix": null,
+      "raw": "حدیث نمبر: 1"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، عَنْ سُفْيَانَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي وَائِلٍ، عَنْ عَبْدِ اللَّهِ رَضِيَ اللهُ عَنْهُ، قَالَ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ صَلَّي اللَّهُ عَلَيْهِ وَسَلَّمَ: أَيُؤَاخَذُ الرَّجُلُ بِمَا عَمِلَ فِي الْجَاهِلِيَّةِ؟، قَالَ: \"مَنْ أَحْسَنَ فِي الْإِسْلَامِ لَمْ يُؤَاخَذْ بِمَا كَانَ عَمِلَ فِي الْجَاهِلِيَّةِ، وَمَنْ أَسَاءَ فِي الْإِسْلَامِ، أُخِذَ بِالْأَوَّلِ وَالْآخِرِ\".",
+      "plain": "حدثنا محمد بن يوسف، عن سفيان، عن الاعمش، عن ابي وائل، عن عبد الله رضي الله عنه، قال: قال رجل: يا رسول الله صلي الله عليه وسلم: ايؤاخذ الرجل بما عمل في الجاهلية؟، قال: \"من احسن في الإسلام لم يؤاخذ بما كان عمل في الجاهلية، ومن اساء في الإسلام، اخذ بالاول والآخر\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6006,
+        "name_ar": "مُحَمَّدُ بْنُ يُوسُفَ"
+      },
+      {
+        "rawy_id": 2472,
+        "name_ar": "سُفْيَانَ"
+      },
+      {
+        "rawy_id": 2638,
+        "name_ar": "الْأَعْمَشِ"
+      },
+      {
+        "rawy_id": 2809,
+        "name_ar": "أَبِي وَائِلٍ"
+      },
+      {
+        "rawy_id": 3913,
+        "name_ar": "عَبْدِ اللَّهِ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Abdullah bin Mas'ud (may Allah be pleased with him): A man submitted, \"O Messenger of Allah! If a person committed a sin in the time of ignorance (before accepting Islam), will he be held accountable for it?\" The Prophet (peace and blessings be upon him) said: \"Whoever does good deeds after accepting Islam will not be held accountable for the sins of his time of ignorance, but whoever does evil deeds after accepting Islam, he will be held accountable and taken to task for both his earlier and later periods.\""
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "سیدنا عبدالله بن مسعود رضی اللہ عنہ سے مروی ہے، ایک شخص نے عرض کیا: اے اللہ کے رسول! کسی آدمی نے (اسلام لانے سے پہلے زمانہ) جاہلیت میں کوئی گناہ کیا، کیا اس کا مواخذہ کیا جائے گا؟ آپ صلی اللہ علیہ وسلم نے فرمایا: ”جس شخص نے اسلام لانے کے بعد اچھے کام کئے اس کے دور جاہلیت کے گناہوں (پر بھی) گرفت نہیں کی جائے گی اور جس نے اسلام لانے کے بعد (بھی) برے کام کئے اس کا اگلے اور پچھلے ہر دور کا مواخذہ اور گرفت ہو گی۔“ [سنن دارمي/مقدمه/حدیث: 1]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده صحيح والحديث متفق عليه، [مكتبه الشامله نمبر: 1] » یہ حدیث متفق علیہ ہے، دیکھئے: [بخاری 6921] ، [مسلم 318، 319]",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده صحيح والحديث متفق عليه",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 21,
+      "shawahid_count": 1,
+      "takhreej_count": 22,
+      "jadwal_count": 22,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=1&bookid=18",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=1&bookid=18",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=1&bookid=18",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=1",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=1&bookid=18",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 1,
+        "target_book_name": "صحیح بخاری",
+        "target_hadith_number": "6921",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=1&hadith_number=6921",
+        "sahabi_name": "ابْنِ مَسْعُودٍ",
+        "similarity_pct": 94,
+        "grading": "صحيح",
+        "matn_preview": "قَالَ رَجُلٌ : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ ، قَالَ : مَنْ أَحْسَنَ فِي الْإِسْلَامِ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 2,
+        "target_book_name": "صحیح مسلم",
+        "target_hadith_number": "318",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=318",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 69,
+        "grading": "صحيح",
+        "matn_preview": "قَالَ أُنَاسٌ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ قَالَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 2,
+        "target_book_name": "صحیح مسلم",
+        "target_hadith_number": "319",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=319",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 83,
+        "grading": "صحيح",
+        "matn_preview": "قُلْنَا : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ قَالَ : \" مَنْ أَحْسَنَ فِي الإِسْلَامِ ، …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 4,
+        "target_book_name": "سنن ابن ماجہ",
+        "target_hadith_number": "4242",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=4&hadith_number=4242",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 81,
+        "grading": "الألباني: صحيح",
+        "matn_preview": "قُلْنَا : يَا رَسُولَ اللَّهِ , أَنُؤَاخَذُ بِمَا كُنَّا نَعْمَلُ فِي الْجَاهِلِيَّةِ , فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 24,
+        "target_book_name": "مسند احمد",
+        "target_hadith_number": "3604",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=3604",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 69,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قَالَ نَاسٌ : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ بِأَعْمَالِنَا فِي الْجَاهِلِيَّةِ ؟ فَقَالَ : \" مَنْ أَحْسَنَ مِنْكُمْ فِي الْإِسْلَامِ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 24,
+        "target_book_name": "مسند احمد",
+        "target_hadith_number": "3886",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=3886",
+        "sahabi_name": "ابْنِ مَسْعُودٍ",
+        "similarity_pct": 94,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قَالَ رَجُلٌ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : أَيُؤَاخَذُ أَحَدُنَا بِمَا عَمِلَ فِي الْجَاهِلِيَّةِ ؟ قَالَ : \" مَنْ أَحْسَنَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 24,
+        "target_book_name": "مسند احمد",
+        "target_hadith_number": "4103",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=4103",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 83,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قُلْنَا : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ قَالَ : فَقَالَ : \" مَنْ أَحْسَنَ فِي …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 24,
+        "target_book_name": "مسند احمد",
+        "target_hadith_number": "4408",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=4408",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 58,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قُلْنَا : يَا رَسُولَ اللَّهِ ، أَرَأَيْتَ مَا عَمِلْنَا فِي الشِّرْكِ ، نُؤَاخَذُ بِهِ ؟ قَالَ : \" مَنْ أَحْسَنَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 37,
+        "target_book_name": "صحیح ابن حبان",
+        "target_hadith_number": "396",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=37&hadith_number=396",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 94,
+        "grading": "الألباني: صحيح: ق شعيب الأرنؤوط: إسناده صحيح على شرط الشيخين",
+        "matn_preview": "قَالَ رَجُلٌ : يَا رَسُولَ اللَّهِ ، أَيُؤَاخِذُ اللَّهُ أَحَدَنَا بِمَا كَانَ يَعْمَلُ فِي الْجَاهِلِيَّةِ ؟ قَالَ : \" مَنْ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 31,
+        "target_book_name": "اللؤلؤ والمرجان",
+        "target_hadith_number": "75",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=31&hadith_number=75",
+        "sahabi_name": null,
+        "similarity_pct": 94,
+        "grading": "صحیح»",
+        "matn_preview": "75 صحيح حديث ابْنِ مَسْعودٍ رضي الله عنه قَالَ: قَالَ رَجُلٌ يا رَسُولَ اللهِ أَنُؤَاخَذُ بِما عَمِلْنا في الْجاهِلِيَّةِ قَالَ: …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 25,
+        "target_book_name": "مسند الحمیدی",
+        "target_hadith_number": "108",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=25&hadith_number=108",
+        "sahabi_name": "عَبْدِ اللَّهِ",
+        "similarity_pct": 72,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قِيلَ: يَا رَسُولَ اللَّهِ أَنُؤَاخَذُ بِمَا كَانَ مِنَّا فِي الْجَاهِلِيَّةِ؟ فَقَالَ: \" مَنْ أَحْسَنَ مِنْكُمْ لَمْ يُؤَاخَذْ بِمَا عَمِلَ فِي …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "174",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=174",
+        "sahabi_name": "ابن مسعود",
+        "similarity_pct": 89,
+        "grading": "متفق عليه",
+        "matn_preview": "قال رجلٌ: يا رسول الله، أنواخذ بما عملنا في الجاهليّة؟ قال: من أحسن في الإسلام لم يؤاخذ بما عمل في …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "12380",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=12380",
+        "sahabi_name": "ابن مسعود",
+        "similarity_pct": 89,
+        "grading": "متفق عليه",
+        "matn_preview": "قال رجل: يا رسول الله أنؤاخذ بما عملنا فى الجاهلية؟ قال: من أحسن فى الإسلام لم يؤاخذ بما عمل في …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "15149",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=15149",
+        "sahabi_name": "عبد الله بن مسعود",
+        "similarity_pct": 69,
+        "grading": "متفق عليه",
+        "matn_preview": "قال أناس لرسول الله صلى الله عليه وسلم: يا رسول الله، أنُؤاخذ بما عملنا في الجاهلية؟ قال: أما من أحسن …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 42,
+        "target_book_name": "السنن الکبریٰ للبیہقی",
+        "target_hadith_number": "18291",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=18291",
+        "sahabi_name": "أَبُو عَلِيٍّ الْحُسَيْنُ بْنُ مُحَمَّدٍ الرُّوذْبَارِيُّ",
+        "similarity_pct": 94,
+        "grading": "صحيح",
+        "matn_preview": "أنبأ أَبُو عُمَرَ مُحَمَّدُ بْنُ ⦗٢٠٧⦘ عَبْدِ الْوَاحِدِ النَّحْوِيُّ غُلَامُ ثَعْلَبٍ، ثنا بِشْرُ بْنُ مُوسَى الْأَسَدِيُّ، ثنا خَلَّادُ بْنُ يَحْيَى، …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 42,
+        "target_book_name": "السنن الکبریٰ للبیہقی",
+        "target_hadith_number": "18292",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=18292",
+        "sahabi_name": "عَبْدِ اللهِ",
+        "similarity_pct": 94,
+        "grading": "صحيح",
+        "matn_preview": "أَتَى رَجُلٌ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: يَا رَسُولَ اللهِ أَنُؤَاخَذُ بِمَا كُنَّا نَعْمَلُ فِي الْجَاهِلِيَّةِ؟ فَقَالَ: \" …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "339",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=339",
+        "sahabi_name": "جَابِرٍ",
+        "similarity_pct": null,
+        "grading": "إسناده موضوع",
+        "matn_preview": "أَنَّ رَسُولَ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - قَالَ : إِنَّ رَجُلًا قَالَ : يَا رَسُولَ اللَّهِ ، أَنُؤَاخَذُ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 44,
+        "target_book_name": "صحيح الجامع الصغير وزيادته",
+        "target_hadith_number": "5973",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=44&hadith_number=5973",
+        "sahabi_name": null,
+        "similarity_pct": 100,
+        "grading": "الألباني: صحيح",
+        "matn_preview": "«من أحسن في الإسلام لم يؤاخذ بما عمل في الجاهلية ومن أساء في الإسلام أخذ بالأول والآخر»"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "5071",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5071",
+        "sahabi_name": "عَبْدِ اللهِ بْنِ مَسْعُودٍ",
+        "similarity_pct": 78,
+        "grading": null,
+        "matn_preview": "قَالَ رَجُلٌ : يَا رَسُولَ اللهِ ، أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ فَقَالَ : مَنْ أَحْسَنَ فِي الْإِسْلَامِ لَمْ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "5113",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5113",
+        "sahabi_name": "عَبْدِ اللهِ",
+        "similarity_pct": null,
+        "grading": "إسناده صحيح",
+        "matn_preview": "جَاءَ رَجُلٌ إِلَى النَّبِيِّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - ، فَقَالَ : أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ فَقَالَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "5131",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5131",
+        "sahabi_name": "عَبْدِ اللهِ",
+        "similarity_pct": 69,
+        "grading": "إسناده صحيح",
+        "matn_preview": "قَالَ أُنَاسٌ لِرَسُولِ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - : أَنُؤَاخَذُ بِمَا عَمِلْنَا فِي الْجَاهِلِيَّةِ ؟ قَالَ : أَمَّا …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 53,
+        "target_book_name": "شعب الایمان",
+        "target_hadith_number": "23",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=53&hadith_number=23",
+        "sahabi_name": "أَبُو الْعَبَّاسِ مُحَمَّدُ بْنُ يَعْقُوبَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيِّ بْنِ عَفَّانَ الْعَامِرِيُّ ، حَدَّثَنَا ابْنُ نُمَيْرٍ ، عَنِ الْأَعْمَشِ ، وَأَخْبَرَنَا أَبُو عَبْدِ اللَّهِ ، …"
+      },
+      {
+        "relation_types": [
+          "off",
+          "tk"
+        ],
+        "target_book_id": null,
+        "target_book_name": "الطحاوي — شرح مشكل الآثار",
+        "target_hadith_number": "503",
+        "target_url": null,
+        "sahabi_name": null,
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "یہ کتاب ویب سائٹ پر موجود نہیں"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 25,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=1",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3913,
+            "name": "عبد الله بن مسعود",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "من السابقين الأولين ، ومن كبار العلماء من الصحابة ، مناقبه جمة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3913",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2809,
+                "name": "شقيق بن سلمة",
+                "grade": "thiqah",
+                "is_madar": true,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2809",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2638,
+                    "name": "الأعمش",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": true,
+                    "hadith_count": null,
+                    "tooltip": "ثقة حافظ , عارف بالقراءات ورع لكنه يدلس",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2638",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2472,
+                        "name": "سفيان الثوري",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ , فقيه عابد ، إمام حجة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2472",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6006,
+                            "name": "محمد بن يوسف الفريابي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة فاضل ، يقال : أخطأ في شيء من حديث سفيان ، وهو مقدم فيه مع ذلك عندهم على عبد الرزاق",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6006",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "سنن دارمي (1)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=1",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6792,
+                        "name": "وكيع بن الجراح",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ عابد",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6792",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3889,
+                            "name": "أبو بكر ابن أبي شيبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسلم (319)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=319",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "book_ref",
+                            "rawy_id": null,
+                            "name": "مسلم (319)",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=319",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 3955,
+                        "name": "عبد الله بن نمير",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ، صاحب حديث من أهل السنة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3955",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5774,
+                            "name": "محمد بن عبد الله بن نمير",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ فاضل",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5774",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسلم (319)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=319",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 1430,
+                            "name": "الحسن بن علي بن عفان العامري",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1430",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12319,
+                                "name": "محمد بن يعقوب الأصم",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "الإمام المحدث مسند العصر ، رحلة الوقت",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12319",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11776,
+                                    "name": "الحاكم",
+                                    "grade": "saduq",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "إمام صدوق",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11776",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "السنن الكبرى للبيهقي (18292)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=18292",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6792,
+                        "name": "وكيع بن الجراح",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ عابد",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6792",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5774,
+                            "name": "محمد بن عبد الله بن نمير",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ فاضل",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5774",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "ابن ماجه (4242)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=4&hadith_number=4242",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "book_ref",
+                            "rawy_id": null,
+                            "name": "أحمد (4103)",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=4103",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2779,
+                        "name": "شعبة بن الحجاج",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ , متقن",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2779",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5532,
+                            "name": "غندر ربيب شعبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة صحيح الكتاب إلا أن فيه غفلة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5532",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "أحمد (4408)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=4408",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2478,
+                        "name": "سفيان بن عيينة",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ فقيه , إمام حجة إلا أنه تغير حفظه بأخرة , وكان ربما دلس لكن عن الثقات",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2478",
+                        "children": [
+                          {
+                            "type": "book_ref",
+                            "rawy_id": null,
+                            "name": "مسند الحميدي (108)",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=25&hadith_number=108",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 4592,
+                        "name": "علي بن مسهر القرشي",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة له غرائب بعد ما أضر",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4592",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 12795,
+                            "name": "عبد الغفار بن عبد الله بن الزبير الزبيري",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12795",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند أبي يعلى الموصلي (5071)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5071",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 5774,
+                        "name": "محمد بن عبد الله بن نمير",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ فاضل",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5774",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 12319,
+                            "name": "محمد بن يعقوب الأصم",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "الإمام المحدث مسند العصر ، رحلة الوقت",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12319",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 11776,
+                                "name": "الحاكم",
+                                "grade": "saduq",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "إمام صدوق",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11776",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "شعب الإيمان (23)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=53&hadith_number=23",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "book_ref",
+                        "rawy_id": null,
+                        "name": "شعب الإيمان (23)",
+                        "grade": null,
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=53&hadith_number=23",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6361,
+                    "name": "منصور بن المعتمر",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ثبت ، وكان لا يدلس",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6361",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2472,
+                        "name": "سفيان الثوري",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ , فقيه عابد ، إمام حجة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2472",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 1804,
+                            "name": "خلاد بن يحيى الأرحبي",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق ، رمي بالإرجاء ، وهو من كبار شيوخ البخاري",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1804",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 13176,
+                                "name": "بشر بن موسى بن صالح الأسدي",
+                                "grade": "maqbul",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "مقبول",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13176",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11704,
+                                    "name": "أبو علي الروذباري",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11704",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "السنن الكبرى للبيهقي (18291)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=18291",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "البخاري (6921)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=1&hadith_number=6921",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6931,
+                            "name": "يحيى القطان",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة متقن حافظ ، إمام قدوة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6931",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5459,
+                                "name": "محمد بن أبي بكر المقدمي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5459",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند أبي يعلى الموصلي (5113)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5113",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6361,
+                    "name": "منصور بن المعتمر",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": true,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ثبت ، وكان لا يدلس",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6361",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 1132,
+                        "name": "جرير بن عبد الحميد",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة صحيح الكتاب ، قيل : كان في آخر عمره يهم من حفظه",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1132",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 4316,
+                            "name": "عثمان ابن أبي شيبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ شهير ، وله أوهام . وقيل : كان لا يحفظ القرآن",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4316",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسلم (318)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=318",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2102,
+                            "name": "زهير بن حرب",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ثبت",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2102",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند أبي يعلى الموصلي (5131)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=5131",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "book_ref",
+                            "rawy_id": null,
+                            "name": "أحمد (3604)",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=3604",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2472,
+                        "name": "سفيان الثوري",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ , فقيه عابد ، إمام حجة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2472",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3447,
+                            "name": "عبد الرزاق الصنعاني",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ مصنف شهير ، عمي في آخر عمره فتغير ، وكان يتشيع",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3447",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "أحمد (3886)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=24&hadith_number=3886",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5889,
+                            "name": "محمد بن كثير العبدي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ، لم يصب من ضعفه",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5889",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 9426,
+                                "name": "الفضل بن الحباب الجمحي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة عالم",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=9426",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "صحیح ابن حبان (396)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=37&hadith_number=396",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "اللؤلؤ والمرجان (75)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=31&hadith_number=75",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=1",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:2",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ مَا كَانَ عَلَيْهِ النَّاسُ قَبْلَ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْجَهْلِ وَالضَّلَالَةِ",
+      "title_ur": "نبی کریم صلی اللہ علیہ وسلم کی بعثت سے پہلے لوگ جس جہالت و گمراہی میں مبتلا تھے اس کا بیان",
+      "title_en": "Chapter: The State of Ignorance and Misguidance Before the Prophet's Mission"
+    },
+    "hadith_number": "2",
+    "numbering": {
+      "scheme": "default",
+      "number": 2,
+      "suffix": null,
+      "raw": "حدیث نمبر: 2"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا الْوَلِيدُ بْنُ النَّضْرِ الرَّمْلِيُّ، عَنْ مَسَرَّةَ بْنِ مَعْبَدٍ مِنْ بَنِي الْحَارِثِ بْنِ أَبِي الْحَرَامِ مِنْ لَخْمٍ، عَنْ الْوَضِينِ، أَنَّ رَجُلًا أَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: يَا رَسُولَ اللَّهِ، إِنَّا كُنَّا أَهْلَ جَاهِلِيَّةٍ وَعِبَادَةِ أَوْثَانٍ، فَكُنَّا نَقْتُلُ الْأَوْلَادَ، وَكَانَتْ عِنْدِي ابْنَةُ لِي فَلَمَّا أَجَابَتْ، وَكَانَتْ مَسْرُورَةً بِدُعَائِي إِذَا دَعَوْتُهَا، فَدَعَوْتُهَا يَوْمًا، فَاتَّبَعَتْنِي فَمَرَرْتُ حَتَّى أَتَيْتُ بِئْرًا مِنْ أَهْلِي غَيْرَ بَعِيدٍ، فَأَخَذْتُ بِيَدِهَا فَرَدَّيْتُ بِهَا فِي الْبِئْرِ، وَكَانَ آخِرَ عَهْدِي بِهَا أَنْ تَقُولَ: يَا أَبَتَاهُ! يَا أَبَتَاهُ! فَبَكَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَتَّى وَكَفَ دَمْعُ عَيْنَيْهِ، فَقَالَ لَهُ رَجُلٌ مِنْ جُلَسَاءِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَحْزَنْتَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ لَهُ:\"كُفَّ فَإِنَّهُ يَسْأَلُ عَمَّا أَهَمَّهُ\"، ثُمَّ قَالَ لَهُ:\"أَعِدْ عَلَيَّ حَدِيثَكَ\"فَأَعَادَهُ، فَبَكَى حَتَّى وَكَفَ الدَّمْعُ مِنْ عَيْنَيْهِ عَلَى لِحْيَتِهِ، ثُمَّ قَالَ لَهُ: \"إِنَّ اللَّهَ قَدْ وَضَعَ عَنْ الْجَاهِلِيَّةِ مَا عَمِلُوا، فَاسْتَأْنِفْ عَمَلَكَ\".",
+      "plain": "اخبرنا الوليد بن النضر الرملي، عن مسرة بن معبد من بني الحارث بن ابي الحرام من لخم، عن الوضين، ان رجلا اتى النبي صلى الله عليه وسلم، فقال: يا رسول الله، إنا كنا اهل جاهلية وعبادة اوثان، فكنا نقتل الاولاد، وكانت عندي ابنة لي فلما اجابت، وكانت مسرورة بدعائي إذا دعوتها، فدعوتها يوما، فاتبعتني فمررت حتى اتيت بئرا من اهلي غير بعيد، فاخذت بيدها فرديت بها في البئر، وكان آخر عهدي بها ان تقول: يا ابتاه! يا ابتاه! فبكى رسول الله صلى الله عليه وسلم حتى وكف دمع عينيه، فقال له رجل من جلساء رسول الله صلى الله عليه وسلم: احزنت رسول الله صلى الله عليه وسلم، فقال له:\"كف فإنه يسال عما اهمه\"، ثم قال له:\"اعد علي حديثك\"فاعاده، فبكى حتى وكف الدمع من عينيه على لحيته، ثم قال له: \"إن الله قد وضع عن الجاهلية ما عملوا، فاستانف عملك\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 7503,
+        "name_ar": "الْوَلِيدُ بْنُ النَّضْرِ الرَّمْلِيُّ"
+      },
+      {
+        "rawy_id": 6086,
+        "name_ar": "مَسَرَّةَ بْنِ مَعْبَدٍ مِنْ بَنِي الْحَارِثِ بْنِ أَبِي الْحَرَامِ مِنْ لَخْمٍ"
+      },
+      {
+        "rawy_id": 6786,
+        "name_ar": "الْوَضِينِ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Wadin bin Ata Khuzai narrated that a man came to the Messenger of Allah (peace be upon him) and said: O Messenger of Allah! We were in the time of ignorance and used to worship idols and kill our children. I had a daughter; when she began to understand things and became happy at my call, one day I called her, and she started following me. While walking, I came to a well belonging to my relatives, which was nearby. I took her hand and pushed her into the well. She kept crying, \"Father, father,\" and these were her last words. (Hearing this) the eyes of the Messenger of Allah (peace be upon him) filled with tears, and he began to weep. One of the companions sitting with the Messenger of Allah (peace be upon him) said: You have saddened the Messenger of Allah. The Prophet (peace be upon him) said: \"Wait, they have asked about something that is important for them.\" Then he said to him: \"Tell your story again.\" He narrated it again until the Prophet's tears flowed and wetted his blessed beard. Then the Prophet (peace be upon him) said to him: \"Indeed, Allah the Exalted has forgiven the sins of the time of ignorance, so now begin to do good deeds.\""
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "وضین بن عطاء خزاعی نے روایت کیا کہ ایک شخص رسول اللہ صلی اللہ علیہ وسلم کے پاس حاضر ہوا اور عرض کیا: یا رسول اللہ! ہم دور جاہلیت میں تھے اور بتوں کی پوجا کرتے تھے، اولاد کوقتل کر دیا کرتے تھے، میری ایک بیٹی تھی، جب وہ بات سمجھنے لگی اور میری پکار سے خوش ہونے لگی تو ایک دن میں نے اسے بلایا، وہ میرے پیچھے پیچھے چلنے لگی، میں چلتے ہوئے اپنے عزیز کے ایک کنویں کے پاس آیا جو قریب ہی تھا، میں نے اس کا ہاتھ پکڑا اور اسے کنویں میں دھکا دے دیا، وہ ابا جان، ابا جان پکارتی رہی، یہی اس کے آخری کلمات تھے، (یہ سن کر) رسول اللہ صلی اللہ علیہ وسلم کی آنکھیں اشک بار ہو گئیں، آنسو بہنے لگے، رسول اللہ صلی اللہ علیہ وسلم کے ہم نشین حضرات میں سے ایک نے کہا: تم نے اللہ کے رسول کو رنجیدہ کر دیا، آپ صلی اللہ علیہ وسلم نے فرمایا: ”ٹھہرو، انہوں نے وہی چیز معلوم کی ہے جو ان کے لئے اہم ہے“، پھر ان سے کہا: ”اپنا قصہ دوبارہ سناؤ“، انہوں نے پھر کہہ سنایا یہاں تک کہ آپ کے آنسو جاری ہو کر ریش مبارک کو تر کر گئے پھر آپ صلی اللہ علیہ وسلم نے ان کے لئے فرمایا: ”بیشک اللہ تعالی نے دور جاہلیت کے گناہ معاف فرما دیئے ہیں اس لئے اب اچھے کام شروع کر دو۔“ [سنن دارمي/مقدمه/حدیث: 2]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده رجاله ثقات غير أنه مرسل وقد تفرد بروايته الدارمي، [مكتبه الشامله نمبر: 2] » اس حدیث کو امام دارمی کے علاوہ کسی محدث نے روایت نہیں کیا، یہ مرسل ہے اور وضین صدوق سئی الحفظ ہیں لیکن حدیث کا آخری جملہ «إن الله قد وضع...» صحیح ہے۔ والله أعلم۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده رجاله ثقات غير أنه مرسل وقد تفرد بروايته الدارمي",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=2",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:3",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ مَا كَانَ عَلَيْهِ النَّاسُ قَبْلَ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْجَهْلِ وَالضَّلَالَةِ",
+      "title_ur": "نبی کریم صلی اللہ علیہ وسلم کی بعثت سے پہلے لوگ جس جہالت و گمراہی میں مبتلا تھے اس کا بیان",
+      "title_en": "Chapter: The State of Ignorance and Misguidance Before the Prophet's Mission"
+    },
+    "hadith_number": "3",
+    "numbering": {
+      "scheme": "default",
+      "number": 3,
+      "suffix": null,
+      "raw": "حدیث نمبر: 3"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا هَارُونُ بْنُ مُعَاوِيَةَ، عَنْ إِبْرَاهِيمَ بْنِ سُلَيْمَانَ الْمُؤَدِّبِ، عَنْ الْأَعْمَشِ، عَنْ مُجَاهِدٍ، قَالَ: حَدَّثَنِي مَوْلَايَ: \"أَنَّ أَهْلَهُ بَعَثُوا مَعَهُ بِقَدَحٍ فِيهِ زُبْدٌ وَلَبَنٌ إِلَى آلِهَتِهِمْ، قَالَ: فَمَنَعَنِي أَنْ آكُلَ الزُّبْدَ لِمَخَافَتِهَا، قَالَ: فَجَاءَ كَلْبٌ فَأَكَلَ الزُّبْدَ وَشَرِبَ اللَّبَنَ، ثُمَّ بَالَ عَلَى الصَّنَمِ وَهُوَ: أُسَافٌ وَنَائِلَةُ، قَالَ هَارُونُ: كَانَ الرَّجُلُ فِي الْجَاهِلِيَّةِ إِذَا سَافَرَ، حَمَلَ مَعَهُ أَرْبَعَةَ أَحْجَارٍ: ثَلَاثَةً لِقِدْرِهِ وَالرَّابِعَ يَعْبُدُهُ وَيُرَبِّي كَلْبَهُ، وَيَقْتُلُ وَلَدَهُ\".",
+      "plain": "اخبرنا هارون بن معاوية، عن إبراهيم بن سليمان المؤدب، عن الاعمش، عن مجاهد، قال: حدثني مولاي: \"ان اهله بعثوا معه بقدح فيه زبد ولبن إلى آلهتهم، قال: فمنعني ان آكل الزبد لمخافتها، قال: فجاء كلب فاكل الزبد وشرب اللبن، ثم بال على الصنم وهو: اساف ونائلة، قال هارون: كان الرجل في الجاهلية إذا سافر، حمل معه اربعة احجار: ثلاثة لقدره والرابع يعبده ويربي كلبه، ويقتل ولده\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6645,
+        "name_ar": "هَارُونُ بْنُ مُعَاوِيَةَ"
+      },
+      {
+        "rawy_id": 54,
+        "name_ar": "إِبْرَاهِيمَ بْنِ سُلَيْمَانَ الْمُؤَدِّبِ"
+      },
+      {
+        "rawy_id": 2638,
+        "name_ar": "الْأَعْمَشِ"
+      },
+      {
+        "rawy_id": 5410,
+        "name_ar": "مُجَاهِدٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Mujahid that his freed slave, Sa'ib bin Abi Sa'ib, stated that his family gave him a bowl of milk and butter and sent him to their idols. Sa'ib said: The fear of the idols prevented me from eating the butter, but a dog came and licked up the milk and butter, then urinated on the idols Isaf and Na'ilah. The narrator Harun said: In the days of ignorance, the situation was such that when a man set out on a journey, he would take four stones with him from Mecca—three stones to make a stove and the fourth stone for worship. (Their condition was such that) they would raise their dogs but kill their own children."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "مجاہد سے مروی ہے کہ میرے آزاد کردہ غلام سائب بن ابی سائب نے بیان کیا کہ ان کے گھر والوں نے انہیں دودھ و مکھن کا ایک پیالہ دے کر اپنے بتوں کے پاس بھیجا، سائب نے کہا: بتوں کے خوف نے مجھے مکھن کھانے سے باز رکھا، لیکن ایک کتا آیا اور دودھ و مکھن کو چٹ کر گیا، پھر اساف و نائلہ بتوں پر پیشاب بھی کر گیا۔ راوی ہارون نے کہا: دور جاہلیت میں حالت یہ تھی کہ کوئی آدمی سفر پر جاتا تو اپنے ساتھ (مکہ سے) چار پتھر بھی لے جاتا، تین پتھر چولہا بنانے کے لئے اور چوتھا پتھر پوجا کے لئے، (ان کی حالت یہ تھی) وہ اپنے کتے کی تو پرورش کرتے لیکن اپنی اولاد کو مار ڈالتے تھے۔ [سنن دارمي/مقدمه/حدیث: 3]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده حسن، [مكتبه الشامله نمبر: 3] » اس روایت کی تخریج صرف امام دارمی نے کی ہے اور اس کی سند حسن ہے امام احمد نے اسی سے ملتی جلتی روایت ذکر کی ہے جو صحیح ہے، دیکھئے: [المسند 425/2] ۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده حسن",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=3",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:4",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ مَا كَانَ عَلَيْهِ النَّاسُ قَبْلَ مَبْعَثِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْجَهْلِ وَالضَّلَالَةِ",
+      "title_ur": "نبی کریم صلی اللہ علیہ وسلم کی بعثت سے پہلے لوگ جس جہالت و گمراہی میں مبتلا تھے اس کا بیان",
+      "title_en": "Chapter: The State of Ignorance and Misguidance Before the Prophet's Mission"
+    },
+    "hadith_number": "4",
+    "numbering": {
+      "scheme": "default",
+      "number": 4,
+      "suffix": null,
+      "raw": "حدیث نمبر: 4"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، حَدَّثَنَا رَيْحَانُ هُوَ ابْنُ سَعِيدٍ السَّامِيُّ، حَدَّثَنَا عَبَّادٌ هُوَ ابْنُ مَنْصُورٍ، عَنْ أَبِي رَجَاءٍ، قَالَ: \"كُنَّا فِي الْجَاهِلِيَّةِ إِذَا أَصَبْنَا حَجَرًا حَسَنًا، عَبَدْنَاهُ، وَإِنْ لَمْ نُصِبْ حَجَرًا، جَمَعْنَا كُثْبَةً مِنْ رَمْلٍ، ثُمَّ جِئْنَا بِالنَّاقَةِ الصَّفِيِّ فَتَفَاجَّ عَلَيْهَا، فَنَحْلُبُهَا عَلَى الْكُثْبَةِ حَتَّى نَرْوِيَهَا، ثُمَّ نَعْبُدُ تِلْكَ الْكُثْبَةَ مَا أَقَمْنَا بِذَلِكَ الْمَكَانِ\"، قَالَ أَبُو مُحَمَّد الصَّفِيُّ: الْكَثِيرَةُ الْأَلْبَانِ.",
+      "plain": "حدثنا مجاهد بن موسى، حدثنا ريحان هو ابن سعيد السامي، حدثنا عباد هو ابن منصور، عن ابي رجاء، قال: \"كنا في الجاهلية إذا اصبنا حجرا حسنا، عبدناه، وإن لم نصب حجرا، جمعنا كثبة من رمل، ثم جئنا بالناقة الصفي فتفاج عليها، فنحلبها على الكثبة حتى نرويها، ثم نعبد تلك الكثبة ما اقمنا بذلك المكان\"، قال ابو محمد الصفي: الكثيرة الالبان.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 5411,
+        "name_ar": "مُجَاهِدُ بْنُ مُوسَى"
+      },
+      {
+        "rawy_id": 2037,
+        "name_ar": "رَيْحَانُ"
+      },
+      {
+        "rawy_id": 6932,
+        "name_ar": "ابْنُ سَعِيدٍ"
+      },
+      {
+        "rawy_id": 3098,
+        "name_ar": "عَبَّادٌ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Abu Raja that in the days of ignorance, if we found a good stone, we would start worshipping it, and if we did not find a good stone, we would gather some sand, then bring a she-camel with plenty of milk, spread her legs wide, and milk her over the heap of sand until it was well soaked. Then, as long as we stayed at that place, we would worship that heap. Imam Darimi, may Allah have mercy on him, said: «صفي» refers to a she-camel that gives a lot of milk, «فتفاج» means the posture of a she-camel when she spreads her legs to be milked, and for this reason, «فج» refers to a wide road, the plural of which is «فجاج» ."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "ابورجاء سے روایت ہے کہ ہم دور جاہلیت میں کوئی اچھا پتھر پا جاتے تو اسی کی پوجا کرنے لگ جاتے تھے اور اگر کوئی اچھا سا پتھر نہ ملتا تو تھوڑی سی ریت جمع کرتے، پھر خوب دودھ والی اونٹنی لاتے اور اس کے پیر چوڑا کر کے اس ریت کے ڈھیر پر اس کا دودھ نکالتے اور اسے خوب سیراب کر دیتے تھے، پھر جب تک اس جگہ رہتے اس ڈھیر کی پوجا کرتے رہتے تھے۔ امام دارمی رحمہ اللہ نے کہا: «صفي» بہت زیادہ دودھ دینے والی اونٹنی کو کہتے ہیں، «فتفاج» کا مطلب ہے اونٹنی کی وہ صورت جب دودھ نکالنے کے لئے وہ اپنے پیر چوڑا دے، اسی لئے «فج» چوڑے راستے کو کہتے ہیں جس کی جمع «فجاج» ہے۔ [سنن دارمي/مقدمه/حدیث: 4]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده ضعيف عباد بن منصور كان يدلس وقد تغير بأخرة وهو موقوف على أبي رجاء عمران بن ملحان، [مكتبه الشامله نمبر: 4] » یہ روایت بھی انفرادات امام دارمی سے ہے جو موقوف ہے اور اس کے راوی عباد بن منصور مدلس ہیں۔ ابورجاء کا نام عمران بن ملحان العطاردی ہے۔ اس معنی کی روایت ابونعیم اصبہانی نے ذکر کی ہے جس کی سند حسن ہے۔ دیکھئے: [حلية الأولياء: 306/2]\n\nوضاحت: (تشریح احادیث 1 سے 4) ان روایات (حدیث 1 سے 4) میں دور جاہلیت میں بچوں کو قتل کرنے، پتھروں کی پوجا کرنے، کتوں کی پرورش کرنے جیسے اعمال کا تذکرہ ہے، جن سے اسلام نے یک قلم روک دیا ہے۔ پہلی حدیث سے «الاسلام يهدم ماقبله» کی تائید ہوتی ہے، یعنی اسلام لانے کے بعد ماقبل اسلام کئے گئے گناہ معاف کر دیئے جاتے ہیں۔ رسول اللہ صلی اللہ علیہ وسلم کی رحمت وشفقت کہ دردناک قصہ سن کر رو پڑے۔ تیسری روایت میں معبودان باطلہ کی بے کسی و بے بسی ظاہر ہوتی ہے جو اپنے دفاع میں خود کچھ نہیں کر سکتے کسی کی مدد کیا کریں گے؟ (والله اعلم)۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده ضعيف عباد بن منصور كان يدلس وقد تغير بأخرة وهو موقوف على أبي رجاء عمران بن ملحان",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=4",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:5",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "5",
+    "numbering": {
+      "scheme": "default",
+      "number": 5,
+      "suffix": null,
+      "raw": "حدیث نمبر: 5"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا الْحَسَنُ بْنُ الرَّبِيعِ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، قَالَ: قَالَ كَعْبٌ: نَجِدُهُ مَكْتُوبًا: \"مُحَمَّدٌ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا فَظٌّ، وَلَا غَلِيظٌ، وَلَا صَخَّابٌ بِالْأَسْوَاقِ، وَلَا يَجْزِي بِالسَّيِّئَةِ السَّيِّئَةَ، وَلَكِنْ يَعْفُو وَيَغْفِرُ، وَأُمَّتُهُ الْحَمَّادُونَ يُكَبِّرُونَ اللَّهَ عَزَّ وَجَلَّ عَلَى كُلِّ نَجْدٍ، وَيَحْمَدُونَهُ فِي كُلِّ مَنْزِلَةٍ، وَيَتَأَزَّرُونَ عَلَى أَنْصَافِهِمْ، وَيَتَوَضَّئُونَ عَلَى أَطْرَافِهِمْ، مُنَادِيهِمْ يُنَادِي فِي جَوِّ السَّمَاءِ صَفُّهُمْ فِي الْقِتَالِ، وَصَفُّهُمْ فِي الصَّلَاةِ سَوَاءٌ، لَهُمْ بِاللَّيْلِ دَوِيٌّ كَدَوِيِّ النَّحْلِ، مَوْلِدُهُ بِمَكَّةَ، وَمُهَاجِرُهُ بِطَيْبَةَ، وَمُلْكُهُ بِالشَّامِ\".",
+      "plain": "اخبرنا الحسن بن الربيع، حدثنا ابو الاحوص، عن الاعمش، عن ابي صالح، قال: قال كعب: نجده مكتوبا: \"محمد رسول الله صلى الله عليه وسلم لا فظ، ولا غليظ، ولا صخاب بالاسواق، ولا يجزي بالسيئة السيئة، ولكن يعفو ويغفر، وامته الحمادون يكبرون الله عز وجل على كل نجد، ويحمدونه في كل منزلة، ويتازرون على انصافهم، ويتوضئون على اطرافهم، مناديهم ينادي في جو السماء صفهم في القتال، وصفهم في الصلاة سواء، لهم بالليل دوي كدوي النحل، مولده بمكة، ومهاجره بطيبة، وملكه بالشام\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 1411,
+        "name_ar": "الْحَسَنُ بْنُ الرَّبِيعِ"
+      },
+      {
+        "rawy_id": 2489,
+        "name_ar": "أَبُو الْأَحْوَصِ"
+      },
+      {
+        "rawy_id": 2638,
+        "name_ar": "الْأَعْمَشِ"
+      },
+      {
+        "rawy_id": 1906,
+        "name_ar": "أَبِي صَالِحٍ"
+      },
+      {
+        "rawy_id": 5312,
+        "name_ar": "كَعْبٌ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Abu Salih Dhakwan that Sayyiduna Ka'b said: We have seen this written: Muhammad (peace be upon him) is the Messenger of Allah, neither foul-mouthed, nor hard-hearted, nor one who raises his voice in the markets, nor does he repay evil with evil; rather, he acts with forgiveness and forbearance. His followers will be great praisers, who will sing the greatness of Allah upon every hilltop and praise Him at every stop. They will wear their lower garments up to mid-calf and perform ablution of hands and feet. Their caller will call out in the heavens. Their rows in prayer and on the battlefield are the same. Their humming at night is like the buzzing of bees. The birthplace of the Prophet (peace be upon him) is Makkah, the place of migration is Madinah Tayyibah, and his rule will extend to the land of Sham (Greater Syria)."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "ابوصالح ذکوان سے مروی ہے کہ سیدنا کعب نے فرمایا: ہم نے یہ لکھا دیکھا ہے: محمد صلی اللہ علیہ وسلم ، اللہ کے رسول ہیں، نہ بد زبان، نہ سنگ دل، نہ بازاروں میں شور مچانے والے ہیں، اور نہ وہ برائی کا بدلہ برائی سے دیتے ہیں اس کے بجائے عفو و درگزر سے کام لیتے ہیں، آپ کے امتی بہت ثنا خوانی کرنے والے ہوں گے۔ جو ہر ٹیلے پر چڑھتے ہوئے الله کی کبریائی کے گیت گائیں گے اور ہر منزل پر رکتے ہوئے ثناخوانی کریں گے۔ آدھی پنڈلی تک ازار پہنیں گے اور ہاتھ و پیر کا وضوء کرتے ہوں گے ان کا منادی آسمانوں میں ندا دیتا ہے، نماز اور میدان جنگ میں ان کی صف بندی ایک جیسی ہے۔ رات میں ان کی گنگناہٹ شہد کی مکھیوں کی بھنبھناہٹ کی طرح ہے، آپ صلی اللہ علیہ وسلم کی جائے پیدائش مکہ اور ہجرت کرنے کی جگہ (مدینہ) طیبہ اور حکومت ملک شام تک ہو گی۔ [سنن دارمي/مقدمه/حدیث: 5]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «مرسل وإسناده صحيح، [مكتبه الشامله نمبر: 5] » یہ روایت مرسل ہے اور سند قابل قبول ہے۔ [طبقات ابن سعد 87/2/1] ، [شرح السنة 3648] ، [حلية الأولياء 387/5]",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: مرسل وإسناده صحيح",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=5&bookid=18",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=5&bookid=18",
+        "isnad_tree": null,
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=5&bookid=18",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 23,
+        "target_book_name": "مشکوۃ المصابیح",
+        "target_hadith_number": "5771",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=23&hadith_number=5771",
+        "sahabi_name": null,
+        "similarity_pct": null,
+        "grading": "زبير علي زئي: إسناده ضعيف",
+        "matn_preview": "5771 - وَعَنْ كَعْبٍ رَضِيَ اللَّهُ عَنْهُ، يَحْكِي عَنِ التَّوْرَاةِ قَالَ: نَجِدُ مَكْتُوبًا مُحَمَّدٌ رَسُولُ اللَّهِ عَبْدِيَ الْمُخْتَارُ، لَافَظٌّ وَلَا …"
+      }
+    ],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=5",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:6",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "6",
+    "numbering": {
+      "scheme": "default",
+      "number": 6,
+      "suffix": null,
+      "raw": "حدیث نمبر: 6"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ صَالِحٍ، حَدَّثَنِي اللَّيْثُ، حَدَّثَنِي خَالِدٌ هُوَ ابْنُ يَزِيدَ، عَنْ سَعِيدٍ هُوَ ابْنُ أَبِي هِلَالٍ، عَنْ هِلَالِ بْنِ أُسَامَةَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ ابْنِ سَلَامٍ رَضِيَ اللهُ عَنْهُ، أَنَّهُ كَانَ يَقُولُ: \"إِنَّا لَنَجِدُ صِفَةَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّا أَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا، وَحِرْزًا، لِلْأُمِّيِّينَ، أَنْتَ عَبْدِي وَرَسُولِي، سَمَّيْتُهُ الْمُتَوَكِّلَ، لَيْسَ بِفَظٍّ، وَلَا غَلِيظٍ، وَلَا صَخَّابٍ بِالْأَسْوَاقِ، وَلَا يَجْزِي بِالسَّيِّئَةِ مِثْلَهَا، وَلَكِنْ يَعْفُو وَيَتَجَاوَزُ، وَلَنْ أَقْبِضَهُ حَتَّى يُقِيمَ الْمِلَّةَ الْمُتَعَوِّجَةَ بِأَنْ يَشْهَدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، نَفْتَحُ بِهِ أَعْيُنًا عُمْيًا وَآذَانًا صُمًا، وَقُلُوبًا غُلْفًا\"، قَالَ عَطَاءُ بْنُ يَسَارٍ: وَأَخْبَرَنِي أَبُو وَاقِدٍ اللَّيْثِيُّ: أَنَّهُ سَمِعَ كَعْبًا يَقُولُ مِثْلَ مَا قَالَ ابْنُ سَلَامٍ.",
+      "plain": "حدثنا عبد الله بن صالح، حدثني الليث، حدثني خالد هو ابن يزيد، عن سعيد هو ابن ابي هلال، عن هلال بن اسامة، عن عطاء بن يسار، عن ابن سلام رضي الله عنه، انه كان يقول: \"إنا لنجد صفة رسول الله صلى الله عليه وسلم: إنا ارسلناك شاهدا ومبشرا ونذيرا، وحرزا، للاميين، انت عبدي ورسولي، سميته المتوكل، ليس بفظ، ولا غليظ، ولا صخاب بالاسواق، ولا يجزي بالسيئة مثلها، ولكن يعفو ويتجاوز، ولن اقبضه حتى يقيم الملة المتعوجة بان يشهد ان لا إله إلا الله، نفتح به اعينا عميا وآذانا صما، وقلوبا غلفا\"، قال عطاء بن يسار: واخبرني ابو واقد الليثي: انه سمع كعبا يقول مثل ما قال ابن سلام.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 3714,
+        "name_ar": "عَبْدُ اللَّهِ بْنُ صَالِحٍ"
+      },
+      {
+        "rawy_id": 5348,
+        "name_ar": "اللَّيْثُ"
+      },
+      {
+        "rawy_id": 1768,
+        "name_ar": "خَالِدٌ هُوَ ابْنُ يَزِيدَ"
+      },
+      {
+        "rawy_id": 2335,
+        "name_ar": "سَعِيدٍ هُوَ ابْنُ أَبِي هِلَالٍ"
+      },
+      {
+        "rawy_id": 6730,
+        "name_ar": "هِلَالِ بْنِ أُسَامَةَ"
+      },
+      {
+        "rawy_id": 4398,
+        "name_ar": "عَطَاءِ بْنِ يَسَارٍ"
+      },
+      {
+        "rawy_id": 3693,
+        "name_ar": "ابْنِ سَلَامٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Abdullah bin Salam used to say: We find the description of the Messenger of Allah (peace be upon him) (in the Torah) as follows: We have sent you as a witness, a bearer of glad tidings, a warner, and a guardian over the unlettered people. You are My servant and My messenger, whom I have named Al-Mutawakkil (the one who relies on Allah), who is neither ill-tempered nor hard-hearted, nor one who raises his voice in the markets, nor one who repays evil with evil, but rather he forgives and overlooks. And I will not take his soul until he straightens a crooked nation through «لا اله الا الله» 's testimony, and through him blind eyes are opened, deaf ears are made to hear, and the veils over covered hearts are lifted. Ata bin Yasar said: Abu Waqid Al-Laythi informed me that he heard Ka'b Al-Ahbar say the same as Abdullah bin Salam had stated."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "عبدالله بن سلام کہا کرتے تھے ہم (توراة میں) رسول اللہ صلی اللہ علیہ وسلم کا وصف یوں پاتے ہیں: ہم نے تم کو گواہ بنا کر، خوشخبری دینے اور ڈرانے والا اور اَن پڑھ قوم کی نگہبانی کرنے والا بنا کر بھیجا ہے، تم میرے بندے اور رسول ہو، میں نے جن کا نام متوکل رکھا ہے، جو نہ بدخو ہے اور نہ سنگ دل اور نہ بازاروں میں شور مچانے والا ہے اور نہ برائی کا بدلہ برائی سے دیتا ہے، بجائے اس کے درگزر کرتا ہے، اور میں اس وقت تک ہرگز اس کی روح قبض نہ کروں گا جب تک کہ وہ ایک کجر و قوم کو «لا اله الا الله» کی گواہی کے ذریعہ سیدھا نہ کر دے اور اس کے ذریعہ نابینا آنکھیں بینا نہ ہو جائیں اور بہرے کان کھول نہ دیئے جائیں اور پردہ پڑے ہوئے دلوں کے پردے کھول نہ دیئے جائیں۔ عطا بن یسار نے کہا: مجھے ابوواقد اللیثی نے خبر دی ہے کہ انہوں نے حضرت کعب الاحبار کو بھی ایسا ہی کہتے سنا جیسا عبداللہ بن سلام نے بیان کیا۔ [سنن دارمي/مقدمه/حدیث: 6]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده ضعيف لضعف عبد الله بن صالح كاتب الليث وهو موقوف على ابن سلام، [مكتبه الشامله نمبر: 6] » اس روایت کی سند ضعیف ہے لیکن اس کے شواہد موجود ہیں۔ دیکھئے: [المعرفة والتاريخ للفسوي 274/3] ، [دلائل النبوة للبيهقي 374/1] ، نیز حدیث ابن عمرو بخاری میں [2151]",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده ضعيف لضعف عبد الله بن صالح كاتب الليث وهو موقوف على ابن سلام",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=6",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=6",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3693,
+            "name": "عبد الله بن سلام بن الحارث الإسرائيلي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3693",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4398,
+                "name": "عطاء بن يسار الهلالي",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة فاضل ، صاحب مواعظ وعبادة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4398",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6730,
+                    "name": "هلال بن علي بن أسامة",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6730",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2335,
+                        "name": "سعيد بن أبي هلال الليثي",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2335",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 1768,
+                            "name": "خالد بن يزيد الجمحي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة فقيه.",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1768",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5348,
+                                "name": "الليث بن سعد",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة ثبت ، فقيه إمام مشهور",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5348",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 3714,
+                                    "name": "عبد الله بن صالح المصري",
+                                    "grade": "saduq",
+                                    "is_madar": true,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "صدوق كثير الغلط ، ثبت في كتابه ، وكانت فيه غفلة",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3714",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "سنن دارمي (6)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=6",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=6",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:7",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "7",
+    "numbering": {
+      "scheme": "default",
+      "number": 7,
+      "suffix": null,
+      "raw": "حدیث نمبر: 7"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا زَيْدُ بْنُ عَوْفٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ ذَكْوَانَ أَبِي صَالِحٍ، عَنْ كَعْبٍ: \"فِي السَّطْرِ الْأَوَّلِ: مُحَمَّدٌ رَسُولُ اللَّهِ، عَبْدِي الْمُخْتَارُ، لَا فَظٌّ، وَلَا غَلِيظٌ، وَلَا صَخَّابٌ فِي الْأَسْوَاقِ، وَلَا يَجْزِي بِالسَّيِّئَةِ السَّيِّئَةَ، وَلَكِنْ يَعْفُو وَيَغْفِرُ، مَوْلِدُهُ بِمَكَّةَ، وَهِجْرَتُهُ بِطَيْبَةَ، وَمُلْكُهُ بِالشَّامِ، وَفِي السَّطْرِ الثَّانِي: مُحَمَّدٌ رَسُولُ اللَّهِ، أُمَّتُهُ الْحَمَّادُونَ يَحْمَدُونَ اللَّهَ فِي السَّرَّاءِ وَالضَّرَّاءِ، يَحْمَدُونَ اللَّهَ فِي كُلِّ مَنْزِلَةٍ، وَيُكَبِّرُونَه عَلَى كُلِّ شَرَفٍ، رُعَاةُ الشَّمْسِ يُصَلُّونَ الصَّلَاةَ إِذَا جَاءَ وَقْتُهَا وَلَوْ كَانُوا عَلَى رَأْسِ كُنَاسَةٍ، وَيَأْتَزِرُونَ عَلَى أَوْسَاطِهِمْ، وَيُوَضِّئُونَ أَطْرَافَهُمْ، وَأَصْوَاتُهُمْ بِاللَّيْلِ فِي جَوِّ السَّمَاءِ كَأَصْوَاتِ النَّحْلِ\".",
+      "plain": "اخبرنا زيد بن عوف، قال: حدثنا ابو عوانة، عن عبد الملك بن عمير، عن ذكوان ابي صالح، عن كعب: \"في السطر الاول: محمد رسول الله، عبدي المختار، لا فظ، ولا غليظ، ولا صخاب في الاسواق، ولا يجزي بالسيئة السيئة، ولكن يعفو ويغفر، مولده بمكة، وهجرته بطيبة، وملكه بالشام، وفي السطر الثاني: محمد رسول الله، امته الحمادون يحمدون الله في السراء والضراء، يحمدون الله في كل منزلة، ويكبرونه على كل شرف، رعاة الشمس يصلون الصلاة إذا جاء وقتها ولو كانوا على راس كناسة، وياتزرون على اوساطهم، ويوضئون اطرافهم، واصواتهم بالليل في جو السماء كاصوات النحل\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 13079,
+        "name_ar": "زَيْدُ بْنُ عَوْفٍ"
+      },
+      {
+        "rawy_id": 6785,
+        "name_ar": "أَبُو عَوَانَةَ"
+      },
+      {
+        "rawy_id": 4042,
+        "name_ar": "عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ"
+      },
+      {
+        "rawy_id": 1906,
+        "name_ar": "ذَكْوَانَ أَبِي صَالِحٍ"
+      },
+      {
+        "rawy_id": 5312,
+        "name_ar": "كَعْبٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Ka‘b al-Ahbar, in the first line: Muhammad, the Messenger of Allah, is My beloved servant (who) is neither ill-tempered nor hard-hearted, nor does he raise his voice in the markets, nor does he repay evil with evil; instead, he forgives and overlooks. His place of birth is Makkah, his place of migration is Madinah Tayyibah, and his rule will extend to Syria. In the second paragraph he says: Muhammad is the Messenger of Allah, his followers are those who praise Allah abundantly, who will praise and glorify Allah in both prosperity and adversity, they praise Allah at every stage and sing the greatness of Allah on every hill (elevated land), they are mindful of the sun, when the time for prayer comes, they perform the prayer even if it is on a heap of rubbish, they will wear lower garments up to mid-calf, they will perform ablution of hands and feet, and the sounds of their night prayers will be like the buzzing of bees within the sky."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "کعب الاحبار سے مروی ہے سطر اول میں ہے: محمد اللہ کے رسول، میرے پسندیدہ بندے ہیں (جو) نہ بدخلق ہیں اور نہ سنگ دل اور نہ بازاروں میں شور و غل مچانے والے ہیں، نہ برائی کا بدلہ برائی سے دیتے ہیں اس کے بجائے معاف و درگزر کرتے ہیں، ان کی جائے پیدائش مکہ اور جائے ہجرت مدینہ طیبہ اور حکومت شام تک ہے۔ دوسرے پیراگراف میں کہتے ہیں: محمد اللہ کے رسول ہیں، ان کے امتی بہت حمد کرنے والے ہیں جو خوش حالی و پریشانی میں اللہ تعالی کی حمد و ثنا کریں گے، ہر منزل پر الله کی حمد کرتے ہیں اور ہر ٹیلے (بلند زمین) پر اللہ کی کبریائی کے گن گاتے ہیں، سورج کا دھیان رکھنے والے، جب نماز کا وقت آ جائے نماز پڑھتے ہیں چاہے کوڑے کے ڈھیر پر ہی کیوں نہ ہوں، آدھی پنڈلیوں تک کے ازار پہنیں گے، ہاتھ پیروں کا وضو کریں گے، ان کی رات کی صدائیں آسمان کے اندر شہد کی مکھی کی بھنبھناہٹ کی طرح ہوں گی۔ [سنن دارمي/مقدمه/حدیث: 7]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إسناده فيه زيد بن عوف وهو متروك وقد اتهمه أبو زرعة بالسرقة. وهو موقوف على كعب، [مكتبه الشامله نمبر: 7] » اس اثر کو امام دارمی کے علاوہ کسی نے ذکر نہیں کیا، زید بن عوف اس میں متروک ہیں اور یہ کعب الاحبار پر موقوف ہے۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إسناده فيه زيد بن عوف وهو متروك وقد اتهمه أبو زرعة بالسرقة. وهو موقوف على كعب",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=7",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:8",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "8",
+    "numbering": {
+      "scheme": "default",
+      "number": 8,
+      "suffix": null,
+      "raw": "حدیث نمبر: 8"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا مُجَاهِدُ بْنُ مُوسَى، حَدَّثَنَا مَعْنُ بْنُ عِيسَى، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ أَبِي فَرْوَةَ، عَنْ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، أَنَّهُ سَأَلَ كَعْبَ الْأَحْبَارِ: كَيْفَ تَجِدُ نَعْتَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي التَّوْرَاةِ؟، فَقَالَ كَعْبٌ: \"نَجِدْهُ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ يُولَدُ بِمَكَّةَ، وَيُهَاجِرُ إِلَى طَابَةَ، وَيَكُونُ مُلْكُهُ بِالشَّامِ، وَلَيْسَ بِفَحَّاشٍ، وَلَا صَخَّابٍ فِي الْأَسْوَاقِ، وَلَا يُكَافِئُ بِالسَّيِّئَةِ السَّيِّئَةَ، وَلَكِنْ يَعْفُو وَيَغْفِرُ، أُمَّتُهُ الْحَمَّادُونَ، يَحْمَدُونَ اللَّهَ فِي كُلِّ سَرَّاءَ، وَضَرَّاءَ وَيُكَبِّرُونَ اللَّهَ عَلَى كُلِّ نَجْدٍ، يُوَضِّئُونَ أَطْرَافَهُمْ، وَيَأْتَزِرُونَ فِي أَوْسَاطِهِمْ، يُصَفُّونَ فِي صَلاتِهِمْ كَمَا يُصَفُّونَ فِي قِتَالِهِمْ، دَوِيُّهُمْ فِي مَسَاجِدِهِمْ كَدَوِيِّ النَّحْلِ، يُسْمَعُ مُنَادِيهِمْ فِي جَوِّ السَّمَاءِ\".",
+      "plain": "اخبرنا مجاهد بن موسى، حدثنا معن بن عيسى، حدثنا معاوية بن صالح، عن ابي فروة، عن ابن عباس رضي الله عنهما، انه سال كعب الاحبار: كيف تجد نعت رسول الله صلى الله عليه وسلم في التوراة؟، فقال كعب: \"نجده محمد بن عبد الله يولد بمكة، ويهاجر إلى طابة، ويكون ملكه بالشام، وليس بفحاش، ولا صخاب في الاسواق، ولا يكافئ بالسيئة السيئة، ولكن يعفو ويغفر، امته الحمادون، يحمدون الله في كل سراء، وضراء ويكبرون الله على كل نجد، يوضئون اطرافهم، وياتزرون في اوساطهم، يصفون في صلاتهم كما يصفون في قتالهم، دويهم في مساجدهم كدوي النحل، يسمع مناديهم في جو السماء\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 5411,
+        "name_ar": "مُجَاهِدُ بْنُ مُوسَى"
+      },
+      {
+        "rawy_id": 6289,
+        "name_ar": "مَعْنُ بْنُ عِيسَى"
+      },
+      {
+        "rawy_id": 6239,
+        "name_ar": "مُعَاوِيَةُ بْنُ صَالِحٍ"
+      },
+      {
+        "rawy_id": 4359,
+        "name_ar": "أَبِي فَرْوَةَ"
+      },
+      {
+        "rawy_id": 3732,
+        "name_ar": "ابْنِ عَبَّاسٍ"
+      },
+      {
+        "rawy_id": 5312,
+        "name_ar": "كَعْبَ الْأَحْبَارِ"
+      },
+      {
+        "rawy_id": 5312,
+        "name_ar": "كَعْبٌ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Sayyiduna Abdullah bin Abbas (may Allah be pleased with them both) asked Ka’b al-Ahbar,“What qualities of the Messenger of Allah (peace and blessings be upon him) do you find in the Torah?”So Ka’b said: We find in the Torah: Muhammad bin Abdullah will be born in Makkah, will migrate to Taba (Madinah), his rule will extend to Syria, he will neither be foul-mouthed nor one who makes noise in the markets, he will not repay evil with evil but will forgive and overlook. His followers will be great praisers, who will praise and thank Allah Almighty in every situation, whether in hardship or ease. On every hill and elevation, they will say Allahu Akbar, they will perform ablution of their hands and feet, and will tie an izar (waistcloth) around their waists. In prayer, they will form rows just as they form rows in the battlefield. The humming in their mosques will be like the buzzing of bees, whose call will be heard in the heavens."
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "سیدنا عبداللہ بن عباس رضی اللہ عنہما نے کعب الاحبار سے دریافت کیا کہ آپ توراة میں رسول اللہ صلی اللہ علیہ وسلم کی کیا صفت پاتے ہیں؟ چنانچہ کعب نے کہا: ہم توراة میں یہ دیکھتے ہیں: محمد بن عبداللہ مکہ میں پیدا ہوں گے، ہجرت کر کے طابہ (مدینہ) جائیں گے، آپ کی حکمرانی شام تک ہو گی، نہ آپ فحش گو ہوں گے اور نہ بازاروں میں شور و غل کرنے والے ہوں گے، برائی کا بدلہ برائی سے نہ دیں گے بلکہ معاف و درگزر کریں گے۔ آپ کے امتی بہت ثنا خواں ہوں گے جو پریشانی و خوش حالی (ہر حال میں) اللہ تعالی کی حمد و ثنا کریں گے، ہر ٹیلے و اونچائی پر الله اکبر کہیں گے، اپنے ہاتھ پیر کا وضو کریں گے اور کمر پر ازار باندھیں گے، نماز میں ویسی ہی صف بندی کریں گے جیسے میدان جنگ میں صف بندی کرتے ہوں گے، مساجد میں ان کی گنگناہٹ شہد کی مکھی کی بھنبھناہٹ کی طرح ہو گی، جن کی ندا آسمانوں میں سنی جائے گی۔ [سنن دارمي/مقدمه/حدیث: 8]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «إن ذكر ابن حبان عروة بن الحارث في ثقات التابعين جعل الحافظ يشير إلى أنه أبو فروة الذي يروي عن ابن عباس ونحن نشك في ذلك فإن كان هو فالإسناد صحيح وإلا فلعله من ترجمة ابن أبي حاتم في \" الجرح والتعديل \" 425/ 9 والله أعلم، [مكتبه الشامله نمبر: 8] » ابن سعد نے طبقات میں اس اثر کو ذکر کیا ہے لیکن سند میں کلام ہے اور یہ سند بھی ضعیف ہے۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: إن ذكر ابن حبان عروة بن الحارث في ثقات التابعين جعل الحافظ يشير إلى أنه أبو فروة الذي يروي عن ابن عباس ونحن نشك في ذلك فإن كان هو فالإسناد صحيح وإلا فلعله من ترجمة ابن أبي حاتم في \" الجرح والتعديل \" 425/ 9 والله أعلم",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=8",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=18&hadith_number=8",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3732,
+            "name": "عبد الله بن عباس",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أحد المكثرين من الصحابة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3732",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4359,
+                "name": "عروة بن الحارث الهمداني",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4359",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6239,
+                    "name": "معاوية بن صالح بن حدير الحضرمي",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق له أوهام",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6239",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6289,
+                        "name": "معن بن عيسى",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ثبت",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6289",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5411,
+                            "name": "مجاهد بن موسى",
+                            "grade": "thiqah",
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5411",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "سنن دارمي (8)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=8",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=8",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:9",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "9",
+    "numbering": {
+      "scheme": "default",
+      "number": 9,
+      "suffix": null,
+      "raw": "حدیث نمبر: 9"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا حَيْوَةُ بْنُ شُرَيْحٍ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ التَّمِيمِيِّ، حَدَّثَنَا بَحِيرُ بْنُ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ جُبَيْرِ بْنِ نُفَيْرٍ الْحَضْرَمِيِّ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \"لَقَدْ جَاءَكُمْ رَسُولٌ إِلَيْكُمْ لَيْسَ بِوَهِنٍ، وَلَا كَسِلٍ، لِيُحْيِيَ قُلُوبًا غُلْفًا، وَيَفْتَحَ أَعْيُنًا عُمْيًا، وَيُسْمِعَ آذَانًا صُمًّا، وَيُقِيمَ السُّنَّةَ العَوْجَاءَ، حَتَّى يُقَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ\".",
+      "plain": "اخبرنا حيوة بن شريح، حدثنا بقية بن الوليد التميمي، حدثنا بحير بن سعد، عن خالد بن معدان، عن جبير بن نفير الحضرمي، ان رسول الله صلى الله عليه وسلم قال: \"لقد جاءكم رسول إليكم ليس بوهن، ولا كسل، ليحيي قلوبا غلفا، ويفتح اعينا عميا، ويسمع آذانا صما، ويقيم السنة العوجاء، حتى يقال: لا إله إلا الله وحده\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 1698,
+        "name_ar": "حَيْوَةُ بْنُ شُرَيْحٍ"
+      },
+      {
+        "rawy_id": 968,
+        "name_ar": "بَقِيَّةُ بْنُ الْوَلِيدِ التَّمِيمِيِّ"
+      },
+      {
+        "rawy_id": 887,
+        "name_ar": "بَحِيرُ بْنُ سَعْدٍ"
+      },
+      {
+        "rawy_id": 1759,
+        "name_ar": "خَالِدِ بْنِ مَعْدَانَ"
+      },
+      {
+        "rawy_id": 1120,
+        "name_ar": "جُبَيْرِ بْنِ نُفَيْرٍ الْحَضْرَمِيِّ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Jubair bin Nufair Hadhrami narrated that the Messenger of Allah (peace be upon him) said: \"A Messenger has come to you who is neither weak nor lazy, so that he may awaken the heedless and veiled hearts, enlighten blind eyes, make deaf ears hear, and straighten crooked peoples and communities, until it is said «لا اله الا الله» that there is no deity except Allah.\""
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "جبیر بن نفیر حضرمی نے روایت کیا کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: ”تمہارے پاس ایسے رسول آئے ہیں جو نہ کمزور ہیں اور نہ سست تاکہ وہ غافل و پردہ پڑے ہوئے دلوں کو جگائیں، اندھی آنکھوں کو روشن کر دیں اور بہرے کانوں کو سنا دیں اور کجرو (ٹیڑھی) قوم و ملت کو سیدھا کر دیں یہاں تک کہ کہا جانے لگے «لا اله الا الله» یعنی اللہ کے سوا کوئی معبود نہیں۔“ [سنن دارمي/مقدمه/حدیث: 9]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «مرسل إسناده ضعيف بقية بن الوليد مدلس تدليس التسوية وقد عنعن في هذا الإسناد، [مكتبه الشامله نمبر: 9] » یہ روایت مرسل ضعیف ہے حافظ ابن حجر نے [فتح الباري 586/8] میں اس کو ذکر کیا ہے۔ بعض نسخوں میں راوی کا نام جبیر بن نضیر مکتوب ہے جو غلط ہے۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: مرسل إسناده ضعيف بقية بن الوليد مدلس تدليس التسوية وقد عنعن في هذا الإسناد",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=9",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  },
+  {
+    "id": "sunan-darmi:10",
+    "book": {
+      "id": 18,
+      "slug": "sunan-darmi",
+      "name_ar": "سنن دارمي",
+      "name_en": "Sunan Darmi"
+    },
+    "chapter": {
+      "id": 837,
+      "number": null,
+      "title_ar": "مقدمه",
+      "title_ur": "مقدمہ",
+      "title_en": "Introduction"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "باب صِفَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ في الْكُتُبِ قَبْلَ مَبْعَثِهِ:",
+      "title_ur": "پچھلی کتابوں میں نبی کریم صلی اللہ علیہ وسلم کے اوصاف کا بیان",
+      "title_en": "Chapter: The Description of the Prophet in Previous Scriptures Before His Mission"
+    },
+    "hadith_number": "10",
+    "numbering": {
+      "scheme": "default",
+      "number": 10,
+      "suffix": null,
+      "raw": "حدیث نمبر: 10"
+    },
+    "arabic": {
+      "with_tashkeel": "أَخْبَرَنَا مُحَمَّدُ بْنُ يَزِيدَ الْحِزَامِيُّ، حَدَّثَنَا إِسْحَاق بْنُ سُلَيْمَانَ، عَنْ عَمْرِو بْنِ أَبِي قَيْسٍ، عَنْ عَطَاءٍ، عَنْ عَامِرٍ، قَالَ: كَانَ رَجُلٌ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَهُ إِلَيْهِ حَاجَةٌ، فَمَشَى مَعَهُ حَتَّى دَخَلَ، قَالَ: فَإِحْدَى رِجْلَيْهِ فِي الْبَيْتِ وَالْأُخْرَى خَارِجَة كَأَنَّهُ يُنَاجِي، فَالْتَفَتَ، فَقَالَ: \"أَتَدْرِي مَنْ كُنْتُ أُكَلِّمُ؟ إِنَّ هَذَا مَلَكٌ لَمْ أَرَهُ قَطُّ قَبْلَ يَوْمِي هَذَا، اسْتَأْذَنَ رَبَّهُ أَنْ يُسَلِّمَ عَلَيَّ، قَالَ: إِنَّا آتَيْنَاكَ أَوْ أَنْزَلْنَا الْقُرْآنَ فَصْلًا، وَالسَّكِينَةَ صَبْرًا، وَالْفُرْقَانَ وَصْلًا\".",
+      "plain": "اخبرنا محمد بن يزيد الحزامي، حدثنا إسحاق بن سليمان، عن عمرو بن ابي قيس، عن عطاء، عن عامر، قال: كان رجل من اصحاب النبي صلى الله عليه وسلم له إليه حاجة، فمشى معه حتى دخل، قال: فإحدى رجليه في البيت والاخرى خارجة كانه يناجي، فالتفت، فقال: \"اتدري من كنت اكلم؟ إن هذا ملك لم اره قط قبل يومي هذا، استاذن ربه ان يسلم علي، قال: إنا آتيناك او انزلنا القرآن فصلا، والسكينة صبرا، والفرقان وصلا\".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 5990,
+        "name_ar": "مُحَمَّدُ بْنُ يَزِيدَ الْحِزَامِيُّ"
+      },
+      {
+        "rawy_id": 573,
+        "name_ar": "إِسْحَاق بْنُ سُلَيْمَانَ"
+      },
+      {
+        "rawy_id": 4791,
+        "name_ar": "عَمْرِو بْنِ أَبِي قَيْسٍ"
+      },
+      {
+        "rawy_id": 4389,
+        "name_ar": "عَطَاءٍ"
+      },
+      {
+        "rawy_id": 3071,
+        "name_ar": "عَامِرٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from ‘Amir that one of the companions of the Messenger of Allah (peace be upon him) needed something from him, so the Prophet (peace be upon him) set out with him. When entering (the house), with one foot inside and one foot still outside, the companion sensed that the Prophet was whispering to someone. The Prophet turned to him and said:“Do you know whom I was whispering to? It was an angel whom I had never seen before today. He sought permission from his Lord to greet me with salam. Allah Almighty said: We have given you the Qur’an, which is a decisive criterion (between truth and falsehood), and We have given you tranquility for patience, and the Furqan for joining.”"
+      },
+      {
+        "translator": "محمد الیاس بن عبدالقادر",
+        "language": "ur",
+        "text": "عامر سے مروی ہے کہ رسول اللہ صلی اللہ علیہ وسلم کے صحابہ میں سے ایک شخص کو آپ کی ضرورت پیش آئی چنانچہ آپ صلی اللہ علیہ وسلم ان کے ساتھ چل پڑے (گھر میں) داخل ہوتے وقت ابھی ایک قدم اندر اور ایک قدم باہر ہی تھا کہ اس صحابی نے محسوس کیا کہ آپ کسی سے سرگوشی فرما رہے ہیں، آپ ان کی طرف متوجہ ہوئے اور فرمایا: ”جانتے ہو میں کس سے سرگوشی کر رہا تھا؟ یہ فرشتہ تھا جسے آج سے قبل میں نے دیکھا نہیں۔ اس نے اپنے رب سے مجھ سے سلام کرنے کی اجازت لی، اللہ تعالی نے فرمایا: ہم نے تمہیں قرآن دیا جو (حق و باطل) میں فیصلہ کرنے والا ہے اور اطمینان و سکون صبر کے لئے دیا، فرقان ملانے کے لئے دیا ہے۔“ [سنن دارمي/مقدمه/حدیث: 10]"
+      }
+    ],
+    "takhreej": "تحقيق الحديث: حسين سليم أسد الداراني: «مرسل رجاله ثقات، [مكتبه الشامله نمبر: 10] » یہ مرسل روایت ہے اور صرف امام دارمی نے اسے روایت کیا ہے، اس کے راوی ثقات ہیں۔",
+    "grading": "قال الشيخ حسين سليم أسد الداراني: مرسل رجاله ثقات",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=837&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=10",
+    "retrieved_at": "2026-12-19T07:48:35Z"
+  }
+]

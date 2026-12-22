@@ -1,0 +1,2671 @@
+[
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:1",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ الْمِيَاهِ",
+      "title_ur": "پانی کے احکام و مسائل کا بیان۔",
+      "title_en": "Chapter: Water"
+    },
+    "hadith_number": "1",
+    "numbering": {
+      "scheme": "default",
+      "number": 1,
+      "suffix": null,
+      "raw": "حدیث نمبر: 1"
+    },
+    "arabic": {
+      "with_tashkeel": "قَالَ أَبُو يَعْلَى : حَدَّثَنَا الْحِمَّانِيُّ ، ثَنَا شَرِيكٌ ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحٍ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا قَالَتْ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «الْمَاءُ لَا يُنَجِّسُهُ شَيْءٌ» . قَالَ الْبَزَّارُ : لَا نَعْلَمُهُ مَرْفُوعًا إِلَّا عَنْ شَرِيكٍ . قُلْتُ: إِسْنَادُهُ حَسَنٌ ; فَإِنَّ الْحِمَّانِيَّ وَهُوَ يَحْيَى لَمْ يَنْفَرِدْ.",
+      "plain": "قال ابو يعلى : حدثنا الحماني ، ثنا شريك ، عن المقدام بن شريح ، عن ابيه ، عن عائشة رضي الله عنها قالت: قال النبي صلى الله عليه وسلم: «الماء لا ينجسه شيء» . قال البزار : لا نعلمه مرفوعا إلا عن شريك . قلت: إسناده حسن ; فإن الحماني وهو يحيى لم ينفرد.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 12390,
+        "name_ar": "أَبُو يَعْلَى"
+      },
+      {
+        "rawy_id": 6946,
+        "name_ar": "الْحِمَّانِيُّ"
+      },
+      {
+        "rawy_id": 2777,
+        "name_ar": "شَرِيكٌ"
+      },
+      {
+        "rawy_id": 6327,
+        "name_ar": "الْمِقْدَامِ بْنِ شُرَيْحٍ"
+      },
+      {
+        "rawy_id": 2771,
+        "name_ar": "أَبِيهِ"
+      },
+      {
+        "rawy_id": 3026,
+        "name_ar": "عَائِشَةَ"
+      },
+      {
+        "rawy_id": 12198,
+        "name_ar": "الْبَزَّارُ"
+      },
+      {
+        "rawy_id": 15349,
+        "name_ar": "شَرِيكٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyidah Aishah (may Allah be pleased with her) that the Prophet (peace and blessings be upon him) said: \"Nothing makes water impure.\" Imam al-Bazzar (may Allah have mercy on him) said: \"To our knowledge, this narration is known as marfu' (a saying of the Prophet) only through Sharik.\" I (Ibn Hajar) say: \"Its chain is hasan (good), because al-Himmani, whose name is Yahya, is not alone in narrating it.\""
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدہ عائشہ رضی اللہ عنہا سے روایت ہے کہ نبی کریم صلی اللہ علیہ وسلم نے ارشاد فرمایا: ”پانی کو کوئی بھی چیز ناپاک نہیں کرتی۔“ امام بزار رحمہ اللہ فرماتے ہیں کہ ”ہمارے علم کے مطابق ہمیں یہ روایت صرف شریک کے واسطے سے مرفوعاً (فرمانِ نبوی کے طور پر) ہی معلوم ہے۔“ میں (ابن حجر) کہتا ہوں کہ ”اس کی سند حسن ہے؛ کیونکہ حمانی—جن کا نام یحییٰ ہے—اس روایت کو نقل کرنے میں تنہا نہیں ہیں۔“ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 1]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: إِسْنَادُهُ حَسَنٌ .» «قال الهيثمي: رجاله ثقات (مجمع الزوائد ومنبع الفوائد، ج 1، ص 214)» «قال ابن رجب الحنبلي: الصحيح أنه موقوف على عائشة (فتح الباري شرح صحيح البخاري لابن رجب، ج 1، ص 285)» «قال ابن حجر: إسناده حسن فإن الحماني وهو يحيى لم ينفرد (المطالب العالية، ج 2، ص 63)» «أخرجه سنن الترمذي برقم: 66، وأخرجه سنن أبي داود برقم: 66، وأخرجه سنن الدارقطني برقم: 10، 11، 15، وأخرجه الأوسط في السنن والإجماع والاختلاف برقم: 187، وأخرجه معرفة السنن والآثار برقم: 1833، 1918، وأخرجه شرح السنة برقم: 283، وأخرجه إتحاف الخيرة المهرة بزوائد المسانيد العشرة برقم: 422/1، 423/1»",
+    "grading": "إسناده حسن عند ابن حجر؛ والصحيح وقفه عند ابن رجب",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 4,
+      "shawahid_count": null,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=1&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=1&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=1",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=1&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "1315",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=1315",
+        "sahabi_name": "عائشة",
+        "similarity_pct": null,
+        "grading": "حسن",
+        "matn_preview": "عن النبي صلى الله عليه وسلم قال: الماء لا يُنجّسه شيءٌ"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 44,
+        "target_book_name": "صحيح الجامع الصغير وزيادته",
+        "target_hadith_number": "6641",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=44&hadith_number=6641",
+        "sahabi_name": null,
+        "similarity_pct": null,
+        "grading": "الألباني: صحيح",
+        "matn_preview": "«الماء لا ينجسه شيء»"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "4765",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=4765",
+        "sahabi_name": "عَائِشَةَ",
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "عَنِ النَّبِيِّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - قَالَ : الْمَاءُ لَا يُنَجِّسُهُ شَيْءٌ ."
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 48,
+        "target_book_name": "المعجم الاوسط",
+        "target_hadith_number": "2093",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=48&hadith_number=2093",
+        "sahabi_name": "عَائِشَةَ",
+        "similarity_pct": 59,
+        "grading": "رجاله ثقات",
+        "matn_preview": "أَنَّ النَّبِيَّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ- قَالَ : الْمَاءُ لَا يُنَجِّسُهُ شَيْءٌ . لَمْ يَرْوِ هَذَا الْحَدِيثَ عَنِ الْمِقْدَامِ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 5,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=1",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3026,
+            "name": "عائشة بنت أبي بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين ، أفقه النساء مطلقا",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3026",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2771,
+                "name": "شريح بن هانئ المذحجي",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2771",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6327,
+                    "name": "المقدام بن شريح الحارثي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6327",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2777,
+                        "name": "شريك بن عبد الله النخعي",
+                        "grade": "saduq",
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق يخطئ كثيرا , تغير حفظه منذ ولي القضاء بالكوفة ، وكان عادلا فاضلا عابدا شديدا على أهل البدع",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2777",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6946,
+                            "name": "يحيى بن عبد الحميد",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "حافظ ، إلا أنهم اتهموه بسرقة الحديث",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6946",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12390,
+                                "name": "أبو يعلى الموصلي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة مشهور",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12390",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (1)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=1",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند أبي يعلى الموصلي (4765)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=4765",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5748,
+                            "name": "محمد بن عبد الله بن الزبير",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ثبت إلا أنه قد يخطئ في حديث الثوري",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5748",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 14311,
+                                "name": "عبيد الله بن محمد الأهوازى",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14311",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11618,
+                                    "name": "أحمد بن يحيى بن زهير التستري",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11618",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "المعجم الأوسط (2093)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=48&hadith_number=2093",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "الجامع الكامل (1315)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=1315",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=1",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:2",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ الْمِيَاهِ",
+      "title_ur": "پانی کے احکام و مسائل کا بیان۔",
+      "title_en": "Chapter: Water"
+    },
+    "hadith_number": "2",
+    "numbering": {
+      "scheme": "default",
+      "number": 2,
+      "suffix": null,
+      "raw": "حدیث نمبر: 2"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ مُسَدَّدٌ : حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ ، عَنْ شُعْبَةَ ، عَنْ قَتَادَةَ ، عَنْ كُرَيْبٍ ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا فِي الْوُضُوءِ مِنْ مَاءِ الْبَحْرِ قَالَ: «هُمَا الْبَحْرَانِ، لَا يَضُرُّكَ بِأَيِّهِمَا بَدَأْتَ» . هَذَا مَوْقُوفٌ، رِجَالُهُ ثِقَاتٌ.",
+      "plain": "وقال مسدد : حدثنا يحيى بن سعيد ، عن شعبة ، عن قتادة ، عن كريب ، عن ابن عباس رضي الله عنهما في الوضوء من ماء البحر قال: «هما البحران، لا يضرك بايهما بدات» . هذا موقوف، رجاله ثقات.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6085,
+        "name_ar": "مُسَدَّدٌ"
+      },
+      {
+        "rawy_id": 6931,
+        "name_ar": "يَحْيَى بْنُ سَعِيدٍ"
+      },
+      {
+        "rawy_id": 2779,
+        "name_ar": "شُعْبَةَ"
+      },
+      {
+        "rawy_id": 5183,
+        "name_ar": "قَتَادَةَ"
+      },
+      {
+        "rawy_id": 5300,
+        "name_ar": "كُرَيْبٍ"
+      },
+      {
+        "rawy_id": 3732,
+        "name_ar": "ابْنِ عَبَّاسٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Abdullah bin Abbas (may Allah be pleased with them both), concerning performing ablution with sea water, that he said: \"Both of them are seas (that is, fresh water and salt water); it does not harm you, nor is there any objection, whichever of the two you begin your ablution with.\" This narration is mawquf (stopping at the Companion), and all its narrators are thiqat (trustworthy)."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا عبداللہ بن عباس رضی اللہ عنہما سے سمندر کے پانی سے وضو کرنے کے متعلق روایت ہے کہ انہوں نے فرمایا: ”یہ دونوں ہی سمندر (یعنی میٹھا اور کھاری پانی) ہیں، تمہیں اس سے کوئی فرق نہیں پڑتا یا کوئی حرج نہیں ہوگا کہ تم ان دونوں میں سے جس کے ساتھ بھی وضو کا آغاز کر لو۔“ یہ روایت موقوف ہے اور اس کے تمام راوی ثقہ ہیں۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 2]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: هَذَا مَوْقُوفٌ، رِجَالُهُ ثِقَاتٌ .» «أخرجه مصنف ابن أبي شيبة برقم: 1، وأخرجه المعجم الأوسط للطبراني برقم: 637، وأخرجه مجمع الزوائد ومنبع الفوائد برقم: 1880، وأخرجه إتحاف الخيرة المهرة بزوائد المسانيد العشرة برقم: 915/1»",
+    "grading": "هذا موقوف، رجاله ثقات",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 2,
+      "shawahid_count": null,
+      "takhreej_count": 2,
+      "jadwal_count": 2,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=2&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=2&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=2",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=2&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "1082",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=1082",
+        "sahabi_name": "مُوسَى بْنِ سَلَمَةَ",
+        "similarity_pct": 61,
+        "grading": "إسنادہ صحیح",
+        "matn_preview": "أَيْضًا قَالَ : أَوْصَانِي سِنَانُ بْنُ سَلَمَةَ أَنْ أَسْأَلَ ابْنَ عَبَّاسٍ عَنْ مَاءِ الْبَحْرِ وَعَنْ أَيِّ شَهْرٍ أَصُومُ ، فَأَتَيْتُ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "426",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=426",
+        "sahabi_name": "ابْنِ عَبَّاسٍ",
+        "similarity_pct": 88,
+        "grading": "رجاله ثقات",
+        "matn_preview": "فِي الْوُضُوءِ مِنْ مَاءِ الْبَحْرِ، قَالَ: هُمَا الْبَحْرَانِ، لَا يَضُرُّكَ بِأَيِّهِمَا بَدَأْتَ \" . هَذَا إِسْنَادٌ رِجَالُهُ ثِقَاتٌ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 3,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=2",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3732,
+            "name": "عبد الله بن عباس",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أحد المكثرين من الصحابة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3732",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 5300,
+                "name": "كريب بن أبي مسلم الحجازي",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5300",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 5183,
+                    "name": "قتادة بن دعامة",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ثبت",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5183",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2779,
+                        "name": "شعبة بن الحجاج",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ , متقن",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2779",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6931,
+                            "name": "يحيى القطان",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة متقن حافظ ، إمام قدوة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6931",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 6085,
+                                "name": "مسدد بن مسرهد",
+                                "grade": "thiqah",
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة حافظ",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6085",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (2)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=2",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "مجمع الزاوئد ومنبع الفوائد (1082)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=1082",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=2",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:3",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ قَدْرِ مَا يَكْفِي مِنَ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ",
+      "title_ur": "وضو اور غسل کے لیے پانی کی کفایت کر جانے والی مقدار کا بیان۔",
+      "title_en": "Chapter: The amount of water sufficient for wudu and ghusl"
+    },
+    "hadith_number": "3",
+    "numbering": {
+      "scheme": "default",
+      "number": 3,
+      "suffix": null,
+      "raw": "حدیث نمبر: 3"
+    },
+    "arabic": {
+      "with_tashkeel": "قَالَ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ : حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ ، عَنْ حُصَيْنٍ ، عَنْ يَزِيدَ الرَّقَاشِيِّ ، عَنِ امْرَأَةٍ مِنْ قَوْمِهِ أَنَّهَا كَانَتْ إِذَا حَجَّتْ مَرَّتْ عَلَى أُمِّ سَلَمَةَ رَضِيَ اللهُ عَنْهَا قَالَتْ: فَقُلْتُ لَهَا: «أَرِينِي الْإِنَاءَ الَّذِي كَانَ يَتَوَضَّأُ فِيهِ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ! قَالَتْ: فَأَخْرَجَتْهُ، فَقُلْتُ: هَذَا مَكُّوكُ الْمُفْتِي. فَقُلْتُ: أَرِينِي الْإِنَاءَ الَّذِي كَانَ يَغْتَسِلُ فِيهِ؟ فَأَخْرَجَتْهُ، فَقُلْتُ: هَذَا الْقَفِيزُ الْمُفْتِي، هُوَ قَدَحُ الشُّطَّارِ» . وَفِي إِسْنَادِهِ مَقَالٌ. يَزِيدُ ضَعِيفٌ، وَالْمَرْأَةُ لَمْ أَعْرِفْ حَالَهَا.",
+      "plain": "قال ابو بكر بن ابي شيبة : حدثنا محمد بن فضيل ، عن حصين ، عن يزيد الرقاشي ، عن امراة من قومه انها كانت إذا حجت مرت على ام سلمة رضي الله عنها قالت: فقلت لها: «اريني الإناء الذي كان يتوضا فيه رسول الله صلى الله عليه وسلم! قالت: فاخرجته، فقلت: هذا مكوك المفتي. فقلت: اريني الإناء الذي كان يغتسل فيه؟ فاخرجته، فقلت: هذا القفيز المفتي، هو قدح الشطار» . وفي إسناده مقال. يزيد ضعيف، والمراة لم اعرف حالها.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 3889,
+        "name_ar": "أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ"
+      },
+      {
+        "rawy_id": 5879,
+        "name_ar": "مُحَمَّدُ بْنُ فُضَيْلٍ"
+      },
+      {
+        "rawy_id": 1513,
+        "name_ar": "حُصَيْنٍ"
+      },
+      {
+        "rawy_id": 7032,
+        "name_ar": "يَزِيدَ الرَّقَاشِيِّ"
+      },
+      {
+        "rawy_id": 2,
+        "name_ar": "امْرَأَةٍ مِنْ قَوْمِهِ"
+      },
+      {
+        "rawy_id": 6741,
+        "name_ar": "أُمِّ سَلَمَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Yazid al-Raqashi narrates from a woman of his people that whenever she went for Hajj she would visit the Mother of the Believers, Sayyidah Umm Salamah (may Allah be pleased with her). She said: I said to her, \"Show me the vessel in which the Messenger of Allah (peace and blessings be upon him) used to perform ablution!\" So she brought out that vessel and showed it, whereupon I said (seeing its capacity), \"This is the makkuk of the mufti (that is, a particular measure according to the legal ruling).\" Then I said, \"Show me also the vessel in which he (peace and blessings be upon him) used to take the ritual bath (ghusl)?\" So she brought out that vessel too and showed it, whereupon I said, \"This is the qafiz of the mufti, and it is the qadah of the shuttar (that is, a large bowl in use among the brisk, active travellers of Iraq).\" There is criticism regarding the chain of this hadith, because the narrator named Yazid is da'if (weak), and the circumstances of the woman mentioned in it are also not known."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "یزید رقاشی اپنی قوم کی ایک خاتون سے روایت کرتے ہیں کہ وہ جب حج کے لیے جاتیں تو ام المؤمنین سیدہ ام سلمہ رضی اللہ عنہا کی خدمت میں حاضر ہوتیں، وہ بیان کرتی ہیں کہ میں نے ان سے عرض کیا ”مجھے وہ برتن دکھائیں جس میں رسول اللہ صلی اللہ علیہ وسلم وضو فرمایا کرتے تھے!“ تو انہوں نے وہ برتن نکال کر دکھایا جس پر میں نے (اس کی مقدار دیکھ کر) کہا ”یہ تو مکوکِ مفتی (یعنی شرعی فتویٰ کے مطابق ایک مخصوص پیمانہ) ہے“۔ پھر میں نے عرض کیا ”مجھے وہ برتن بھی دکھائیں جس میں آپ صلی اللہ علیہ وسلم غسل فرمایا کرتے تھے؟“ تو انہوں نے وہ برتن بھی نکال کر دکھایا جس پر میں نے کہا ”یہ تو قفیزِ مفتی ہے، اور یہی قدحِ شطار (یعنی عراق میں چاک و چوبند مسافروں میں رائج ایک بڑا پیالہ) ہے“۔ اس حدیث کی سند میں کلام ہے کیونکہ یزید نامی راوی ضعیف ہے اور اس میں مذکورہ خاتون کے حالاتِ زندگی بھی معلوم نہیں ہیں۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 3]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: فِي إِسْنَادِهِ مَقَالٌ . يَزِيدُ ضَعِيفٌ، وَالْمَرْأَةُ لَمْ أَعْرِفْ حَالَهَا .» «قال ابن حجر: في إسناده مقال يزيد ضعيف والمرأة لم أعرف حالها (المطالب العالية، ج 2، ص 69)» «أخرجه سنن الدارمي برقم: 3459، وأخرجه سنن سعيد بن منصور برقم: 46»",
+    "grading": "في إسناده مقال",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=3&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=3&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=3",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=3&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "585",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=585",
+        "sahabi_name": "يَزِيدَ الرَّقَاشِيِّ،",
+        "similarity_pct": 66,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "عَنِ امْرَأَةٍ مِنْ قَوْمِهِ \"أَنَّهَا كَانَتْ إِذَا حَجَّتْ مَرَّتْ عَلَى أُمِّ سَلَمَةَ، قَالَ: فَقَالَتْ لَهَا: أَرِينِي الْإِنَاءَ الَّذِي كَانَ يَتَوَضَّأُ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=3",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 6741,
+            "name": "هند بنت أبي أمية زوج رسول الله",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6741",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2,
+                "name": "[راو موضع إبهام]",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 7032,
+                    "name": "يزيد بن أبان الرقاشي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "زاهد ، ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7032",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 1513,
+                        "name": "حصين بن عبد الرحمن السلمي",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ، تغير حفظه في الآخر",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1513",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5879,
+                            "name": "محمد بن فضيل بن غزوان",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق عارف ، رمي بالتشيع",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5879",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 3889,
+                                "name": "أبو بكر ابن أبي شيبة",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (3)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "narrator",
+                "rawy_id": 7032,
+                "name": "يزيد بن أبان الرقاشي",
+                "grade": "daif",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "زاهد ، ضعيف",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7032",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 1513,
+                    "name": "حصين بن عبد الرحمن السلمي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ، تغير حفظه في الآخر",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1513",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 5879,
+                        "name": "محمد بن فضيل بن غزوان",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق عارف ، رمي بالتشيع",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5879",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3889,
+                            "name": "أبو بكر ابن أبي شيبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "إتحاف الخيرة المهرة بزوائد المسانيد العشرة (585)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=585",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:4",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ قَدْرِ مَا يَكْفِي مِنَ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ",
+      "title_ur": "وضو اور غسل کے لیے پانی کی کفایت کر جانے والی مقدار کا بیان۔",
+      "title_en": "Chapter: The amount of water sufficient for wudu and ghusl"
+    },
+    "hadith_number": "4",
+    "numbering": {
+      "scheme": "default",
+      "number": 4,
+      "suffix": null,
+      "raw": "حدیث نمبر: 4"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ الْحَارِثُ : حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ ، ثَنَا زَائِدَةُ ، عَنْ حُصَيْنِ بْنِ عَبْدِ الرَّحْمَنِ ، عَنْ يَزِيدَ الرَّقَاشِيِّ ، عَنِ امْرَأَةٍ مِنْ قَوْمِهِ قَالَتْ: دَخَلْتُ عَلَى أُمِّ سَلَمَةَ رَضِيَ اللهُ عَنْهَا فَقُلْتُ: أَرِينِي - فَذَكَرَهُ، وَفِيهِ أَنَّهَا قَالَتْ فِي إِنَاءِ الْغُسْلِ: هَذَا مَخْتُومٌ، يَعْنِي الصَّاعَ، وَقَالَتْ فِي إِنَاءِ الْوُضُوءِ: هَذَا رُبُعُ الْمُفْتِي. وَفِي إِسْنَادِهِ لِينٌ.",
+      "plain": "وقال الحارث : حدثنا يحيى بن ابي بكير ، ثنا زائدة ، عن حصين بن عبد الرحمن ، عن يزيد الرقاشي ، عن امراة من قومه قالت: دخلت على ام سلمة رضي الله عنها فقلت: اريني - فذكره، وفيه انها قالت في إناء الغسل: هذا مختوم، يعني الصاع، وقالت في إناء الوضوء: هذا ربع المفتي. وفي إسناده لين.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 13172,
+        "name_ar": "الْحَارِثُ"
+      },
+      {
+        "rawy_id": 6874,
+        "name_ar": "يَحْيَى بْنُ أَبِي بُكَيْرٍ"
+      },
+      {
+        "rawy_id": 2041,
+        "name_ar": "زَائِدَةُ"
+      },
+      {
+        "rawy_id": 1513,
+        "name_ar": "حُصَيْنِ بْنِ عَبْدِ الرَّحْمَنِ"
+      },
+      {
+        "rawy_id": 7032,
+        "name_ar": "يَزِيدَ الرَّقَاشِيِّ"
+      },
+      {
+        "rawy_id": 2,
+        "name_ar": "امْرَأَةٍ مِنْ قَوْمِهِ"
+      },
+      {
+        "rawy_id": 6741,
+        "name_ar": "أُمِّ سَلَمَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Yazid al-Raqashi narrates from a woman of his people that she said: I visited the Mother of the Believers, Sayyidah Umm Salamah (may Allah be pleased with her), and said, Show me (the vessels used by the Prophet (peace and blessings be upon him)). Then the narrator mentioned the whole hadith, in which it is mentioned that Sayyidah Umm Salamah (may Allah be pleased with her) said about the vessel for the ritual bath: \"This is a makhtum,\" meaning a vessel with the capacity of one sa'; and she said about the vessel for ablution: \"This is a quarter of the mufti (a measure of that name),\" meaning that its capacity is equal to one mudd. There is some weakness in the chain of this hadith."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "یزید الرقاشی اپنی قوم کی ایک خاتون سے روایت کرتے ہیں کہ انہوں نے بیان کیا کہ میں ام المؤمنین سیدہ ام سلمہ رضی اللہ عنہا کی خدمت میں حاضر ہوئی اور عرض کی کہ مجھے (نبی کریم صلی اللہ علیہ وسلم کے استعمال کے برتن) دکھائیں، پھر راوی نے پوری حدیث ذکر کی جس میں یہ تذکرہ ہے کہ سیدہ ام سلمہ رضی اللہ عنہا نے غسل کے برتن کے متعلق فرمایا: ”یہ مختوم ہے“ یعنی اس سے مراد ایک صاع کی مقدار کا برتن ہے، اور انہوں نے وضو کے برتن کے متعلق فرمایا: ”یہ مفتی (نامی پیمانے) کا چوتھائی حصہ ہے“ یعنی اس کی مقدار ایک مد کے برابر ہے؛ اور اس حدیث کی سند میں قدرے کمزوری پائی جاتی ہے۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 4]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: فِي إِسْنَادِهِ لِينٌ .» «قال ابن حجر: وفي إسناده لين (المطالب العالية، ج 2، ص 71)» «أورده ابن حجر فى \"المطالب العالية\"، 3، 4»",
+    "grading": "في إسناده لين",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=4&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=4&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=4",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=4&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "585",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=585",
+        "sahabi_name": "يَزِيدَ الرَّقَاشِيِّ،",
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "عَنِ امْرَأَةٍ مِنْ قَوْمِهِ \"أَنَّهَا كَانَتْ إِذَا حَجَّتْ مَرَّتْ عَلَى أُمِّ سَلَمَةَ، قَالَ: فَقَالَتْ لَهَا: أَرِينِي الْإِنَاءَ الَّذِي كَانَ يَتَوَضَّأُ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=4",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 6741,
+            "name": "هند بنت أبي أمية زوج رسول الله",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6741",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2,
+                "name": "[راو موضع إبهام]",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 7032,
+                    "name": "يزيد بن أبان الرقاشي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "زاهد ، ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7032",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 1513,
+                        "name": "حصين بن عبد الرحمن السلمي",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ، تغير حفظه في الآخر",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1513",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2041,
+                            "name": "زائدة بن قدامة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ثبت ، صاحب سنة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2041",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 6874,
+                                "name": "يحيى بن أبي بكير",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة .",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6874",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 13172,
+                                    "name": "الحارث بن محمد بن أبي أسامة",
+                                    "grade": "saduq",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "الحافظ الصدوق العالم",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13172",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "المطالب العالية بزوائد المسانيد الثمانية (4)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=4",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "narrator",
+                "rawy_id": 7032,
+                "name": "يزيد بن أبان الرقاشي",
+                "grade": "daif",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "زاهد ، ضعيف",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7032",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 1513,
+                    "name": "حصين بن عبد الرحمن السلمي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ، تغير حفظه في الآخر",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1513",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 5879,
+                        "name": "محمد بن فضيل بن غزوان",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق عارف ، رمي بالتشيع",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5879",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3889,
+                            "name": "أبو بكر ابن أبي شيبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "إتحاف الخيرة المهرة بزوائد المسانيد العشرة (585)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=585",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=4",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:5",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ قَدْرِ مَا يَكْفِي مِنَ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ",
+      "title_ur": "وضو اور غسل کے لیے پانی کی کفایت کر جانے والی مقدار کا بیان۔",
+      "title_en": "Chapter: The amount of water sufficient for wudu and ghusl"
+    },
+    "hadith_number": "5",
+    "numbering": {
+      "scheme": "default",
+      "number": 5,
+      "suffix": null,
+      "raw": "حدیث نمبر: 5"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ أَبُو بَكْرٍ : حَدَّثَنَا الْفَضْلُ بْنُ دُكَيْنٍ ، ثَنَا مُحَمَّدُ بْنُ أَبِي حَفْصٍ الْعَطَّارُ ، عَنِ الْبَهِيِّ ، عَنِ السُّدِّيِّ ، عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا قَالَتْ: «إِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ» تَوَضَّأَ بِكُوزٍ» . وَإِسْنَادُهُ حَسَنٌ. كذا في طبعة دار العاصمة، ولعل الصواب (عن السدي عن البهي) كما جاء في مصادر التخريج عند أبي شيبة في المصنف، وينظر مصادر الترجمة كتهذيب الكمال وتاريخ الإسلام وتحفة التحصيل وغيرهم، والله أعلم.",
+      "plain": "وقال ابو بكر : حدثنا الفضل بن دكين ، ثنا محمد بن ابي حفص العطار ، عن البهي ، عن السدي ، عن عائشة رضي الله عنها قالت: «إن رسول الله صلى الله عليه وسلم» توضا بكوز» . وإسناده حسن. كذا في طبعة دار العاصمة، ولعل الصواب (عن السدي عن البهي) كما جاء في مصادر التخريج عند ابي شيبة في المصنف، وينظر مصادر الترجمة كتهذيب الكمال وتاريخ الإسلام وتحفة التحصيل وغيرهم، والله اعلم.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 3889,
+        "name_ar": "أَبُو بَكْرٍ"
+      },
+      {
+        "rawy_id": 5093,
+        "name_ar": "الْفَضْلُ بْنُ دُكَيْنٍ"
+      },
+      {
+        "rawy_id": 18724,
+        "name_ar": "مُحَمَّدُ بْنُ أَبِي حَفْصٍ الْعَطَّارُ"
+      },
+      {
+        "rawy_id": 3521,
+        "name_ar": "الْبَهِيِّ"
+      },
+      {
+        "rawy_id": 669,
+        "name_ar": "السُّدِّيِّ"
+      },
+      {
+        "rawy_id": 3026,
+        "name_ar": "عَائِشَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyidah Aishah (may Allah be pleased with her): \"Indeed, the Messenger of Allah (peace and blessings be upon him) performed ablution from a kuz of water (that is, a small vessel of clay or metal).\" The chain of this narration is hasan (good)."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدہ عائشہ رضی اللہ عنہا سے روایت ہے کہ ”بے شک رسول اللہ صلی اللہ علیہ وسلم نے پانی کے ایک کوزے (یعنی مٹی یا دھات کے چھوٹے برتن) سے وضو فرمایا۔“ اس روایت کی سند حسن ہے۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 5]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: إِسْنَادُهُ حَسَنٌ .» «قال الهيثمي: فيه محمد بن أبي حفص العطار قال الأزدي يتكلمون فيه (مجمع الزوائد ومنبع الفوائد، ج 1، ص 219)» «قال ابن حجر: إسناده حسن (المطالب العالية، ج 2، ص 72)» «أخرجه سنن أبي داود برقم: 42، وأخرجه سنن ابن ماجه برقم: 327، وأخرجه مسند أحمد برقم: 24122، وأخرجه مجمع الزوائد ومنبع الفوائد برقم: 1244، وأخرجه إتحاف الخيرة المهرة بزوائد المسانيد العشرة برقم: 587»",
+    "grading": "إسناده حسن",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": 1,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=5&bookid=46",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=5&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=5",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=5&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 46,
+        "target_book_name": "المطالب العالية بزوائد المسانيد الثمانية",
+        "target_hadith_number": "1405",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=1405",
+        "sahabi_name": "أَبِي هُرَيْرَةَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "عَنِ النَّبِيِّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - قَالَ : إِنَّ الشَّرُودَ يُرَدُّ ، يَعْنِي : الْبَعِيرَ الشَّرُودَ . كذا …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=5",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3026,
+            "name": "عائشة بنت أبي بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين ، أفقه النساء مطلقا",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3026",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 669,
+                "name": "السدي الكبير",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق ، يهم ، ورمي بالتشيع",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=669",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 3521,
+                    "name": "عبد الله البهي مولى مصعب بن الزبير",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق يخطئ",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3521",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 18724,
+                        "name": "محمد بن عمر بن أبي حفص العطار",
+                        "grade": null,
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=18724",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5093,
+                            "name": "الفضل بن دكين",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ثبت",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5093",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 3889,
+                                "name": "أبو بكر ابن أبي شيبة",
+                                "grade": "thiqah",
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (5)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=5",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=5",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:6",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ قَدْرِ مَا يَكْفِي مِنَ الْمَاءِ لِلْوُضُوءِ وَالْغُسْلِ",
+      "title_ur": "وضو اور غسل کے لیے پانی کی کفایت کر جانے والی مقدار کا بیان۔",
+      "title_en": "Chapter: The amount of water sufficient for wudu and ghusl"
+    },
+    "hadith_number": "6",
+    "numbering": {
+      "scheme": "default",
+      "number": 6,
+      "suffix": null,
+      "raw": "حدیث نمبر: 6"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ أَبُو يَعْلَى : حَدَّثَنَا سُرَيْجُ بْنُ يُونُسَ ، ثَنَا عَلِيُّ بْنُ ثَابِتٍ ، عَنِ الصَّلْتِ بْنِ دِينَارٍ ، عَنْ شَهْرِ بْنِ حَوْشَبٍ ، عَنْ أَبِي أُمَامَةَ رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «تَوَضَّأَ بِنِصْفِ مُدٍّ» . وَفِي إِسْنَادِهِ مَقَالٌ.",
+      "plain": "وقال ابو يعلى : حدثنا سريج بن يونس ، ثنا علي بن ثابت ، عن الصلت بن دينار ، عن شهر بن حوشب ، عن ابي امامة رضي الله عنه عن النبي صلى الله عليه وسلم «توضا بنصف مد» . وفي إسناده مقال.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 12390,
+        "name_ar": "أَبُو يَعْلَى"
+      },
+      {
+        "rawy_id": 2276,
+        "name_ar": "سُرَيْجُ بْنُ يُونُسَ"
+      },
+      {
+        "rawy_id": 4509,
+        "name_ar": "عَلِيُّ بْنُ ثَابِتٍ"
+      },
+      {
+        "rawy_id": 2923,
+        "name_ar": "الصَّلْتِ بْنِ دِينَارٍ"
+      },
+      {
+        "rawy_id": 2819,
+        "name_ar": "شَهْرِ بْنِ حَوْشَبٍ"
+      },
+      {
+        "rawy_id": 2895,
+        "name_ar": "أَبِي أُمَامَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Abu Umamah (may Allah be pleased with him) that the Prophet (peace and blessings be upon him) \"performed ablution with half a mudd (a specific measure of water, which comes to half of what fills both palms of an average person),\" and there is criticism (jarh and weakness), from a technical standpoint, regarding the chain of this hadith."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا ابوامامہ رضی اللہ عنہ سے روایت ہے کہ نبی کریم صلی اللہ علیہ وسلم نے ”نصف مُد (پانی کی ایک مخصوص مقدار جو کہ ایک اوسط شخص کی دونوں ہتھیلیوں بھر پانی کا آدھا حصہ بنتی ہے) کے ساتھ وضو فرمایا“، اور اس حدیث کی سند میں علمی و فنی اعتبار سے کلام (جرح و ضعف) پایا جاتا ہے۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 6]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: فِي إِسْنَادِهِ مَقَالٌ .» «قال ابن حجر: وفي إسناده الصلت بن دينار وهو متروك (التلخيص الحبير في تخريج أحاديث الرافعي الكبير، ج 1، ص 255)» «قال ابن عدي: ضعفه بهما الصلت بن دينار شهر بن حوشب (الإعلام بسنته عليه الصلاة والسلام بشرح سنن ابن ماجه الإمام، ج 1، ص 75)» «قال ابن الملقن: في إسناده الصلت بن دينار وهو متروك (البدر المنير في تخريج الأحاديث والآثار الواقعة في الشرح الكبير، ج 2، ص 601)» «قال ابن حجر: في إسناده مقال (المطالب العالية، ج 2، ص 74)» «أخرجه المعجم الكبير للطبراني برقم: 8071، وأخرجه مجمع الزوائد ومنبع الفوائد برقم: 1106، وأخرجه إتحاف الخيرة المهرة بزوائد المسانيد العشرة برقم: 588»",
+    "grading": "في إسناده متروك",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=6&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=6&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=6",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=6&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "8040",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=8040",
+        "sahabi_name": "أَبِي أُمَامَةَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "أَنَّ رَسُولَ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - تَوَضَّأَ بِنِصْفِ مُدٍّ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=6",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 2895,
+            "name": "أبو أمامة الباهلي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2895",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2819,
+                "name": "شهر بن حوشب",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق , كثير الإرسال والأوهام",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2819",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2923,
+                    "name": "الصلت بن دينار الهنائي",
+                    "grade": "matruk",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "متروك ، ناصبي",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2923",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 4509,
+                        "name": "علي بن ثابت الجزري",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق ، ربما أخطأ",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4509",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2276,
+                            "name": "سريج بن يونس المروزي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة عابد",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2276",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12390,
+                                "name": "أبو يعلى الموصلي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة مشهور",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12390",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (6)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=6",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "narrator",
+                "rawy_id": 1373,
+                "name": "أبو غالب البصري صاحب أبي أمامة",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق يخطئ",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1373",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2923,
+                    "name": "الصلت بن دينار الهنائي",
+                    "grade": "matruk",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "متروك ، ناصبي",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2923",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2181,
+                        "name": "زيد بن الحباب العكلي",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "وهو صدوق ، يخطئ في حديث الثوري",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2181",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2679,
+                            "name": "سهل بن عثمان العسكري",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "أحد الحفاظ ، له غرائب",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2679",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 13375,
+                                "name": "الحسين بن إسحاق التستري",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "كان من الحفاظ الرحالة",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13375",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الكبير للطبراني (8040)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=8040",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=6",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:7",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 3,
+      "title_ar": "بَابُ الْغَدِيرِ يَقَعُ فِيهِ الْجِيفَةُ وَحُكْمِ الْمَاءِ الرَّاكِدِ",
+      "title_ur": "تالاب میں مردار گرنے اور ٹھہرے ہوئے پانی کے حکم کا بیان۔",
+      "title_en": "Chapter: A pond into which a carcass falls, and the ruling on stagnant water"
+    },
+    "hadith_number": "7",
+    "numbering": {
+      "scheme": "default",
+      "number": 7,
+      "suffix": null,
+      "raw": "حدیث نمبر: 7"
+    },
+    "arabic": {
+      "with_tashkeel": "وَحَكَمُ الْمَاءِ الرَّاكِدِ قَالَ مُسَدَّدٌ : حَدَّثَنَا إِسْمَاعِيلُ ، ثَنَا عَوْفٌ ، حَدَّثَنِي شَيْخٌ كَانَ يَقْضِي عَلَيْنَا فِي مَسْجِدِ الْأَشْيَاخِ قَبْلَ وَقْعَةِ ابْنِ الْأَشْعَثِ قَالَ: بَلَغَنِي أَنَّ أَصْحَابَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانُوا فِي مَسِيرٍ، فَانْتَهَوْا إِلَى غَدِيرٍ فِي نَاحِيَةٍ مِنْهُ جِيفَةٌ، فَأَمْسَكُوا عَنْهُ حَتَّى جَاءَهُمْ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالُوا: يَا رَسُولَ اللهِ، هَذَا الْغَدِيرُ فِي نَاحِيَةٍ مِنْهُ جِيفَةٌ؟ فَقَالَ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اسْقُوا وَاسْتَقُوا ; فَإِنَّ الْمَاءَ يَحِلُّ وَلَا يَحْرُمُ» . سَنَدٌ ضَعِيفٌ.",
+      "plain": "وحكم الماء الراكد قال مسدد : حدثنا إسماعيل ، ثنا عوف ، حدثني شيخ كان يقضي علينا في مسجد الاشياخ قبل وقعة ابن الاشعث قال: بلغني ان اصحاب رسول الله صلى الله عليه وسلم كانوا في مسير، فانتهوا إلى غدير في ناحية منه جيفة، فامسكوا عنه حتى جاءهم رسول الله صلى الله عليه وسلم، فقالوا: يا رسول الله، هذا الغدير في ناحية منه جيفة؟ فقال صلى الله عليه وسلم: «اسقوا واستقوا ; فإن الماء يحل ولا يحرم» . سند ضعيف.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6085,
+        "name_ar": "مُسَدَّدٌ"
+      },
+      {
+        "rawy_id": 634,
+        "name_ar": "إِسْمَاعِيلُ"
+      },
+      {
+        "rawy_id": 4952,
+        "name_ar": "عَوْفٌ"
+      },
+      {
+        "rawy_id": 2,
+        "name_ar": "شَيْخٌ"
+      },
+      {
+        "rawy_id": 5530,
+        "name_ar": "ابْنِ الْأَشْعَثِ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from an elderly man (shaykh) who used to be a judge in the Mosque of al-Ashyakh before the affair of Ibn al-Ash'ath, that he said: It reached me that the Companions of the Messenger of Allah (peace and blessings be upon him), during a journey, reached a pool at one edge of which lay a carcass, so they held back from using it until the Messenger of Allah (peace and blessings be upon him) came to them. They said: \"O Messenger of Allah, at one corner of this pool there lies a carcass?\" He (peace and blessings be upon him) said: \"Drink yourselves and give others (that is, your animals) to drink, for water remains lawful and does not become unlawful (merely because of this).\" Its chain is weak."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "ایک بزرگ (شیخ) جو ابن الاشعث کے واقعے سے پہلے مسجد الاشیاخ میں قاضی تھے، سے روایت ہے کہ انہوں نے کہا: مجھے یہ بات پہنچی ہے کہ رسول اللہ صلی اللہ علیہ وسلم کے صحابہ کرام ایک سفر کے دوران ایک ایسے تالاب پر پہنچے جس کے ایک کنارے پر مردار پڑا ہوا تھا، تو وہ اس کے استعمال سے رک گئے یہاں تک کہ رسول اللہ صلی اللہ علیہ وسلم ان کے پاس تشریف لائے، تو انہوں نے عرض کیا: ”اے اللہ کے رسول! اس تالاب کے ایک گوشے میں تو مردار پڑا ہے؟“ تو آپ صلی اللہ علیہ وسلم نے ارشاد فرمایا: «اسْقُوا وَاسْتَقُوا ; فَإِنَّ الْمَاءَ يَحِلُّ وَلَا يَحْرُمُ» ”تم خود بھی پانی پیو اور دوسروں (یعنی اپنے جانوروں) کو بھی پلاؤ؛ کیونکہ پانی تو حلال ہی ہوتا ہے اور وہ (محض اس وجہ سے) حرام نہیں ہوتا۔“ اس کی سند ضعیف ہے۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 7]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:قال ابن حجر: سَنَدٌ ضَعِيفٌ .» «قال ابن حجر: سند ضعيف (المطالب العالية، ج 2، ص 76)» «أخرجه مصنف ابن أبي شيبة برقم: 2، وأخرجه إتحاف الخيرة المهرة بزوائد المسانيد العشرة برقم: 418، 3717»",
+    "grading": "سنده ضعيف",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 3,
+      "shawahid_count": null,
+      "takhreej_count": 3,
+      "jadwal_count": 3,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=7&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=7&bookid=46",
+        "isnad_tree": null,
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=7&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 33,
+        "target_book_name": "مصنف ابن ابی شیبہ",
+        "target_hadith_number": "1518",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=33&hadith_number=1518",
+        "sahabi_name": "عَوْفٍ الْأَعْرَابِيِّ",
+        "similarity_pct": null,
+        "grading": "إسناده مجهول",
+        "matn_preview": "حَدَّثَنَا فِي مَجْلِسِ الْأَشْيَاخِ قَبْلَ وَقْعَةِ ابْنِ الْأَشْعَثِ شَيْخٌ فَكَانَ يَقُصُّ عَلَيْنَا قَالَ : بَلَغَنِي أَنَّ أَصْحَابَ رَسُولِ اللَّهِ صَلَّى …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "418",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=418",
+        "sahabi_name": "عَوْفٌ",
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "حَدَّثَنِي شَيْخٌ كَانَ يَقُصُّ عَلَيْنَا فِي مَسْجِدِ الْأَشْيَاخِ قَبْلَ وَقْعَةِ ابْنِ الْأَشْعَثِ، قَالَ: \"بَلَغَنِي أَنَّ أَصْحَابَ رَسُولِ اللَّهِ صَلَّى اللَّهُ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "3717",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=3717",
+        "sahabi_name": "عَوْفٌ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "حَدَّثَنِي شَيْخٌ - كَانَ يَقُصُّ عَلَيْنَا فِي مَسْجِدِ الْأَشْيَاخِ قَبْلَ وَقْعَةِ ابْنِ الْأَشْعَثِ - قَالَ: \"بَلَغَنِي أَنَّ أَصْحَابَ رَسُولِ اللَّهِ …"
+      }
+    ],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=7",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:8",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 3,
+      "title_ar": "بَابُ الْغَدِيرِ يَقَعُ فِيهِ الْجِيفَةُ وَحُكْمِ الْمَاءِ الرَّاكِدِ",
+      "title_ur": "تالاب میں مردار گرنے اور ٹھہرے ہوئے پانی کے حکم کا بیان۔",
+      "title_en": "Chapter: A pond into which a carcass falls, and the ruling on stagnant water"
+    },
+    "hadith_number": "8",
+    "numbering": {
+      "scheme": "default",
+      "number": 8,
+      "suffix": null,
+      "raw": "حدیث نمبر: 8"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ ابْنُ أَبِي شَيْبَةَ : حَدَّثَنَا عَلِيُّ بْنُ هَاشِمٍ وَقَالَ أَحْمَدُ بْنُ مَنِيعٍ : حَدَّثَنَا هُشَيْمٌ كِلَاهُمَا عَنِ ابْنِ أَبِي لَيْلَى ، عَنْ أَبِي الزُّبَيْرِ ، عَنْ جَابِرٍ رَضِيَ اللهُ عَنْهُ قَالَ: «كُنَّا نَسْتَحِبُّ أَنْ نَأْخُذَ مِنْ مَاءِ الْغَدِيرِ نَغْتَسِلُ بِهِ فِي نَاحِيَةٍ ; لِلنَّهْيِ عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ» .",
+      "plain": "وقال ابن ابي شيبة : حدثنا علي بن هاشم وقال احمد بن منيع : حدثنا هشيم كلاهما عن ابن ابي ليلى ، عن ابي الزبير ، عن جابر رضي الله عنه قال: «كنا نستحب ان ناخذ من ماء الغدير نغتسل به في ناحية ; للنهي عن البول في الماء الراكد» .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 3889,
+        "name_ar": "ابْنُ أَبِي شَيْبَةَ"
+      },
+      {
+        "rawy_id": 4601,
+        "name_ar": "عَلِيُّ بْنُ هَاشِمٍ"
+      },
+      {
+        "rawy_id": 499,
+        "name_ar": "أَحْمَدُ بْنُ مَنِيعٍ"
+      },
+      {
+        "rawy_id": 6709,
+        "name_ar": "هُشَيْمٌ"
+      },
+      {
+        "rawy_id": 5717,
+        "name_ar": "ابْنِ أَبِي لَيْلَى"
+      },
+      {
+        "rawy_id": 5914,
+        "name_ar": "أَبِي الزُّبَيْرِ"
+      },
+      {
+        "rawy_id": 1091,
+        "name_ar": "جَابِرٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Jabir (may Allah be pleased with him) that he said: \"We used to consider it recommended and preferable to take some water from the collected water of a pool or pond and bathe with it, moving aside to one side; and this practice was due to the prohibition that has come regarding urinating in stagnant water.\""
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا جابر رضی اللہ عنہ سے روایت ہے کہ انہوں نے فرمایا: ”ہم اس بات کو مستحب اور پسندیدہ خیال کرتے تھے کہ تالاب یا جوہڑ کے جمع شدہ پانی سے کچھ پانی لے کر ایک جانب ہٹ کر غسل کریں؛ اور یہ طرزِ عمل اس ممانعت کی وجہ سے تھا جو ٹھہرے ہوئے پانی میں پیشاب کرنے کے بارے میں وارد ہوئی ہے۔“ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 8]"
+      }
+    ],
+    "takhreej": "«أخرجه البيهقي فى «سننه الكبير» برقم: 1159، وأورده ابن حجر فى \"المطالب العالية\" برقم: 8، وأخرجه ابن أبى شيبة فى «مصنفه» برقم: 1506، 1507، وأورده ابن حجر فى \"المطالب العالية\"، 8/2»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 2,
+      "shawahid_count": null,
+      "takhreej_count": 2,
+      "jadwal_count": 2,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=8&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=8&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=8",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=8&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 33,
+        "target_book_name": "مصنف ابن ابی شیبہ",
+        "target_hadith_number": "1511",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=33&hadith_number=1511",
+        "sahabi_name": "جَابِرٍ",
+        "similarity_pct": 100,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "كُنَّا نَسْتَحِبُّ أَنْ نَأْخُذَ مِنْ مَاءِ الْغَدِيرِ وَنَغْتَسِلَ بِهِ فِي نَاحِيَةٍ \""
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "425",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=425",
+        "sahabi_name": "جَابِرٍ",
+        "similarity_pct": 79,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "كُنَّا نَسْتَحِبُّ أَنْ نَأْخُذَ مِنْ مَاءِ الْغَدِيرِ وَنَغْتَسِلُ بِهِ فِي نَاحِيَةٍ، وَقَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 3,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=8",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 1091,
+            "name": "جابر بن عبد الله بن عمرو بن حرام الأنصاري",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1091",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 5914,
+                "name": "أبو الزبير المكي",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق إلا أنه يدلس",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5914",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 5717,
+                    "name": "محمد بن عبد الرحمن بن أبي ليلى",
+                    "grade": "saduq",
+                    "is_madar": true,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق ، سيئ الحفظ جدا",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5717",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6709,
+                        "name": "هشيم بن بشير",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ثبت كثير التدليس والإرسال الخفي",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6709",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 499,
+                            "name": "أحمد بن منيع البغوي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=499",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 4601,
+                                "name": "علي بن هاشم العائذي",
+                                "grade": "saduq",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "صدوق يتشيع",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4601",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 3889,
+                                    "name": "أبو بكر ابن أبي شيبة",
+                                    "grade": "thiqah",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "المطالب العالية بزوائد المسانيد الثمانية (8)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=8",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "narrator",
+                        "rawy_id": 4601,
+                        "name": "علي بن هاشم العائذي",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق يتشيع",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4601",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3889,
+                            "name": "أبو بكر ابن أبي شيبة",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ ، صاحب تصانيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3889",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "إتحاف الخيرة المهرة بزوائد المسانيد العشرة (425)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=425",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "book_ref",
+                        "rawy_id": null,
+                        "name": "مصنف ابن ابي شيبه (1511)",
+                        "grade": null,
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=33&hadith_number=1511",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=8",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:9",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 3,
+      "title_ar": "بَابُ الْغَدِيرِ يَقَعُ فِيهِ الْجِيفَةُ وَحُكْمِ الْمَاءِ الرَّاكِدِ",
+      "title_ur": "تالاب میں مردار گرنے اور ٹھہرے ہوئے پانی کے حکم کا بیان۔",
+      "title_en": "Chapter: A pond into which a carcass falls, and the ruling on stagnant water"
+    },
+    "hadith_number": "9",
+    "numbering": {
+      "scheme": "default",
+      "number": 9,
+      "suffix": null,
+      "raw": "حدیث نمبر: 9"
+    },
+    "arabic": {
+      "with_tashkeel": "وَقَالَ إِسْحَاقُ : أَنَا سُفْيَانُ ، عَنْ مَنْبُوذٍ ، عَنْ أُمِّهِ قَالَتْ: «كُنَّا نُسَافِرُ مَعَ مَيْمُونَةَ فَتَنْزِلُ عَلَى الْغُدْرَانِ فِيهَا الْجِعْلَانُ وَالْبَعْرُ، فَنَسْتَقِي لَهَا مِنْهُ، لَا تَرَى بِذَلِكَ بَأْسًا» .",
+      "plain": "وقال إسحاق : انا سفيان ، عن منبوذ ، عن امه قالت: «كنا نسافر مع ميمونة فتنزل على الغدران فيها الجعلان والبعر، فنستقي لها منه، لا ترى بذلك باسا» .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 549,
+        "name_ar": "إِسْحَاقُ"
+      },
+      {
+        "rawy_id": 2478,
+        "name_ar": "سُفْيَانُ"
+      },
+      {
+        "rawy_id": 6338,
+        "name_ar": "مَنْبُوذٍ"
+      },
+      {
+        "rawy_id": 797,
+        "name_ar": "أُمِّهِ"
+      },
+      {
+        "rawy_id": 6480,
+        "name_ar": "مَيْمُونَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Manbudh narrates from his mother that she said: \"We used to travel with the Mother of the Believers, Sayyidah Maymunah (may Allah be pleased with her), and (during the journey) she would camp by pools and ponds in which there were dung beetles and animal droppings; then we would draw water for her from them, and she saw no harm or objection in (using) it.\""
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "منبوذ اپنی والدہ سے روایت کرتے ہیں کہ انہوں نے بیان کیا: ”ہم ام المومنین سیدہ میمونہ رضی اللہ عنہا کے ہمراہ سفر کیا کرتے تھے، تو وہ (دورانِ سفر) ایسے تالابوں اور جوہڑوں پر پڑاؤ کرتیں جن میں گوبر کے کیڑے اور جانوروں کا فضلہ (مینگنیاں وغیرہ) موجود ہوتا تھا، پھر ہم ان کے لیے اسی میں سے پانی بھر لاتے تھے اور وہ اس (پانی کے استعمال) میں کوئی حرج یا قباحت محسوس نہیں کرتی تھیں۔“ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 9]"
+      }
+    ],
+    "takhreej": "«أخرجه البيهقي فى «سننه الكبير» برقم: 1243، وأورده ابن حجر فى \"المطالب العالية\"، 9، وأخرجه عبد الرزاق فى «مصنفه» برقم: 297، وأخرجه ابن أبى شيبة فى «مصنفه» برقم: 1518»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=9",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=9",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 6480,
+            "name": "ميمونة بنت الحارث زوج رسول الله",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين تزوجها النبي صلى الله عليه وسلم بعد خديجة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6480",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 797,
+                "name": "أم منبوذ بنت محيصة",
+                "grade": "maqbul",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "مقبولة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=797",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6338,
+                    "name": "منبوذ بن أبي سليمان السامي",
+                    "grade": "maqbul",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "مقبول",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6338",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2478,
+                        "name": "سفيان بن عيينة",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ فقيه , إمام حجة إلا أنه تغير حفظه بأخرة , وكان ربما دلس لكن عن الثقات",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2478",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 549,
+                            "name": "إسحاق ابن راهويه",
+                            "grade": "thiqah",
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ مجتهد",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=549",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "المطالب العالية بزوائد المسانيد الثمانية (9)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=9",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=9",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  },
+  {
+    "id": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah:10",
+    "book": {
+      "id": 46,
+      "slug": "al-matalib-al-aliyah-bi-zawaid-al-masanid-al-thamaniyah",
+      "name_ar": "المطالب العالية بزوائد المسانيد الثمانية",
+      "name_en": "Al-Matalib al-‘Aliyah bi-Zawa’id al-Masanid al-Thamaniyah"
+    },
+    "chapter": {
+      "id": 2451,
+      "number": 1,
+      "title_ar": "كِتَابُ الطَّهَارَةِ",
+      "title_ur": "طہارت کے احکام و مسائل کا بیان۔",
+      "title_en": "Book of Purification"
+    },
+    "bab": {
+      "number": 4,
+      "title_ar": "بَابُ الْمَاءِ الْمُسْتَعْمَلِ",
+      "title_ur": "مستعمل پانی یعنی وہ پانی جس سے وضو یا غسل کر لیا گیا ہو، اس کے احکام و مسائل کا بیان۔",
+      "title_en": "Chapter: Used water"
+    },
+    "hadith_number": "10",
+    "numbering": {
+      "scheme": "default",
+      "number": 10,
+      "suffix": null,
+      "raw": "حدیث نمبر: 10"
+    },
+    "arabic": {
+      "with_tashkeel": "مُسَدَّدٌ : حَدَّثَنَا مُعْتَمِرٌ ، سَمِعْتُ أَبِي يَقُولُ: سَمِعْتُ شَيْخًا يُحَدِّثُ عَنْ جَابِرِ بْنِ عَمْرٍو رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أُتِيَ بِمَاءٍ، وَفِي الْمَاءِ قِلَّةٌ، «فَتَوَضَّأَ فِي جَوْفِ الْإِنَاءِ، ثُمَّ أَمَرَ بِهِ فَنُضِحَ عَلَى الْقَوْمِ» فَسَعُدَ فِي أَنْفُسِنَا مَنْ أَصَابَهُ ذَلِكَ الْمَاءُ. قَالَ: وَأُرَاهُ قَدْ أَصَابَ الْقَوْمَ كُلَّهُمْ، ثُمَّ قَامَ يُصَلِّي بِهِمْ صَلَاةَ الصُّبْحِ. وَفِي إِسْنَادِهِ شَيْخٌ. كذا في طبعة دار العاصمة، والصواب: (عائذ بن عمرو)",
+      "plain": "مسدد : حدثنا معتمر ، سمعت ابي يقول: سمعت شيخا يحدث عن جابر بن عمرو رضي الله عنه ان النبي صلى الله عليه وسلم اتي بماء، وفي الماء قلة، «فتوضا في جوف الإناء، ثم امر به فنضح على القوم» فسعد في انفسنا من اصابه ذلك الماء. قال: واراه قد اصاب القوم كلهم، ثم قام يصلي بهم صلاة الصبح. وفي إسناده شيخ. كذا في طبعة دار العاصمة، والصواب: (عائذ بن عمرو)",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6085,
+        "name_ar": "مُسَدَّدٌ"
+      },
+      {
+        "rawy_id": 6257,
+        "name_ar": "مُعْتَمِرٌ"
+      },
+      {
+        "rawy_id": 2609,
+        "name_ar": "أَبِي"
+      },
+      {
+        "rawy_id": 2,
+        "name_ar": "شَيْخًا"
+      },
+      {
+        "rawy_id": 3021,
+        "name_ar": "جَابِرِ بْنِ عَمْرٍو"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Jabir bin Amr (may Allah be pleased with him) that a little water was brought to the Prophet (peace and blessings be upon him), so he (peace and blessings be upon him) \"performed ablution inside the vessel itself, then gave an order concerning it (the remaining water), and it was sprinkled over all the people.\" Whoever among us was reached by that water considered it a great good fortune and blessing for himself. The narrator said: I think that the water reached everyone present. Then he (peace and blessings be upon him) stood up for prayer and led them in the dawn (Fajr) prayer. In the chain of this hadith there is an unidentified shaykh."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا جابر بن عمرو رضی اللہ عنہ سے روایت ہے کہ نبی کریم صلی اللہ علیہ وسلم کی خدمتِ اقدس میں تھوڑا سا پانی لایا گیا، تو آپ صلی اللہ علیہ وسلم نے ”برتن کے اندر ہی وضو فرمایا، پھر اس (بچے ہوئے پانی) کے متعلق حکم دیا تو اسے تمام لوگوں پر چھڑک دیا گیا“، پس ہم میں سے جس کسی کو بھی وہ پانی پہنچا اس نے اپنے تئیں اسے بڑی خوش بختی اور سعادت مندی خیال کیا؛ راوی کہتے ہیں کہ میرا گمان ہے کہ وہ پانی تمام حاضرین کو پہنچ گیا تھا، پھر آپ صلی اللہ علیہ وسلم نماز کے لیے کھڑے ہوئے اور انہیں صبح کی نماز پڑھائی؛ اور اس حدیث کی سند میں ایک غیر معروف شیخ موجود ہے۔ [المطالب العالية بزوائد المسانيد الثمانية/كتاب الطهارة/حدیث: 10]"
+      }
+    ],
+    "takhreej": "«حکم الحدیث المطالب العالیہ محققاً تنسیق د. سعد بن ناصر بن عبد العزيز الشَّثري- مکتبہ شاملہ:إسناده ضعيف۔ قال ابن حجر: وَفِي إِسْنَادِهِ شَيْخٌ .» «أخرجه أحمد فى «مسنده» برقم: 20970، وأورده ابن حجر فى \"المطالب العالية\"، 10، وأخرجه الطبراني فى «الكبير» برقم: 34»",
+    "grading": "إسناده ضعيف ۔ قال ابن حجر: وفي إسناده شيخ",
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 3,
+      "shawahid_count": null,
+      "takhreej_count": 3,
+      "jadwal_count": 3,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=10&bookid=46",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=10&bookid=46",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=10",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=10&bookid=46",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2451&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 35,
+        "target_book_name": "الفتح الربانی",
+        "target_hadith_number": "11321",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=35&hadith_number=11321",
+        "sahabi_name": "عَائِذِ بْنِ عَمْرٍو",
+        "similarity_pct": null,
+        "grading": "اسناده ضعيف لابھام الراوي عن عائذ بن …",
+        "matn_preview": "كَانَ فِي الْمَاءِ قِلَّةٌ فَتَوَضَّأَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ فِي قَدَحٍ أَوْ فِي جَفْنَةٍ فَنَضَحْنَا بِهِ قَالَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "15125",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=15125",
+        "sahabi_name": "عَائِذِ بْنِ عَمْرٍو",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "أَنَّ رَسُولَ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - أُتِيَ بِقَدَحٍ أَوْ بِعُسٍّ وَفِي الْمَاءِ قِلَّةٌ فَتَوَضَّأَ بِهِ ثُمَّ أَمَرَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 50,
+        "target_book_name": "اتحاف الخیرۃ المہرۃ بزوائد المسانید العشرۃ",
+        "target_hadith_number": "6490",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=6490",
+        "sahabi_name": null,
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "فِيهِ حَدِيثُ حِبَّانَ بْنِ بُحٍّ، وَتَقَدَّمَ فِي الزَّكَاةِ فِي بَابِ الْمَسْأَلَةِ وَتَحْرِيمِهَا، وَفِيهِ حَدِيثُ زِيَادِ بْنِ الْحَارِثِ الصُّدَائِيِّ، وَتَقَدَّمَ فِي …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 4,
+      "sahabi_count": 2,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=46&hadith_number=10",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3021,
+            "name": "عائذ بن عمرو الأشج",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي شهد بيعة الرضوان",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3021",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 2,
+                "name": "[راو موضع إبهام]",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2609,
+                    "name": "سليمان بن طرخان",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة عابد",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2609",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6257,
+                        "name": "معتمر بن سليمان",
+                        "grade": "thiqah",
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6257",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6085,
+                            "name": "مسدد بن مسرهد",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6085",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "المطالب العالية بزوائد المسانيد الثمانية (10)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=10",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5695,
+                            "name": "محمد بن عبد الأعلى القيسي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5695",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 14632,
+                                "name": "شيران سهل بن موسى الرامهرمزي",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14632",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الكبير للطبراني (15125)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=15125",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "الفتح الربانی (11321)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=35&hadith_number=11321",
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "narrator",
+            "rawy_id": 2128,
+            "name": "زياد بن الحارث الصدائي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "له صحبة ووفادة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2128",
+            "children": [
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "إتحاف الخيرة المهرة بزوائد المسانيد العشرة (6490)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=50&hadith_number=6490",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=10",
+    "retrieved_at": "2026-12-19T08:01:23Z"
+  }
+]

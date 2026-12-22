@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "musnad-umar-bin-abdul-aziz:1",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1250,
+      "number": 1,
+      "title_ar": "ما أسند عمر بن عبد العزيز عن عقبة بن عامر",
+      "title_ur": "عمر بن عبدالعزیز کی عقبہ بن عامر سے بیان کردہ روایات",
+      "title_en": "What Umar ibn Abd al-Aziz narrated from Uqbah ibn Amir"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ رَحْمَةِ اللَّهِ عَلَى الْحَفَظَةِ وَالْمُرَابِطِينَ",
+      "title_ur": "باب محافظت اور مجاہدین کی چوکیداری کرنے والوں پر اللہ کی رحمت",
+      "title_en": "Chapter: Allah's mercy upon the recorders (angels) and those who guard the frontiers"
+    },
+    "hadith_number": "1",
+    "numbering": {
+      "scheme": "default",
+      "number": 1,
+      "suffix": null,
+      "raw": "حدیث نمبر: 1"
+    },
+    "arabic": {
+      "with_tashkeel": "ثنا إِسْحَاقُ بْنُ إِبْرَاهِيمَ ، ثنا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ هُوَ الدَّرَاوَرْدِيُّ , عَنْ صَالِحِ بْنِ مُحَمَّدِ بْنِ زَائِدَةَ ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ ، عَنْ عُقْبَةَ بْنِ عَامِرٍ ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ\" .",
+      "plain": "ثنا إسحاق بن إبراهيم ، ثنا عبد العزيز بن محمد هو الدراوردي , عن صالح بن محمد بن زائدة ، عن عمر بن عبد العزيز ، عن عقبة بن عامر ، قال: قال رسول الله صلى الله عليه وسلم: \" رحم الله حارس الحرس\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 554,
+        "name_ar": "إِسْحَاقُ بْنُ إِبْرَاهِيمَ"
+      },
+      {
+        "rawy_id": 3493,
+        "name_ar": "عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ هُوَ الدَّرَاوَرْدِيُّ"
+      },
+      {
+        "rawy_id": 2864,
+        "name_ar": "صَالِحِ بْنِ مُحَمَّدِ بْنِ زَائِدَةَ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنِ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 4428,
+        "name_ar": "عُقْبَةَ بْنِ عَامِرٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Hazrat Uqbah bin Aamir (may Allah be pleased with him) that the Messenger of Allah (peace and blessings be upon him) said: \"Allah Almighty has mercy on those who guard the guards (the Mujahideen who protect the Muslims).\""
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "حضرت عقبہ بن عامر رضی اللہ عنہ سے روایت ہے کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: ”اللہ تعالٰی محافظوں (مسلمانوں کا تحفظ کرنے والے مجاہدین) کی چوکیداری کرنے والوں پر رحم فرماتا ہے۔“ [مسند عمر بن عبد العزيز/ما أسند عمر بن عبد العزيز عن عقبة بن عامر/حدیث: 1]"
+      }
+    ],
+    "takhreej": "«اسناده ضعيف: سنن ابن ماجه، الجهاد، باب فضل الحرس والتكبير فى سبيل الله 2769، سنن دارمي، الجهاد، باب فى الذى يسهر فى سبيل الله حارسا 2446، اس حديث كي سند كا دارو مدار صالح بن محمد بن زائده ابر واقعد الليثي المدني التوني 140ه پر هے، اس كو امام بخاري، ابو داود، نسائي اور دار قطني رحمه الله وغيره نے ضعيف كها هے.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": 2,
+      "atraf_count": 3,
+      "shawahid_count": null,
+      "takhreej_count": 3,
+      "jadwal_count": 5,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "مكررات",
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": "https://islamicurdubooks.com/hadith/mukarrat-.php?hadith_number=1&bookid=29",
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=1&bookid=29",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=1&bookid=29",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=1",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=1&bookid=29",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1250&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 4,
+        "target_book_name": "سنن ابن ماجہ",
+        "target_hadith_number": "2769",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=4&hadith_number=2769",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ",
+        "similarity_pct": null,
+        "grading": "الألباني: ضعيف زبير علي زئي: ضعيف",
+        "matn_preview": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ \" ."
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 18,
+        "target_book_name": "سنن دارمی",
+        "target_hadith_number": "2438",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=2438",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: \"رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ\" . قَالَ عَبْدُ اللَّهِ: وَعُمَرُ بْنُ عَبْدِ الْعَزِيزِ لَمْ …"
+      },
+      {
+        "relation_types": [
+          "mukarrar"
+        ],
+        "target_book_id": 29,
+        "target_book_name": "مسند عمر بن عبد العزيز",
+        "target_hadith_number": "2",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=2",
+        "sahabi_name": "عُقْبَةَ بْنَ عَامِرٍ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ : \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ \" ."
+      },
+      {
+        "relation_types": [
+          "mukarrar"
+        ],
+        "target_book_id": 29,
+        "target_book_name": "مسند عمر بن عبد العزيز",
+        "target_hadith_number": "83",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=83",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ : \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ ، قَالَهَا ثَلاثَ مَرَّاتٍ ، الَّذِينَ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "1750",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=1750",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ",
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "قَالَ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - : رَحِمَ اللهُ حَارِسَ الْحَرَسِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 4,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=1",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 4428,
+            "name": "عقبة بن عامر بن عبس الفرضي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4428",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2864,
+                    "name": "صالح بن محمد بن زائدة الليثي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2864",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 3493,
+                        "name": "عبد العزيز بن محمد الدراوردي",
+                        "grade": "saduq",
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق ، كان يحدث من كتب غيره فيخطئ",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3493",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 554,
+                            "name": "إسحاق بن إبراهيم البلوي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=554",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند عمر بن عبد العزيز (1)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=1",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5670,
+                            "name": "محمد بن الصباح الجرجرائي",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5670",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "ابن ماجه (2769)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=4&hadith_number=2769",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 1584,
+                            "name": "الحكم بن المبارك الباهلي",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق ربما وهم",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1584",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "سنن دارمي (2438)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=18&hadith_number=2438",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3158,
+                            "name": "عبد الأعلى بن حماد النرسي",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "لا بأس به",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3158",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند أبي يعلى الموصلي (1750)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=1750",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=1",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:2",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1250,
+      "number": 1,
+      "title_ar": "ما أسند عمر بن عبد العزيز عن عقبة بن عامر",
+      "title_ur": "عمر بن عبدالعزیز کی عقبہ بن عامر سے بیان کردہ روایات",
+      "title_en": "What Umar ibn Abd al-Aziz narrated from Uqbah ibn Amir"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ دُعَاءِ الرَّحْمَةِ مِنَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِلْحَفَظَةِ وَالْمُرَاقِبِينَ",
+      "title_ur": "باب محافظین اور چوکیداروں پر نبی کریم صلی اللہ علیہ وسلم کی دعاے رحمت",
+      "title_en": "Chapter: The Prophet's ﷺ supplication for mercy for the recorders and observers"
+    },
+    "hadith_number": "2",
+    "numbering": {
+      "scheme": "default",
+      "number": 2,
+      "suffix": null,
+      "raw": "حدیث نمبر: 2"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنِي الرَّبِيعُ بْنُ سُلَيْمَانَ صَاحِبُ الشَّافِعِيِّ، نا أَسَدُ بْنُ مُوسَى ، نا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ ، عَنْ صَالِحِ بْنِ مُحَمَّدٍ ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ ، قَالَ: سَمِعْتُ عُقْبَةَ بْنَ عَامِرٍ ، يَقُولُ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ\" .",
+      "plain": "حدثني الربيع بن سليمان صاحب الشافعي، نا اسد بن موسى ، نا عبد العزيز بن محمد ، عن صالح بن محمد ، عن عمر بن عبد العزيز ، قال: سمعت عقبة بن عامر ، يقول: إن رسول الله صلى الله عليه وسلم قال: \" رحم الله حارس الحرس\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 1956,
+        "name_ar": "الرَّبِيعُ بْنُ سُلَيْمَانَ"
+      },
+      {
+        "rawy_id": 5483,
+        "name_ar": "الشَّافِعِيِّ"
+      },
+      {
+        "rawy_id": 609,
+        "name_ar": "أَسَدُ بْنُ مُوسَى"
+      },
+      {
+        "rawy_id": 3493,
+        "name_ar": "عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ"
+      },
+      {
+        "rawy_id": 2864,
+        "name_ar": "صَالِحِ بْنِ مُحَمَّدٍ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنِ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 4428,
+        "name_ar": "عُقْبَةَ بْنَ عَامِرٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Hazrat Uqbah bin Amir (may Allah be pleased with him) narrates that the Messenger of Allah (peace and blessings be upon him) said: \"May Allah have mercy on those who stand guard as protectors.\""
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "حضرت عقبہ بن عامر رضی اللہ عنہ بیان فرماتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: ”اللہ محافظوں کی چوکیداری کرنے والوں پر رحمت فرمائے۔“ [مسند عمر بن عبد العزيز/ما أسند عمر بن عبد العزيز عن عقبة بن عامر/حدیث: 2]"
+      }
+    ],
+    "takhreej": "«اسناده ضعيف: سنن ابن ماجه، كتاب الجهاد، رقم: 2769»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": 1,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 2,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "مكررات",
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": "https://islamicurdubooks.com/hadith/mukarrat-.php?hadith_number=2&bookid=29",
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=2&bookid=29",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=2&bookid=29",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=2",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=2&bookid=29",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1250&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "mukarrar"
+        ],
+        "target_book_id": 29,
+        "target_book_name": "مسند عمر بن عبد العزيز",
+        "target_hadith_number": "1",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=1",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : \" رَحِمَ اللَّهُ حَارِسَ الْحَرَسِ \" ."
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 47,
+        "target_book_name": "مسند ابی یعلیٰ موصلی",
+        "target_hadith_number": "1750",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=1750",
+        "sahabi_name": "عُقْبَةَ بْنِ عَامِرٍ",
+        "similarity_pct": null,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "قَالَ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - : رَحِمَ اللهُ حَارِسَ الْحَرَسِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=2",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 4428,
+            "name": "عقبة بن عامر بن عبس الفرضي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4428",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2864,
+                    "name": "صالح بن محمد بن زائدة الليثي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2864",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 3493,
+                        "name": "عبد العزيز بن محمد الدراوردي",
+                        "grade": "saduq",
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق ، كان يحدث من كتب غيره فيخطئ",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3493",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 609,
+                            "name": "أسد السنة : أسد بن موسى",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق يغرب ، وفيه نصب",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=609",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5483,
+                                "name": "الشافعي",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "المجدد أمر الدين على رأس المائتين",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5483",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 1956,
+                                    "name": "الربيع بن سليمان الجيزي",
+                                    "grade": "thiqah",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "ثقة",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1956",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "مسند عمر بن عبد العزيز (2)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=2",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3158,
+                            "name": "عبد الأعلى بن حماد النرسي",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "لا بأس به",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3158",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند أبي يعلى الموصلي (1750)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=47&hadith_number=1750",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=2",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:3",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1251,
+      "number": 2,
+      "title_ar": "عمر بن عبد العزيز عن يوسف بن عبد الله",
+      "title_ur": "عمر بن عبدالعزیز کی یوسف بن عبداللہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Yusuf ibn Abdullah"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ رَفْعِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَصَرَهُ إِلَى السَّمَاءِ أَثْنَاءَ الْكَلَامِ",
+      "title_ur": "باب نبی کریم صلی اللہ علیہ وسلم کا گفتگو کے دوران آسمان کی طرف نظر اٹھانا",
+      "title_en": "Chapter: The Prophet ﷺ raising his gaze to the sky while speaking"
+    },
+    "hadith_number": "3",
+    "numbering": {
+      "scheme": "default",
+      "number": 3,
+      "suffix": null,
+      "raw": "حدیث نمبر: 3"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنِي عَبْدُ السَّلامِ بْنُ عَبْدِ الْحَمِيدِ ، نا مُحَمَّدُ بْنُ سَلَمَةَ ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ ، عَنْ يَعْقُوبَ بْنِ عُتْبَةَ ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ ، عَنْ يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلامٍ ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ \" إِذَا جَلَسَ يَتَحَدَّثُ، يُكْثِرُ أَنْ يَرْفَعَ بَصَرَهُ إِلَى السَّمَاءِ\" .",
+      "plain": "حدثني عبد السلام بن عبد الحميد ، نا محمد بن سلمة ، عن محمد بن إسحاق ، عن يعقوب بن عتبة ، عن عمر بن عبد العزيز ، عن يوسف بن عبد الله بن سلام ، قال: كان النبي صلى الله عليه وسلم \" إذا جلس يتحدث، يكثر ان يرفع بصره إلى السماء\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 12757,
+        "name_ar": "عَبْدُ السَّلامِ بْنُ عَبْدِ الْحَمِيدِ"
+      },
+      {
+        "rawy_id": 5640,
+        "name_ar": "مُحَمَّدُ بْنُ سَلَمَةَ"
+      },
+      {
+        "rawy_id": 5490,
+        "name_ar": "مُحَمَّدِ بْنِ إِسْحَاقَ"
+      },
+      {
+        "rawy_id": 7163,
+        "name_ar": "يَعْقُوبَ بْنِ عُتْبَةَ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنِ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 7209,
+        "name_ar": "يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلامٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Yusuf bin Abdullah bin Salam, he said: Whenever the Prophet Muhammad (peace be upon him) sat and talked, he would frequently raise his gaze towards the sky."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "يوسف بن عبد اللہ بن سلام سے روایت ہے، انہوں نے فرمایا: نبی کریم صلی اللہ علیہ وسلم جب بیٹھ کر باتیں کرتے تو اپنی نظر کو کثرت کے ساتھ آسمان کی طرف اٹھاتے تھے۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن يوسف بن عبد الله/حدیث: 3]"
+      }
+    ],
+    "takhreej": "«سنن ابي داود، الادب، باب الهدى فى الكلام: 4837، امام الباني رحمه الله نے اس كو ضعيف كها هے، ضعيف سنن أبى داود: 4197، سلسلة الضعيفه: 1768»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=3",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1251&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=3",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 7209,
+            "name": "يوسف بن عبد الله بن سلام الإسرائيلي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي صغير ، وقد ذكره العجلي في ثقات التابعين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7209",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 7163,
+                    "name": "يعقوب بن عتبة بن المغيرة الثقفي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة .",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7163",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 5490,
+                        "name": "محمد بن إسحاق",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق يدلس ، ورمي بالتشيع والقدر",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5490",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 5640,
+                            "name": "محمد بن سلمة الباهلي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5640",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12757,
+                                "name": "عبد السلام بن عبد الحميد بن سويد",
+                                "grade": null,
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12757",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (3)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=3",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=3",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:4",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1251,
+      "number": 2,
+      "title_ar": "عمر بن عبد العزيز عن يوسف بن عبد الله",
+      "title_ur": "عمر بن عبدالعزیز کی یوسف بن عبداللہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Yusuf ibn Abdullah"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ بَيَانِ رَفْعِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَظَرَهُ إِلَى السَّمَاءِ عِنْدَ الْحَدِيثِ",
+      "title_ur": "باب نبی کریم صلی اللہ علیہ وسلم کا گفتگو کے وقت آسمان کی طرف نظر اٹھانے کا بیان",
+      "title_en": "Chapter: Clarification of the Prophet ﷺ raising his gaze to the sky when narrating hadith"
+    },
+    "hadith_number": "4",
+    "numbering": {
+      "scheme": "default",
+      "number": 4,
+      "suffix": null,
+      "raw": "حدیث نمبر: 4"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنِي سُفْيَانُ بْنُ وَكِيعٍ ، نا يُونُسُ بْنُ بُكَيْرٍ ، عَنِ ابْنِ إِسْحَاقَ ، حَدَّثَنِي يَعْقُوبُ بْنُ عُتْبَةَ بْنِ الْمُغِيرَةِ ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ ، عَنْ يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلامٍ ، عَنْ أَبِيهِ ،\" أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ قَلَّمَا يَتَحَدَّثُ\"، وَذَكَرَ مِثْلَهُ.",
+      "plain": "حدثني سفيان بن وكيع ، نا يونس بن بكير ، عن ابن إسحاق ، حدثني يعقوب بن عتبة بن المغيرة ، عن عمر بن عبد العزيز ، عن يوسف بن عبد الله بن سلام ، عن ابيه ،\" ان النبي صلى الله عليه وسلم كان قلما يتحدث\"، وذكر مثله.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 2482,
+        "name_ar": "سُفْيَانُ بْنُ وَكِيعٍ"
+      },
+      {
+        "rawy_id": 7234,
+        "name_ar": "يُونُسُ بْنُ بُكَيْرٍ"
+      },
+      {
+        "rawy_id": 5490,
+        "name_ar": "ابْنِ إِسْحَاقَ"
+      },
+      {
+        "rawy_id": 7163,
+        "name_ar": "يَعْقُوبُ بْنُ عُتْبَةَ بْنِ الْمُغِيرَةِ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنِ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 7209,
+        "name_ar": "يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلامٍ"
+      },
+      {
+        "rawy_id": 3693,
+        "name_ar": "أَبِيهِ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Hazrat Abdullah bin Salam (may Allah be pleased with him) that whenever the Prophet (peace be upon him) spoke, and then narrated as in the previous hadith."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "حضرت عبد اللہ بن سلام رضی اللہ عنہ سے روایت ہے کہ نبی صلی اللہ علیہ وسلم جب کبھی گفتگو فرماتے۔ اور آگے گذشتہ حدیث کی مانند روایت کیا۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن يوسف بن عبد الله/حدیث: 4]"
+      }
+    ],
+    "takhreej": "«حلية الاولياء لابي نعيم: 361/5 ِ، شيخ بديع الدين شاه راشدي رحمه الله اس حديث اور حديث نمبر 3 سے متعلق فرماتے هيں: هذان السندان بتقوى احدها بالآخر، يعني ان دونوں احاديث كي اسناد ايك دوسري كي تقويت كا سبب بنتي هيں.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=4",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1251&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=4",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 7209,
+            "name": "يوسف بن عبد الله بن سلام الإسرائيلي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي صغير ، وقد ذكره العجلي في ثقات التابعين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7209",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 7163,
+                    "name": "يعقوب بن عتبة بن المغيرة الثقفي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة .",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7163",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 5490,
+                        "name": "محمد بن إسحاق",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق يدلس ، ورمي بالتشيع والقدر",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5490",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 7234,
+                            "name": "يونس بن بكير",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق يخطئ",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=7234",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 2482,
+                                "name": "سفيان بن وكيع بن الجراح",
+                                "grade": "saduq",
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "كان صدوقا ، إلا أنه ابتلي بوراقه فأدخل عليه ما ليس من حديثه فنصح فلم يقبل فسقط حديثه",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2482",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (4)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=4",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=4",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:5",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1252,
+      "number": 3,
+      "title_ar": "عمر بن عبد العزيز عن تميم الداري",
+      "title_ur": "عمر بن عبدالعزیز کی تمیم داری سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Tamim al-Dari"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ نَهْيِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ خَمْسَةِ أُمُورٍ",
+      "title_ur": "باب رسول اللہ صلی اللہ علیہ وسلم کا پانچ امور سے منع فرمانا",
+      "title_en": "Chapter: The Messenger of Allah ﷺ prohibiting five things"
+    },
+    "hadith_number": "5",
+    "numbering": {
+      "scheme": "default",
+      "number": 5,
+      "suffix": null,
+      "raw": "حدیث نمبر: 5"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا أَحْمَدُ بْنُ الْفَرَجِ ، نا بَقِيَّةُ بْنُ الْوَلِيدِ ، نا يَزِيدُ بْنُ خَالِدٍ الْجَزَرِيُّ، عَنْ يَزِيدَ بْنِ مُحَمَّدٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ ، قَالَ: قَالَ تَمِيمٌ الدَّارِيُّ : نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ\" عَنْ خَمْسٍ: عَنِ اتِّخَاذِ اللِّمَمِ، وَلُبْسِ النِّعَالِ، وَجُلُوسٍ فِي الْمَسَاجِدِ، وَأَنْ يَخْلُفَ بِالصَّفِّ، وَلَبُوسِ الرِّدَاءِ وَالإِزَارِ بِغَيْرِ دِرْعٍ\" .",
+      "plain": "حدثنا احمد بن الفرج ، نا بقية بن الوليد ، نا يزيد بن خالد الجزري، عن يزيد بن محمد، عن عمر بن عبد العزيز ، قال: قال تميم الداري : نهى رسول الله صلى الله عليه وسلم\" عن خمس: عن اتخاذ اللمم، ولبس النعال، وجلوس في المساجد، وان يخلف بالصف، ولبوس الرداء والإزار بغير درع\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 11681,
+        "name_ar": "أَحْمَدُ بْنُ الْفَرَجِ"
+      },
+      {
+        "rawy_id": 968,
+        "name_ar": "بَقِيَّةُ بْنُ الْوَلِيدِ"
+      },
+      {
+        "rawy_id": 103730,
+        "name_ar": "يَزِيدُ بْنُ خَالِدٍ"
+      },
+      {
+        "rawy_id": 103731,
+        "name_ar": "يَزِيدَ بْنِ مُحَمَّدٍ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنِ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 1029,
+        "name_ar": "تَمِيمٌ الدَّارِيُّ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Hazrat Tamim Dari (may Allah be pleased with him) that the Messenger of Allah (peace and blessings be upon him) forbade five things: keeping long hair, wearing shoes, sitting in mosques, staying behind the row, and wearing the upper garment and lower garment without underclothes."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "حضرت تمیم داری رضی اللہ عنہ سے روایت ہے، رسول اللہ صلى الله عليه وسلم نے پانچ کاموں سے منع فرمایا: لمبے بال رکھنے، جوتے پہننے، مساجد میں بیٹھنے، صف سے پیچھے رہنے اور اوپر کی چادر اور تہبند بغیر زیر جامہ پہننے سے۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن تميم الداري/حدیث: 5]"
+      }
+    ],
+    "takhreej": "«حديث ضعيف: يه حديث اور كسي كتاب سے نهيں مل سكي. اس كي سند ميں دو علتيں هيں 1. يزيد بن خالد الجزري مجهول هے. الميزان: 421/4، اللسان: 285 2. عمر بن عبد العزيز رحمه الله اور تميم داري رضي الله عنه كے درميان انقطاع هے. شيخ بديع الدين شاه راشدي رحمه الله فرماتے هيں: حديت ضعيف، يه حديث ضعيف هے.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=5&bookid=29",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=5&bookid=29",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=5",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=5&bookid=29",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1252&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 34,
+        "target_book_name": "سنن دارقطنی",
+        "target_hadith_number": "581",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=34&hadith_number=581",
+        "sahabi_name": "تَمِيمٌ الدَّارِيُّ",
+        "similarity_pct": 46,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : \" الْوُضُوءُ مِنْ كُلِّ دَمٍ سَائِلٍ \" . عُمَرُ بْنُ عَبْدِ الْعَزِيزِ لَمْ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=5",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 1029,
+            "name": "تميم بن أوس الداري",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1029",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 103731,
+                    "name": "يزيد بن محمد",
+                    "grade": null,
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": null,
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=103731",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 103730,
+                        "name": "يزيد بن خالد",
+                        "grade": null,
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=103730",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 968,
+                            "name": "بقية بن الوليد",
+                            "grade": "saduq",
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق ، كثير التدليس عن الضعفاء",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=968",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 11681,
+                                "name": "الحجازي أحمد بن الفرج الحجازي",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "وسط",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11681",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (5)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=5",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5017,
+                                "name": "عيسى بن المنذر السلمي",
+                                "grade": "maqbul",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "مقبول",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5017",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 14298,
+                                    "name": "موسى بن عيسى بن المنذر الحمصي",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14298",
+                                    "children": [
+                                      {
+                                        "type": "narrator",
+                                        "rawy_id": 11725,
+                                        "name": "محمد بن إسماعيل بن إسحاق الفارسي",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11725",
+                                        "children": [
+                                          {
+                                            "type": "book_ref",
+                                            "rawy_id": null,
+                                            "name": "سنن الدارقطني (581)",
+                                            "grade": null,
+                                            "is_madar": false,
+                                            "is_partial_madar": false,
+                                            "hadith_count": null,
+                                            "tooltip": null,
+                                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=34&hadith_number=581",
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=5",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:6",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1253,
+      "number": 4,
+      "title_ar": "عمر بن عبد العزيز عن أنس بن مالك",
+      "title_ur": "عمر بن عبدالعزیز کی انس بن مالک رضی اللہ عنہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Anas ibn Malik"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ بَيَانِ مُعَامَلَةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَعَ الْمُرْتَدِّينَ وَالنَّهْيِ عَنْ تَسْوِيدِ الشَّعْرِ",
+      "title_ur": "باب مرتدین کے ساتھ رسول اللہ صلی اللہ علیہ وسلم کے معاملے اور بالوں کو سیاہ کرنے سے ممانعت کا بیان",
+      "title_en": "Chapter: Clarification of the Prophet's ﷺ treatment of apostates and the prohibition of dyeing hair black"
+    },
+    "hadith_number": "6",
+    "numbering": {
+      "scheme": "default",
+      "number": 6,
+      "suffix": null,
+      "raw": "حدیث نمبر: 6"
+    },
+    "arabic": {
+      "with_tashkeel": "نا أَبُو أمية عَمْرو بن هشام ، نا مَخْلَد بن يزيد . وَحَدَّثَنِي أَبُو يُوسُفَ الصَّيْدَلانِيُّ مُحَمَّدُ بْنُ أَحْمَدَ الرَّقِّيُّ ، نا زَيْدُ بْنُ عَلِيٍّ ، جَمِيعًا , عَنْ جَعْفَرِ بْنِ بُرْقَانَ ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عُقَيْلٍ ، قَال: قَدِمَ أَنَسُ بْنُ مَالِكٍ الْمَدِينَةَ، وَعُمَرُ بْنُ عَبْدِ الْعَزِيزِ يَوْمَئِذٍ أَمِيرٌ عَلَيْهَا، فَأَرْسَلَنِي عُمَرُ بْنُ عَبْدِ الْعَزِيز إِلَيْهِ أَسْأَلُهُ عَنْ حَدِيثٍ بَلَغَهُ، حَدَّثَ بِهِ الْحَجَّاجُ بْنُ يُوسُفَ فِي قَوْمٍ خَرَجُوا مِنَ الْمَدِينَةِ، فَأَغَارُوا عَلَى سَرْحٍ بِالْمَدِينَةِ، فَاسْتَجَاشَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَبَعَثَ فِي طَلَبِهِمْ، فَأَخَذَ مِنْهُمْ سِتَّةَ نَفَرٍ، فَزَعَمَ أَنَّهُ صَلَبَ مِنْهُمُ اثْنَيْنِ، وَقَطَعَ اثْنَيْنِ، وَسَمَرَ اثْنَيْنِ، قَالَ أَنَسُ بْنُ مَالِكٍ:\" أُولَئِكَ كَانُوا أَقَرُّوا بِالإِسْلامِ وَهَاجَرُوا فَنَزَلُوا الْمَدِينَةَ، ثُمَّ خَرَجُوا رَغْبَةً عَنِ الإِسْلامِ، وَلَحِقُوا بِالْعَدُوِّ، فَاسْتَحَلَّ هَذَاك مِنْهُمْ\"، قَالَ: فَرَدَّنِي عُمَرُ بْنُ عَبْدِ الْعَزِيزِ إِلَيْهِ، فَقَالَ: لَيْتَكَ أَنَّكَ لَمْ تُحَدِّثِ الْحَجَّاجَ بِهَذَا الْحَدِيثِ، إِنَّمَا صَنَعَ هَذَا بِقَوْمٍ خَرَجُوا مِنَ الإِسْلامِ وَلَحِقُوا بِالشِّرْكِ، فَاسْتَحَلَّ هَذَا مِنْهُمْ، وَإِنَّ الْحَجَّاجَ اسْتَحَلَّ هَذَا مِنْ قَوْمٍ لَمْ يَخْرُجُوا مِنَ الإِسْلامِ، وَلَمْ يَلْحَقُوا بِالشِّرْكِ\" . قَالَ: قَالَ: وَأَمَرَنِي عُمَرُ بْنُ عَبْدِ الْعَزِيزِ أَنْ أَسْأَلَهُ مَا كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْضِبُ بِالْحِنَّاءِ، فَقَالَ أَنَسٌ : إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ \" مُتِّعَ بِسَوَادِ الشَّعْرِ، لَوْ عَدَدْتَ مَا أَقْبَلَ مِنْ رَأْسِهِ وَلِحْيَتِهِ مَا جَاوَزَ عِشْرِينَ شَيْبَةً\" أَوْ قَالَ:\" لَمْ تَجِدْ مِنْ شَعْرِهِ عَشْرَ شَعَرَاتٍ بِيضٍ\"، وَاللَّفْظُ لأَبِي يُوسُفَ.",
+      "plain": "نا ابو امية عمرو بن هشام ، نا مخلد بن يزيد . وحدثني ابو يوسف الصيدلاني محمد بن احمد الرقي ، نا زيد بن علي ، جميعا , عن جعفر بن برقان ، عن عبد الله بن محمد بن عقيل ، قال: قدم انس بن مالك المدينة، وعمر بن عبد العزيز يومئذ امير عليها، فارسلني عمر بن عبد العزيز إليه اساله عن حديث بلغه، حدث به الحجاج بن يوسف في قوم خرجوا من المدينة، فاغاروا على سرح بالمدينة، فاستجاش النبي صلى الله عليه وسلم، فبعث في طلبهم، فاخذ منهم ستة نفر، فزعم انه صلب منهم اثنين، وقطع اثنين، وسمر اثنين، قال انس بن مالك:\" اولئك كانوا اقروا بالإسلام وهاجروا فنزلوا المدينة، ثم خرجوا رغبة عن الإسلام، ولحقوا بالعدو، فاستحل هذاك منهم\"، قال: فردني عمر بن عبد العزيز إليه، فقال: ليتك انك لم تحدث الحجاج بهذا الحديث، إنما صنع هذا بقوم خرجوا من الإسلام ولحقوا بالشرك، فاستحل هذا منهم، وإن الحجاج استحل هذا من قوم لم يخرجوا من الإسلام، ولم يلحقوا بالشرك\" . قال: قال: وامرني عمر بن عبد العزيز ان اساله ما كان رسول الله صلى الله عليه وسلم يخضب بالحناء، فقال انس : إن رسول الله صلى الله عليه وسلم \" متع بسواد الشعر، لو عددت ما اقبل من راسه ولحيته ما جاوز عشرين شيبة\" او قال:\" لم تجد من شعره عشر شعرات بيض\"، واللفظ لابي يوسف.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 4909,
+        "name_ar": "أَبُو أمية عَمْرو بن هشام"
+      },
+      {
+        "rawy_id": 6034,
+        "name_ar": "مَخْلَد بن يزيد"
+      },
+      {
+        "rawy_id": 5481,
+        "name_ar": "أَبُو يُوسُفَ الصَّيْدَلانِيُّ مُحَمَّدُ بْنُ أَحْمَدَ الرَّقِّيُّ"
+      },
+      {
+        "rawy_id": 2201,
+        "name_ar": "زَيْدُ بْنُ عَلِيٍّ"
+      },
+      {
+        "rawy_id": 1145,
+        "name_ar": "جَعْفَرِ بْنِ بُرْقَانَ"
+      },
+      {
+        "rawy_id": 3895,
+        "name_ar": "عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عُقَيْلٍ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرُ بْنُ عَبْدِ الْعَزِيز"
+      },
+      {
+        "rawy_id": 822,
+        "name_ar": "أَنَسٌ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Abdullah bin Muhammad bin Aqil, he said: Hazrat Anas bin Malik (may Allah be pleased with him) came to Madinah Munawwarah, and at that time Umar bin Abdul Aziz (may Allah have mercy on him) was the governor of Madinah. So Umar bin Abdul Aziz sent me to him so that I could ask him about the hadith which he had narrated to Hajjaj bin Yusuf regarding those people who left Madinah Munawwarah and attacked the pasture of Madinah. The Prophet (peace and blessings be upon him) sent an army in pursuit of them, and they captured six of them. The Prophet (peace and blessings be upon him) crucified two of them, cut off the limbs of two, and branded the eyes of two with heated rods. Hazrat Anas (may Allah be pleased with him) said: These people had accepted Islam, migrated, resided in Madinah, then became averse to Islam and apostatized, and joined the enemies, so it was permissible to treat them in this way. Abdullah bin Muhammad bin Aqil says: Umar bin Abdul Aziz sent me to him again and said: I wish you had not narrated this hadith to Hajjaj, because this action was done by the Prophet (peace and blessings be upon him) to those who apostatized and joined the polytheists, whereas Hajjaj did this to those who neither apostatized nor joined the polytheists. Abdullah bin Muhammad bin Aqil says: Umar bin Abdul Aziz (may Allah have mercy on him) told me to ask him whether the Messenger of Allah (peace and blessings be upon him) used to apply henna. So Anas (may Allah be pleased with him) said: The Messenger of Allah (peace and blessings be upon him) was blessed with black hair (his hair remained black). If you were to count the white hairs on the head and beard of the Prophet (peace and blessings be upon him), they would not exceed twenty. Or he said: You would not find even ten white hairs in the hair of the Prophet (peace and blessings be upon him). And these words were narrated by Abu Yusuf Saydalani."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "عبد اللہ بن محمد بن عقیل سے مروی ہے، انہوں نے کہا حضرت انس بن مالک رضی اللہ عنہ مدینہ منورہ تشریف لائے اور ان دنوں عمر بن عبد العزیز رحمہ اللہ مدینہ کے گورنر تھے۔ تو عمر بن عبد العزیز نے مجھے ان کی طرف بھیجا تا کہ میں ان سے اس حدیث سے متعلق دریافت کروں جو انہوں نے حجاج بن یوسف کو ایسے لوگوں سے متعلق بیان کی تھی جو مدینہ منورہ سے نکلے اور انہوں نے مدینہ کی چرا گاہ پر حملہ کیا تو نبی کریم صلى الله عليه وسلم نے ان کے تعاقب میں لشکر کو روانہ کیا وہ ان میں سے چھ افراد کو پکڑ لائے تو آپ صلی اللہ علیہ وسلم نے ان میں سے دو کو سولی دی، دو کے اعضا کاٹ دیئے اور دو کی آنکھوں میں گرم سلاخیں پھیری گئیں۔ حضرت انس رضی اللہ عنہ نے فرمایا: ان لوگوں نے اسلام قبول کیا، ہجرت کی، مدینہ میں رہائش پذیر رہے پھر اسلام سے نفرت کرتے ہوئے مرتد ہو گئے اور دشمنوں کے ساتھ جا ملے تو ان کے ساتھ ایسا کرنا جائز ٹھہرا۔ عبد اللہ بن محمد بن عقیل کہتے ہیں، مجھے عمر بن عبد العزیز نے دوبارہ ان کے پاس بھیجا اور فرمایا: کاش آپ حجاج کو یہ حدیث نہ بیان کرتے کیونکہ یہ عمل آپ صلى الله عليه وسلم نے ان لوگوں کے ساتھ کیا جو مرتد ہو گئے اور مشرکین سے جا ملے جبکہ حجاج نے یہ سلوک ان لوگوں کے ساتھ کیا جو نہ مرتد ہوئے اور نہ ہی مشرکوں سے ملے۔ عبد اللہ بن محمد بن عقیل کہتے ہیں، مجھے عمر بن عبد العزیز رحمہ اللہ نے کہا کہ میں ان سے پوچھوں کیا رسول اللہ صلی اللہ علیہ وسلم مہندی لگاتے تھے؟ تو انس رضی اللہ عنہ نے فرمایا: رسول اللہ صلی اللہ علیہ وسلم کو بالوں کی سیاہی سے نوازا گیا تھا (آپ کے بال سیاہ ہی رہے)، اگر تم نبی صلی اللہ علیہ وسلم کے سر اور داڑھی سے سفید بال شمار کرتے تو بیسں سے تجاوز نہ کر سکتے۔ یا فرمایا: آپ نبی علیہ السلام کے بالوں میں سے دس بال بھی سفید نہ پائیں گے۔ اور یہ الفاظ ابو یوسف صید لانی نے بیان کیے ہیں۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن أنس بن مالك/حدیث: 6]"
+      }
+    ],
+    "takhreej": "«صحيح: قصه عكل اور عرنيه كتب صحاح ميں هے. ديكهئے، صحيح بخاري، الطب، باب الدواء بالبان الابل: 5685، صحيح مسلم: القسامة والمحاربين، باب حكم المحاربين والمرتدين: 1671، خضاب سے متعلق حديث كے دوسرے حصے كو امام حاكم نے مستدرك: 607/2 ميں روايت كيا اور ”صحيح الاسناد“ كها، امام ذهبي رحمه الله نے بهي ان كي موافقت كي هے.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": null,
+      "takhreej_count": 1,
+      "jadwal_count": 1,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=6&bookid=29",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=6&bookid=29",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=6",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=6&bookid=29",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1253&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 48,
+        "target_book_name": "المعجم الاوسط",
+        "target_hadith_number": "6477",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=48&hadith_number=6477",
+        "sahabi_name": "الْحَجَّاجُ بْنُ يُوسُفَ",
+        "similarity_pct": 60,
+        "grading": null,
+        "matn_preview": "فِي قَوْمٍ خَرَجُوا عَلَى عَهْدِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، فَسَمَلَ اثْنَيْنِ وَقَطَعَ اثْنَيْنِ وَصَلَبَ اثْنَيْنِ ، فَقَالَ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 3,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=6",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 822,
+            "name": "أنس بن مالك",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=822",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 3895,
+                    "name": "عبد الله بن محمد بن عقيل بن أبي طالب",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق في حديثه لين ، ويقال : تغير بآخره",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3895",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 1145,
+                        "name": "جعفر بن برقان الكلابي",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق يهم في حديث الزهري",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1145",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2201,
+                            "name": "زيد بن علي بن دينار الأصم",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2201",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5481,
+                                "name": "محمد بن أحمد بن محمد بن الحجاج الرقي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة حافظ",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5481",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (6)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=6",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6034,
+                            "name": "مخلد بن يزيد الحراني",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق له أوهام",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6034",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 4909,
+                                "name": "عمرو بن هشام بن بزين الحراني",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4909",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (6)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=6",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "narrator",
+                "rawy_id": 3895,
+                "name": "عبد الله بن محمد بن عقيل بن أبي طالب",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق في حديثه لين ، ويقال : تغير بآخره",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3895",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 1145,
+                    "name": "جعفر بن برقان الكلابي",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق يهم في حديث الزهري",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1145",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 14732,
+                        "name": "محمد بن حمزة ختن حبيب بن أبي مرزوق",
+                        "grade": "daif",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "منكر الحديث",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14732",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2449,
+                            "name": "سعيد بن يحيى بن سعيد الأموي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ، ربما أخطأ",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2449",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 10860,
+                                "name": "محمد بن عيسى بن شيبة السدوسي",
+                                "grade": "maqbul",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "مقبول",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=10860",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الأوسط (6477)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=48&hadith_number=6477",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=6",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:7",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1253,
+      "number": 4,
+      "title_ar": "عمر بن عبد العزيز عن أنس بن مالك",
+      "title_ur": "عمر بن عبدالعزیز کی انس بن مالک رضی اللہ عنہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Anas ibn Malik"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ بَيَانِ أَنَّ صَلَاةَ الْمُصَلِّي لَا تَبْطُلُ بِمُرُورِ الْحِمَارِ",
+      "title_ur": "باب گدھے کے گزرنے پر نماز کے نہ ٹوٹنے کا بیان",
+      "title_en": "Chapter: Clarification that the prayer of the one praying is not invalidated by the passing of a donkey"
+    },
+    "hadith_number": "7",
+    "numbering": {
+      "scheme": "default",
+      "number": 7,
+      "suffix": null,
+      "raw": "حدیث نمبر: 7"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنِي عَبْدُ اللَّهِ بْنُ هِشَامِ بْنِ عُبَيْدِ اللَّهِ، قَالَ: قَالَ إِدْرِيسُ بْنُ يَحْيَى ، عَنْ بَكْرِ بْنِ مُضَرَ ، عَنْ صَخْرِ بْنِ عَبْدِ اللَّهِ بْنِ حَرْمَلَةَ ، أَنَّهُ سَمِعَ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ ، يَقُولُ: عَنْ أَنَسِ بْنِ مَالِكٍ ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَلَّى بِالنَّاسِ، فَمَرَّ بَيْنَ أَيْدِيهِمْ حِمَارٌ، فَقَالَ عَيَّاشُ بْنُ أَبِي رَبِيعَةَ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، فَلَمَّا سَلَّمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ:\" مَنِ الْمُسَبِّحُ آنِفًا سُبْحَانَ اللَّهِ وَبِحَمْدِهِ؟\"، قَالَ: أَنَا يَا رَسُولَ اللَّهِ، إِنِّي سَمِعْتُ أَنَّ الْحِمَارَ يَقْطَعُ الصَّلاةَ، قَالَ: \" لا يَقْطَعُ الصَّلاةَ شَيْءٌ\" .",
+      "plain": "حدثني عبد الله بن هشام بن عبيد الله، قال: قال إدريس بن يحيى ، عن بكر بن مضر ، عن صخر بن عبد الله بن حرملة ، انه سمع عمر بن عبد العزيز ، يقول: عن انس بن مالك ، ان رسول الله صلى الله عليه وسلم صلى بالناس، فمر بين ايديهم حمار، فقال عياش بن ابي ربيعة: سبحان الله وبحمده، فلما سلم رسول الله صلى الله عليه وسلم قال:\" من المسبح آنفا سبحان الله وبحمده؟\"، قال: انا يا رسول الله، إني سمعت ان الحمار يقطع الصلاة، قال: \" لا يقطع الصلاة شيء\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 13627,
+        "name_ar": "إِدْرِيسُ بْنُ يَحْيَى"
+      },
+      {
+        "rawy_id": 985,
+        "name_ar": "بَكْرِ بْنِ مُضَرَ"
+      },
+      {
+        "rawy_id": 2883,
+        "name_ar": "صَخْرِ بْنِ عَبْدِ اللَّهِ بْنِ حَرْمَلَةَ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنَ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 822,
+        "name_ar": "أَنَسِ بْنِ مَالِكٍ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyiduna Anas (may Allah be pleased with him) that the Messenger of Allah (peace and blessings be upon him) led the people in prayer, and a donkey passed in front of them. ‘Ayyash bin Abi Rabi‘ah said (during the prayer) «سبحان الله وبحمده» \"Allah is Pure, with His praise and excellence.\" When the Messenger of Allah (peace and blessings be upon him) finished the prayer with salam, he asked: \"Who said «سبحان الله و بحمده» just now (in the prayer)?\" ‘Ayyash bin Rabi‘ah said: O Messenger of Allah! I did. Because I heard that the prayer is invalidated if a donkey passes in front. The Prophet (peace and blessings be upon him) said: \"The prayer is not invalidated by anything passing in front of it.\""
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "سیدنا انس رضی اللہ عنہ سے روایت ہے کہ رسول اللہ صلی اللہ علیہ وسلم نے لوگوں کو نماز پڑھائی تو ان کے آگے سے گدھا گزرا۔ عیاش بن ابی ربیعہ نے (نماز میں ہی) «سبحان الله وبحمده» ”اللہ پاک ہے اپنی تعریفوں اور خوبیوں کے ساتھ کہا۔“ رسول اللہ صلی اللہ علیہ وسلم نے جب سلام پھیرا تو پوچھا: ”ابھی (نماز میں) «سبحان الله و بحمده» کیس نے کہا؟“ عیاش بن ربیعہ نے کہا: اے اللہ کے رسول! میں نے۔ کیونکہ میں نے سنا ہے گدھا گزرنے سے نماز ٹوٹ جاتی ہے، آپ صلى الله عليه وسلم نے فرمایا: ”نماز کسی چیز کے سامنے سے نکل جانے سے نہیں ٹوٹتی۔“ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن أنس بن مالك/حدیث: 7]"
+      }
+    ],
+    "takhreej": "«اسناده حسن: سنن دار قطني، الصلاة، باب صفة السهو فى الصلاة واحكامه: 367، حافظ ابن حجر رحمه الله نے اس كي سند كو حسن كها هے. الدراية: 1/ 178 اور شيخ بديج الدين راشدي رحمه الله فرماتے هيں: ”حديث أنس حسن“ انس رضى الله عنه سے مروي يه روايت حسن هے.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 2,
+      "shawahid_count": 2,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=7&bookid=29",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=7&bookid=29",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=7&bookid=29",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=7",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=7&bookid=29",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1253&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 34,
+        "target_book_name": "سنن دارقطنی",
+        "target_hadith_number": "1380",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=34&hadith_number=1380",
+        "sahabi_name": "أَنَسٍ",
+        "similarity_pct": 100,
+        "grading": "إسناده ضعيف",
+        "matn_preview": "أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَلَّى بِالنَّاسِ فَمَرَّ بَيْنَ أَيْدِيهِمْ حِمَارٌ ، فَقَالَ عَيَّاشُ بْنُ أَبِي رَبِيعَةَ : …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 33,
+        "target_book_name": "مصنف ابن ابی شیبہ",
+        "target_hadith_number": "2913",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=33&hadith_number=2913",
+        "sahabi_name": "ابْنَ عُمَرَ",
+        "similarity_pct": 67,
+        "grading": null,
+        "matn_preview": "قِيلَ لَهُ : إِنَّ عَبْدَ اللَّهِ بْنَ عَيَّاشِ بْنِ أَبِي رَبِيعَةَ ، يَقُولُ : يَقْطَعُ الصَّلَاةَ الْحِمَارُ وَالْكَلْبُ فَقَالَ : …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 42,
+        "target_book_name": "السنن الکبریٰ للبیہقی",
+        "target_hadith_number": "3506",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3506",
+        "sahabi_name": "أَنَسِ بْنِ مَالِكٍ",
+        "similarity_pct": 100,
+        "grading": "حسن",
+        "matn_preview": "أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَلَّى بِالنَّاسِ فَمَرَّ بَيْنَ أَيْدِيهِمْ حِمَارٌ، فَقَالَ عَيَّاشُ بْنُ أَبِي رَبِيعَةَ: سُبْحَانَ اللهِ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 42,
+        "target_book_name": "السنن الکبریٰ للبیہقی",
+        "target_hadith_number": "3507",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3507",
+        "sahabi_name": "ابْنُ عُمَرَ",
+        "similarity_pct": 63,
+        "grading": "صحيح",
+        "matn_preview": "لَا يَقْطَعُ صَلَاةَ الْمُسْلِمِ شَيْءٌ \"."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 5,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=7",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 822,
+            "name": "أنس بن مالك",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي مشهور",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=822",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2883,
+                    "name": "صخر بن عبد الله بن حرملة المدلجي",
+                    "grade": "maqbul",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "مقبول",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2883",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 985,
+                        "name": "بكر بن مضر المصري",
+                        "grade": "thiqah",
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ثبت",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=985",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 13627,
+                            "name": "إدريس بن يحيى الخولاني",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13627",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 11662,
+                                "name": "إبراهيم بن منقذ العصفري",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "الإمام الحجة",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11662",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11876,
+                                    "name": "ابن الصابوني الحسين بن الحسين",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11876",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "سنن الدارقطني (1380)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=34&hadith_number=1380",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "مسند عمر بن عبد العزيز (7)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=7",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 11662,
+                            "name": "إبراهيم بن منقذ العصفري",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "الإمام الحجة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11662",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12319,
+                                "name": "محمد بن يعقوب الأصم",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "الإمام المحدث مسند العصر ، رحلة الوقت",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12319",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11738,
+                                    "name": "عبيد بن محمد الأصم",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11738",
+                                    "children": [
+                                      {
+                                        "type": "narrator",
+                                        "rawy_id": 11771,
+                                        "name": "محمد بن الحسين بن محمد السلمي",
+                                        "grade": "daif",
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": "ليس بالقوي في الحديث، ومرة: تكلموا فيه وليس بعمدة، ومرة: في تصانيفه أحاديث وحكايات موضوعة، وفي حقائق تفسيره: أشياء لا تسوغ أصلا عدها بعض الأئمة من زندقة الباطنية",
+                                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11771",
+                                        "children": [
+                                          {
+                                            "type": "book_ref",
+                                            "rawy_id": null,
+                                            "name": "السنن الكبرى للبيهقي (3506)",
+                                            "grade": null,
+                                            "is_madar": false,
+                                            "is_partial_madar": false,
+                                            "hadith_count": null,
+                                            "tooltip": null,
+                                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3506",
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11776,
+                                    "name": "الحاكم",
+                                    "grade": "saduq",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "إمام صدوق",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11776",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "السنن الكبرى للبيهقي (3506)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3506",
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11783,
+                                    "name": "محمد بن أبي عمرو النيسابوري",
+                                    "grade": "thiqah",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "ثقة",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11783",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "السنن الكبرى للبيهقي (3506)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=3506",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=7",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:8",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1253,
+      "number": 4,
+      "title_ar": "عمر بن عبد العزيز عن أنس بن مالك",
+      "title_ur": "عمر بن عبدالعزیز کی انس بن مالک رضی اللہ عنہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Anas ibn Malik"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "بَابُ ذِكْرِ الرِّوَايَةِ بِإِسْنَادٍ مِثْلِ السَّابِقِ",
+      "title_ur": "باب سابقہ سند کے مانند روایت کے بیان کا ذکر",
+      "title_en": "Chapter: Mention of narration with a chain like the previous"
+    },
+    "hadith_number": "8",
+    "numbering": {
+      "scheme": "default",
+      "number": 8,
+      "suffix": null,
+      "raw": "حدیث نمبر: 8"
+    },
+    "arabic": {
+      "with_tashkeel": "قَالَ الشَّيْخُ أَبُو الْحُسَيْنِ الْحَافِظُ مُحَمَّدُ بْنُ الْمُظَفَّرِ : نا مُحَمَّدُ بْنُ مُوسَى الْحَضْرَمِيُّ ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُنْقِذٍ ، حَدَّثَنَا إِدْرِيسُ بْنُ يَحْيَى ، فَذَكَرَ بِإِسْنَادِهِ مِثْلَهُ.",
+      "plain": "قال الشيخ ابو الحسين الحافظ محمد بن المظفر : نا محمد بن موسى الحضرمي ، حدثنا إبراهيم بن منقذ ، حدثنا إدريس بن يحيى ، فذكر بإسناده مثله.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 12024,
+        "name_ar": "أَبُو الْحُسَيْنِ الْحَافِظُ مُحَمَّدُ بْنُ الْمُظَفَّرِ"
+      },
+      {
+        "rawy_id": 11630,
+        "name_ar": "مُحَمَّدُ بْنُ مُوسَى الْحَضْرَمِيُّ"
+      },
+      {
+        "rawy_id": 11662,
+        "name_ar": "إِبْرَاهِيمُ بْنُ مُنْقِذٍ"
+      },
+      {
+        "rawy_id": 13627,
+        "name_ar": "إِدْرِيسُ بْنُ يَحْيَى"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Hafiz Abu Al-Husayn Ibn Al-Muzaffar says: Muhammad bin Musa Al-Hadrami narrated to us, he said, Ibrahim bin Munqidh narrated to us, he said: Idris bin Yahya narrated to us, and he narrated the chain and hadith similar to the previous chain."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "حافظ ابو الحسین ابن المظفر کہتے ہیں: ہمیں حدیث بیان کی محمد بن موسٰی الحضرمی نے، انہوں نے کہا، ہمیں حدیث بیان کی ابراہیم بن منقذ نے، انہوں نے کہا: ہمیں حدیث بیان کی ادریس بن یحیٰی نے، آگے گزشتہ سند کی مانند سند اور حدیث بیان کی۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن أنس بن مالك/حدیث: 8]"
+      }
+    ],
+    "takhreej": "«اسناده حسن: سنن دار قطني، كتاب الصلاة: 367/1»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1253&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=8",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:9",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1253,
+      "number": 4,
+      "title_ar": "عمر بن عبد العزيز عن أنس بن مالك",
+      "title_ur": "عمر بن عبدالعزیز کی انس بن مالک رضی اللہ عنہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Anas ibn Malik"
+    },
+    "bab": {
+      "number": 2,
+      "title_ar": "بَابُ بَيَانِ أَنَّ الصَّلَاةَ لَا تَبْطُلُ بِمُرُورِ الْحِمَارِ",
+      "title_ur": "باب گدھے کے گزرنے سے نماز کے نہ ٹوٹنے کا بیان",
+      "title_en": "Chapter: Clarification that prayer is not invalidated by the passing of a donkey"
+    },
+    "hadith_number": "9",
+    "numbering": {
+      "scheme": "default",
+      "number": 9,
+      "suffix": null,
+      "raw": "حدیث نمبر: 9"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا هِشَامُ بْنُ خَالِدٍ الأَزْرَقُ ، نا الْوَلِيدُ بْنُ مُسْلِمٍ ، عَنْ بَكْرِ بْنِ مُضَرَ الْمِصْرِيِّ ، عَنْ صَخْرِ بْنِ عَبْدِ اللَّهِ الْمُدْلِجِيِّ ، قَالَ: سَمِعْتُ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ يُحَدِّثُ , عَنْ عَيَّاشِ بْنِ أَبِي رَبِيعَةَ الْمَخْزُومِيِّ ، قَالَ: بَيْنَمَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي يَوْمًا بِأَصْحَابِهِ إِذْ مَرَّ بَيْنَ أَيْدِينَا حِمَارٌ، فَقَالَ عَيَّاشٌ: سُبْحَانَ اللَّهِ، قَالَ: فَلَمَّا انْصَرَفَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ:\" أَيُّكُمْ سَبَّحَ؟\"، قَالَ عَيَّاشٌ: أَنَا يَا رَسُولَ اللَّهِ، سَمِعْتُ أَنَّ الْحِمَارَ يَقْطَعُ الصَّلاةَ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: \" لا يَقْطَعُ الصَّلاةَ شَيْءٌ\" .",
+      "plain": "حدثنا هشام بن خالد الازرق ، نا الوليد بن مسلم ، عن بكر بن مضر المصري ، عن صخر بن عبد الله المدلجي ، قال: سمعت عمر بن عبد العزيز يحدث , عن عياش بن ابي ربيعة المخزومي ، قال: بينما رسول الله صلى الله عليه وسلم يصلي يوما باصحابه إذ مر بين ايدينا حمار، فقال عياش: سبحان الله، قال: فلما انصرف رسول الله صلى الله عليه وسلم قال:\" ايكم سبح؟\"، قال عياش: انا يا رسول الله، سمعت ان الحمار يقطع الصلاة، فقال رسول الله صلى الله عليه وسلم: \" لا يقطع الصلاة شيء\" .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 6692,
+        "name_ar": "هِشَامُ بْنُ خَالِدٍ الأَزْرَقُ"
+      },
+      {
+        "rawy_id": 6833,
+        "name_ar": "الْوَلِيدُ بْنُ مُسْلِمٍ"
+      },
+      {
+        "rawy_id": 985,
+        "name_ar": "بَكْرِ بْنِ مُضَرَ الْمِصْرِيِّ"
+      },
+      {
+        "rawy_id": 2883,
+        "name_ar": "صَخْرِ بْنِ عَبْدِ اللَّهِ الْمُدْلِجِيِّ"
+      },
+      {
+        "rawy_id": 4711,
+        "name_ar": "عُمَرَ بْنَ عَبْدِ الْعَزِيزِ"
+      },
+      {
+        "rawy_id": 4967,
+        "name_ar": "عَيَّاشِ بْنِ أَبِي رَبِيعَةَ الْمَخْزُومِيِّ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Ayyash bin Abi Rabi’ah Makhzumi, he said: One day, the Messenger of Allah (peace be upon him) led his companions in prayer, and a donkey passed in front of us (during the prayer). So Ayyash said «سبحان الله» . When the Messenger of Allah (peace be upon him) finished the prayer with salam, he asked: Who among you «سبحان الله» did this? Ayyash said: O Messenger of Allah! I did, and I have heard that the prayer is broken if a donkey passes in front. Upon this, the Messenger of Allah (peace be upon him) said: The prayer is not broken by anything passing in front."
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "عیاش بن ابی ربیعہ مخزومی سے روایت ہے انہوں نے کہا: ایک دن رسول اللہ صلی اللہ علیہ وسلم نے اپنے صحابہ کو نماز پڑھائی کہ ہمارے آگے سے (دوران نماز) گدھا گزرا تو عیاش نے «سبحان الله» کہا جب رسول الله صلی اللہ علیہ وسلم نماز سے سلام پھیر چکے تو آپ نے پوچھا: تم میں سے «سبحان الله» کس نے کیا؟ عیاش نے عرض کیا: اے اللہ کے رسول! میں نے اور میں نے سنا ہے گدھے کے گزرنے سے نماز ٹوٹ جاتی ہے۔ اور اس پر رسول اللہ صلی اللہ علیہ وسلم نے ارشاد فرمایا: کسی بھی چیز کے گزرنے سے نماز نہیں ٹوٹتی۔ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن أنس بن مالك/حدیث: 9]"
+      }
+    ],
+    "takhreej": "«ديكهئے حديث نمبر 7، اس سند ميں دور علتيں هيں: 1. وليد بن مسلم الاموي الدمشقي مدلس هے. 2. عمر بن عبد العزيز رحمه الله كي عياش بن ابو ربيعه سے روايت مرسل هے.»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=9",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1253&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=29&hadith_number=9",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 4967,
+            "name": "عياش بن أبي ربيعة المخزومي",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "صحابي أسلم قديما وهاجر الهجرتين وكان ممن يدعو له النبي صلى الله عليه وسلم من المستضعفين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4967",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4711,
+                "name": "عمر بن عبد العزيز بن مروان",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "وكان مع سليمان كالوزير وولي الخلافة بعده فعد مع الخلفاء الراشدين",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4711",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2883,
+                    "name": "صخر بن عبد الله بن حرملة المدلجي",
+                    "grade": "maqbul",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "مقبول",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2883",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 985,
+                        "name": "بكر بن مضر المصري",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة ثبت",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=985",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 6833,
+                            "name": "الوليد بن مسلم القرشي",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة ، لكنه كثير التدليس والتسوية",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6833",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 6692,
+                                "name": "هشام بن خالد السلامي",
+                                "grade": "saduq",
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "صدوق",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6692",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "مسند عمر بن عبد العزيز (9)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=9",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=9",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  },
+  {
+    "id": "musnad-umar-bin-abdul-aziz:10",
+    "book": {
+      "id": 29,
+      "slug": "musnad-umar-bin-abdul-aziz",
+      "name_ar": "مسند عمر بن عبد العزيز",
+      "name_en": "Musnad Umar bin Abdul Aziz"
+    },
+    "chapter": {
+      "id": 1254,
+      "number": 5,
+      "title_ar": "عمر بن عبد العزيز عن سالم بن عبد الله",
+      "title_ur": "عمر بن عبدالعزیز کی سالم بن عبداللہ سے بیان کردہ روایات",
+      "title_en": "Umar ibn Abd al-Aziz from Salim ibn Abdullah"
+    },
+    "bab": {
+      "number": 3,
+      "title_ar": "بَابُ ثُبُوتِ رَفْعِ الْيَدَيْنِ فِي الصَّلَاةِ وَمُتَابَعَةِ سَالِمِ بْنِ عَبْدِ اللَّهِ لِابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا",
+      "title_ur": "باب نماز میں رفع الیدین کے ثبوت اور سالم بن عبداللہ رضی اللہ عنہ کی متابعت ابن عمر رضی اللہ عنہما",
+      "title_en": "Chapter: Affirmation of raising the hands in prayer and the following of Salim ibn Abdullah for Ibn Umar, may Allah be pleased with them"
+    },
+    "hadith_number": "10",
+    "numbering": {
+      "scheme": "default",
+      "number": 10,
+      "suffix": null,
+      "raw": "حدیث نمبر: 10"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنِي عُمَرُ بْنُ يَعْقُوبَ بْنِ يَحْيَى الرَّقِّيُّ، ثنا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَبِي أُسَامَةَ، ثنا أَبِي، عَنْ مُبَشِّرِ بْنِ إِسْمَاعِيلَ، عَنْ نَوْفَلِ بْنِ مُسَاحِقٍ، قَالَ: ذُكِرَ عِنْدَ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ رَفْعُ الْيَدَيْنِ فِي الصَّلاةِ، فَقَالَ:\" تَرَوْنَ أَنَّ سَالِمًا لَمْ يَحْفَظْ عَنْ أَبِيهِ؟ أَتَرَوْنَ أَنَّ أَبَاهُ لَمْ يَحْفَظْ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ؟\" .",
+      "plain": "حدثني عمر بن يعقوب بن يحيى الرقي، ثنا عبد الله بن محمد بن ابي اسامة، ثنا ابي، عن مبشر بن إسماعيل، عن نوفل بن مساحق، قال: ذكر عند عمر بن عبد العزيز رفع اليدين في الصلاة، فقال:\" ترون ان سالما لم يحفظ عن ابيه؟ اترون ان اباه لم يحفظ عن النبي صلى الله عليه وسلم؟\" .",
+      "notes": null
+    },
+    "narrators": [],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Hazrat Nofal bin Masaheq narrated that it was mentioned before Umar bin Abdul Aziz (may Allah have mercy on him) that Salim (may Allah have mercy on him) raises his hands in prayer. So he said, \"What do you think, did Salim not learn this from his father? And did his father, Abdullah bin Umar (may Allah be pleased with them both), not learn it from the Messenger of Allah (peace and blessings be upon him)?\""
+      },
+      {
+        "translator": "حافظ محمد فہد",
+        "language": "ur",
+        "text": "جناب نوفل بن مساحق نے بیان کیا کہ عمر بن عبد العزیز رحمہ اللہ کے سامنے ذکر کیا گیا کہ سالم رحمہ اللہ نماز میں رفع الیدین کرتے ہیں تو انہوں نے کہا تمہارا کیا خیال ہے کہ سالم نے یہ بات اپنے باپ سے یاد نہیں کی؟ اور ان کے باپ عبداللہ بن عمر رضی اللہ عنہما نے اسے رسول اللہ صلی اللہ علیہ وسلم سے یاد نہیں کیا؟ [مسند عمر بن عبد العزيز/عمر بن عبد العزيز عن سالم بن عبد الله/حدیث: 10]"
+      }
+    ],
+    "takhreej": "«اسناده ضعيف: معجم ابن الاعرابي: 2008، الارشاد فى معرفة علماء الحديث للخليلي: 108»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": false,
+      "has_tashkeel_toggle": true,
+      "new_badges": [],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": null,
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=1254&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": null,
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=29&hadith_number=10",
+    "retrieved_at": "2026-12-19T07:49:32Z"
+  }
+]

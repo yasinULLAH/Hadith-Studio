@@ -1,0 +1,2980 @@
+[
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:1",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "1",
+    "numbering": {
+      "scheme": "default",
+      "number": 1,
+      "suffix": null,
+      "raw": "حدیث نمبر: 1"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرِو بْنِ خَالِدٍ الْحَرَّانِيُّ، حَدَّثَنِي أَبِي، ثَنَا ابْنُ لَهِيعَةَ، عَنْ أَبِي الْأَسْوَدِ، عَنْ عُرْوَةَ، قَالَ: \" أَبُو بَكْرٍ الصِّدِّيقُ اسْمُهُ عَبْدُ اللهِ بْنُ عُثْمَانَ بْنِ عَامِرِ بْنِ عَمْرِو بْنِ كَعْبِ بْنِ سَعْدِ بْنِ تَيْمِ بْنِ مُرَّةَ، شَهِدَ بَدْرًا مَعَ رَسُولِ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - وَأُمُّ أَبِي بَكْرٍ - رَضِيَ اللهُ عَنْهُ -: أُمُّ الْخَيْرِ سَلْمَى بِنْتُ صَخْرِ بْنِ عَامِرِ بْنِ عَمْرِو بْنِ كَعْبِ بْنِ سَعْدِ بْنِ تَيْمِ بْنِ مُرَّةَ بْنِ كَعْبِ بْنِ لُؤَيِّ بْنِ غَالِبِ بْنِ فِهْرِ بْنِ مَالِكٍ، وَأُمُّ أُمِّ الْخَيْرِ: دِلَافُ وَهِيَ أُمَيْمَةُ بِنْتُ عُبَيْدِ بْنِ النَّاقِدِ الْخُزَاعِيِّ، وَجَدَّةُ أَبِي بَكْرٍ: أُمُّ أَبِي قُحَافَةَ أَمِينَةُ بِنْتُ عَبْدِ الْعُزَّى بْنِ حُرْثَانَ بْنِ عَوْفِ بْنِ عُبَيْدِ بْنِ عُوَيْجِ بْنِ عَدِيِّ بْنِ كَعْبٍ \".",
+      "plain": "حدثنا محمد بن عمرو بن خالد الحراني، حدثني ابي، ثنا ابن لهيعة، عن ابي الاسود، عن عروة، قال: \" ابو بكر الصديق اسمه عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة، شهد بدرا مع رسول الله - صلى الله عليه وسلم - وام ابي بكر - رضي الله عنه -: ام الخير سلمى بنت صخر بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة بن كعب بن لؤي بن غالب بن فهر بن مالك، وام ام الخير: دلاف وهي اميمة بنت عبيد بن الناقد الخزاعي، وجدة ابي بكر: ام ابي قحافة امينة بنت عبد العزى بن حرثان بن عوف بن عبيد بن عويج بن عدي بن كعب \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 11488,
+        "name_ar": "مُحَمَّدُ بْنُ عَمْرِو بْنِ خَالِدٍ الْحَرَّانِيُّ"
+      },
+      {
+        "rawy_id": 4820,
+        "name_ar": "أَبِي"
+      },
+      {
+        "rawy_id": 3868,
+        "name_ar": "ابْنُ لَهِيعَةَ"
+      },
+      {
+        "rawy_id": 5704,
+        "name_ar": "أَبِي الْأَسْوَدِ"
+      },
+      {
+        "rawy_id": 4361,
+        "name_ar": "عُرْوَةَ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبُو بَكْرٍ الصِّدِّيقُ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "عَبْدُ اللهِ بْنُ عُثْمَانَ بْنِ عَامِرِ بْنِ عَمْرِو بْنِ كَعْبِ بْنِ سَعْدِ بْنِ تَيْمِ بْنِ مُرَّةَ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 15573,
+        "name_ar": "أُمُّ الْخَيْرِ سَلْمَى بِنْتُ صَخْرِ بْنِ عَامِرِ بْنِ عَمْرِو بْنِ كَعْبِ بْنِ سَعْدِ بْنِ تَيْمِ بْنِ مُرَّةَ بْنِ كَعْبِ بْنِ لُؤَيِّ بْنِ غَالِبِ بْنِ فِهْرِ بْنِ مَالِكٍ"
+      },
+      {
+        "rawy_id": 15573,
+        "name_ar": "أُمِّ الْخَيْرِ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 15275,
+        "name_ar": "أَبِي قُحَافَةَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Urwah said: The name of Abu Bakr al-Siddiq (may Allah be pleased with him) was Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah. He took part in Badr with the Messenger of Allah (peace and blessings be upon him). The mother of Abu Bakr (may Allah be pleased with him) was Umm al-Khayr Salma bint Sakhr bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah bin Ka'b bin Lu'ayy bin Ghalib bin Fihr bin Malik; the mother of Umm al-Khayr was Dilaf, that is, Umaymah bint Ubayd bin al-Naqid al-Khuza'i; and the grandmother of Abu Bakr, the mother of Abu Quhafah, was Aminah bint Abd al-Uzza bin Hurthan bin Awf bin Ubayd bin Uwayj bin Adi bin Ka'b."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "عروہ بیان کرتے ہیں: ابوبکر صدیق رضی اللہ عنہ کا نام عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ تھا، انہوں نے رسول اللہ صلی اللہ علیہ وسلم کے ساتھ بدر میں شرکت کی۔ ابوبکر رضی اللہ عنہ کی والدہ ام الخیر سلمیٰ بنت صخر بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ بن کعب بن لؤی بن غالب بن فہر بن مالک تھیں، اور ام الخیر کی والدہ دلاف — یعنی امیمہ بنت عبید بن ناقد خزاعی — تھیں، اور ابوبکر کی دادی ام ابی قحافہ امینہ بنت عبدالعزیٰ بن حرثان بن عوف بن عبید بن عویج بن عدی بن کعب تھیں۔ [المعجم الكبير للطبراني/العشرة/حدیث: 1]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 51، حدیث 1»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 6,
+      "shawahid_count": null,
+      "takhreej_count": 6,
+      "jadwal_count": 6,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=1&bookid=45",
+        "shawahid": null,
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=1&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=1",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=1&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 38,
+        "target_book_name": "المستدرک علی الصحیحین",
+        "target_hadith_number": "4451",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=38&hadith_number=4451",
+        "sahabi_name": "عبد الله",
+        "similarity_pct": 100,
+        "grading": "إسناده جيد إلى الزهري",
+        "matn_preview": "بن أسامة (1) الحَلَبي، حدثنا حجّاج بن أبي مَنيع، عن جدِّه، عن الزُّهْري، قال: أبو بكر الصِّدِّيق اسمه عبد الله …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 38,
+        "target_book_name": "المستدرک علی الصحیحین",
+        "target_hadith_number": "4527",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=38&hadith_number=4527",
+        "sahabi_name": "مصعب بن عبد الله الزُّبيري؛",
+        "similarity_pct": null,
+        "grading": "إسناده جيد",
+        "matn_preview": "قالا: عُمر بن الخطاب بن نُفَيل بن عبد العُزّى بن رِياح بن عبد الله بن قُرْط بن رزاح بن عَدِيّ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 38,
+        "target_book_name": "المستدرک علی الصحیحین",
+        "target_hadith_number": "6807",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=38&hadith_number=6807",
+        "sahabi_name": "مصعب بن عبد الله",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "المطَّلِبُ بن أبي وَدَاعة بن صَبِرة بن سعيد بن سعد ابن سهم بن عمرو بن هُصَيص بن كعب بن لؤي …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 42,
+        "target_book_name": "السنن الکبریٰ للبیہقی",
+        "target_hadith_number": "13091",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=42&hadith_number=13091",
+        "sahabi_name": null,
+        "similarity_pct": 87,
+        "grading": "صحيح",
+        "matn_preview": "وَقِيلَ ذَكَرَ سَابِقَةً، يُرِيدُ سَابِقَةَ أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللهُ عَنْهُ؛ فَإِنَّهُ أَبُو بَكْرٍ عَبْدُ اللهِ بْنُ عُثْمَانَ بْنِ عَامِرِ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14288",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14288",
+        "sahabi_name": "عُرْوَةَ بْنِ الزُّبَيْرِ",
+        "similarity_pct": 98,
+        "grading": "إسنادہ حسن",
+        "matn_preview": "أَبُو بَكْرٍ الصِّدِّيقُ ، اسْمُهُ عَبْدُ اللَّهِ بْنُ عُثْمَانَ بْنِ عَامِرِ بْنِ عَمْرِو بْنِ كَعْبِ بْنِ سَعْدِ بْنِ تَيْمِ بْنِ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 51,
+        "target_book_name": "فضائل صحابہ",
+        "target_hadith_number": "127",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=51&hadith_number=127",
+        "sahabi_name": "ابْنِ إِسْحَاقَ",
+        "similarity_pct": 71,
+        "grading": "إسناده حسن",
+        "matn_preview": "فِيمَنْ شَهِدَ بَدْرًا: أَبُو بَكْرٍ الصِّدِّيقُ، وَاسْمُ أَبِي بَكْرٍ عَتِيقٌ، وَهُوَ عَبْدُ اللَّهِ بْنُ عُثْمَانَ بْنِ كَعْبِ بْنِ عَمْرِو بْنِ …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 7,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=1",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3783,
+            "name": "أبو بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "خليفة رسول الله صلى الله عليه وسلم",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3783",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4361,
+                "name": "عروة بن الزبير",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة فقيه مشهور",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4361",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 5704,
+                    "name": "محمد بن عبد الرحمن بن نوفل",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5704",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 3868,
+                        "name": "عبد الله بن لهيعة",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق ، خلط بعد احتراق كتبه ، ورواية ابن المبارك وابن وهب عنه أعدل من غيرهما",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3868",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 4820,
+                            "name": "عمرو بن خالد بن فروخ",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4820",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 11488,
+                                "name": "محمد بن عمرو بن خالد الحراني",
+                                "grade": null,
+                                "is_madar": true,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11488",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الكبير للطبراني (1)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=1",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "المستدرك على الصحيحين (4451)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=38&hadith_number=4451",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=1",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:2",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "2",
+    "numbering": {
+      "scheme": "default",
+      "number": 2,
+      "suffix": null,
+      "raw": "حدیث نمبر: 2"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُحَمَّدُ بْنُ عَلِيٍّ الْمَدِينِيُّ الْبَغْدَادِيُّ، ثَنَا دَاوُدُ بْنُ رُشَيْدٍ، عَنِ الْهَيْثَمِ بْنِ عَدِيٍّ، قَالَ: \" أُمُّ أَبِي بَكْرٍ - رَضِيَ اللهُ عَنْهُ - يُقَالُ لَهَا: أُمُّ الْخَيْرِ بِنْتُ صَخْرِ بْنِ عَامِرٍ، وَهَلَكَ أَبُو بَكْرٍ فَوَرِثَهُ أَبَوَاهُ جَمِيعًا، وَكَانَا قَدْ أَسْلَمَا، وَمَاتَتْ أُمُّ أَبِي بَكْرٍ قَبْلَ أَبِيهِ \".",
+      "plain": "حدثنا محمد بن علي المديني البغدادي، ثنا داود بن رشيد، عن الهيثم بن عدي، قال: \" ام ابي بكر - رضي الله عنه - يقال لها: ام الخير بنت صخر بن عامر، وهلك ابو بكر فورثه ابواه جميعا، وكانا قد اسلما، وماتت ام ابي بكر قبل ابيه \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 14450,
+        "name_ar": "مُحَمَّدُ بْنُ عَلِيٍّ الْمَدِينِيُّ الْبَغْدَادِيُّ"
+      },
+      {
+        "rawy_id": 1859,
+        "name_ar": "دَاوُدُ بْنُ رُشَيْدٍ"
+      },
+      {
+        "rawy_id": 13826,
+        "name_ar": "الْهَيْثَمِ بْنِ عَدِيٍّ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 15573,
+        "name_ar": "أُمُّ الْخَيْرِ بِنْتُ صَخْرِ بْنِ عَامِرٍ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبُو بَكْرٍ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 15275,
+        "name_ar": "أَبِيهِ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Al-Haytham bin Adi said: The mother of Abu Bakr (may Allah be pleased with him) was called Umm al-Khayr bint Sakhr bin Amir. When Abu Bakr (may Allah be pleased with him) died, both his parents inherited from him, and both of them had accepted Islam; and the mother of Abu Bakr died before his father."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "ہیثم بن عدی بیان کرتے ہیں: ابوبکر رضی اللہ عنہ کی والدہ کو ام الخیر بنت صخر بن عامر کہا جاتا تھا۔ ابوبکر رضی اللہ عنہ کی وفات ہوئی تو ان کے والدین دونوں ان کے وارث بنے، اور دونوں اسلام لا چکے تھے، اور ابوبکر کی والدہ ان کے والد سے پہلے فوت ہوئیں۔ [المعجم الكبير للطبراني/العشرة/حدیث: 2]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 52، حدیث 2»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=2",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=2",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3783,
+            "name": "أبو بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "خليفة رسول الله صلى الله عليه وسلم",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3783",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 13826,
+                "name": "الهيثم بن عدي المنبجي",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "تركوه",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13826",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 1859,
+                    "name": "داود بن رشيد الخوارزمي",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1859",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 14450,
+                        "name": "محمد بن علي فستقة البغدادي",
+                        "grade": null,
+                        "is_madar": true,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14450",
+                        "children": [
+                          {
+                            "type": "book_ref",
+                            "rawy_id": null,
+                            "name": "المعجم الكبير للطبراني (2)",
+                            "grade": null,
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=2",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=2",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:3",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "3",
+    "numbering": {
+      "scheme": "default",
+      "number": 3,
+      "suffix": null,
+      "raw": "حدیث نمبر: 3"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُحَمَّدُ بْنُ أَحْمَدَ بْنِ مُحَمَّدِ بْنِ أَبِي بَكْرٍ الْمُقَدَّمِيُّ ، ثَنَا عَبْدُ اللهِ بْنُ شَبِيبٍ الْمَدَنِيُّ ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ يَحْيَى بْنِ هَانِي الشَّجَرِيُّ ، حَدَّثَنِي أَبِي ، عَنْ خَازِمِ بْنِ الْحُسَيْنِ ، عَنْ عَبْدِ اللهِ بْنِ أَبِي بَكْرٍ ، عَنِ الزُّهْرِيِّ ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ ، عَنِ ابْنِ عَبَّاسٍ - رَضِيَ اللهُ عَنْهُمَا - قَالَ: أَسْلَمَتْ أُمُّ أَبِي بَكْرٍ ، وَأُمُّ عُثْمَانَ ، وَأُمُّ طَلْحَةَ ، وَأُمُّ الزُّبَيْرِ ، وَأُمُّ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ ، وَأُمُّ عَمَّارِ بْنِ يَاسِرٍ - رَضِيَ اللهُ عَنْهُمْ - وَيُقَالُ: عَتِيقُ بْنُ عُثْمَانَ ، وَإِنَّمَا سُمِّيَ عَتِيقًا لِحُسْنِ وَجْهِهِ \".",
+      "plain": "حدثنا محمد بن احمد بن محمد بن ابي بكر المقدمي ، ثنا عبد الله بن شبيب المدني ، حدثنا إبراهيم بن يحيى بن هاني الشجري ، حدثني ابي ، عن خازم بن الحسين ، عن عبد الله بن ابي بكر ، عن الزهري ، عن عبيد الله بن عبد الله بن عتبة ، عن ابن عباس - رضي الله عنهما - قال: اسلمت ام ابي بكر ، وام عثمان ، وام طلحة ، وام الزبير ، وام عبد الرحمن بن عوف ، وام عمار بن ياسر - رضي الله عنهم - ويقال: عتيق بن عثمان ، وإنما سمي عتيقا لحسن وجهه \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 11607,
+        "name_ar": "مُحَمَّدُ بْنُ أَحْمَدَ بْنِ مُحَمَّدِ بْنِ أَبِي بَكْرٍ الْمُقَدَّمِيُّ"
+      },
+      {
+        "rawy_id": 11555,
+        "name_ar": "عَبْدُ اللهِ بْنُ شَبِيبٍ الْمَدَنِيُّ"
+      },
+      {
+        "rawy_id": 125,
+        "name_ar": "إِبْرَاهِيمُ بْنُ يَحْيَى بْنِ هَانِي الشَّجَرِيُّ"
+      },
+      {
+        "rawy_id": 6994,
+        "name_ar": "أَبِي"
+      },
+      {
+        "rawy_id": 10018,
+        "name_ar": "خَازِمِ بْنِ الْحُسَيْنِ"
+      },
+      {
+        "rawy_id": 3538,
+        "name_ar": "عَبْدِ اللهِ بْنِ أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 5917,
+        "name_ar": "الزُّهْرِيِّ"
+      },
+      {
+        "rawy_id": 4184,
+        "name_ar": "عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ"
+      },
+      {
+        "rawy_id": 3732,
+        "name_ar": "ابْنِ عَبَّاسٍ"
+      },
+      {
+        "rawy_id": 3682,
+        "name_ar": "أُمُّ أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 3962,
+        "name_ar": "وَأُمُّ عُثْمَانَ"
+      },
+      {
+        "rawy_id": 3924,
+        "name_ar": "وَأُمُّ طَلْحَةَ"
+      },
+      {
+        "rawy_id": 3739,
+        "name_ar": "وَأُمُّ الزُّبَيْرِ"
+      },
+      {
+        "rawy_id": 3939,
+        "name_ar": "وَأُمُّ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ"
+      },
+      {
+        "rawy_id": 3987,
+        "name_ar": "وَأُمُّ عَمَّارِ بْنِ يَاسِرٍ"
+      },
+      {
+        "rawy_id": 18383,
+        "name_ar": "عَتِيقُ بْنُ عُثْمَانَ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Sayyiduna Ibn Abbas (may Allah be pleased with them both) said: The mother of Abu Bakr, the mother of Uthman, the mother of Talhah, the mother of al-Zubayr, the mother of Abd al-Rahman bin Awf, and the mother of Ammar bin Yasir (may Allah be pleased with them) all accepted Islam. And it is said: Atiq bin Uthman; he was called Atiq only because of the beauty of his face."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا ابن عباس رضی اللہ عنہما بیان کرتے ہیں: ابوبکر کی والدہ، عثمان کی والدہ، طلحہ کی والدہ، زبیر کی والدہ، عبدالرحمن بن عوف کی والدہ، اور عمار بن یاسر رضی اللہ عنہم کی والدہ — سب اسلام لائیں۔ اور کہا جاتا ہے: عتیق بن عثمان، اور انہیں عتیق اس لیے کہا گیا کہ ان کا چہرہ خوبصورت تھا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 3]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 52، حدیث 3» «أخرجه الحاكم فى «المستدرك» برقم: 5630»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": 3,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=3&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=3&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=3&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=3",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=3&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "9852",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+        "sahabi_name": "عبد الله بن الزبير",
+        "similarity_pct": 68,
+        "grading": "حسن",
+        "matn_preview": "كان اسم أبي بكر عبد الله بن عثمان، فقال له النبي صلى الله عليه وسلم: أنت عتيق الله من النار …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14291",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14291",
+        "sahabi_name": "ابْنِ عَبَّاسٍ",
+        "similarity_pct": null,
+        "grading": "إسنادہ ضعیف",
+        "matn_preview": "أَسْلَمَتْ أُمُّ أَبِي بَكْرٍ ، وَأُمُّ عُثْمَانَ ، وَأُمُّ طَلْحَةَ ، وَأُمُّ الزُّبَيْرِ ، وَأُمُّ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ ، …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "7",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=7",
+        "sahabi_name": "أَبِي بَكْرٍ عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - عَتِيقًا مِنَ النَّارِ ."
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "13833",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=13833",
+        "sahabi_name": "عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَتِيقً مِنَ النَّارِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=3",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3732,
+            "name": "عبد الله بن عباس",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أحد المكثرين من الصحابة",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3732",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4184,
+                "name": "عبيد الله بن عبد الله بن عتبة بن مسعود",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة فقيه ثبت",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4184",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 5917,
+                    "name": "الزهري",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "الفقيه الحافظ ، متفق على جلالته وإتقانه وثبته",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5917",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 3538,
+                        "name": "عبد الله بن أبي بكر بن محمد ابن حزم",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3538",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 10018,
+                            "name": "خازم بن الحسين الحميسي",
+                            "grade": "daif",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ضعيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=10018",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 6994,
+                                "name": "يحيى بن محمد بن عباد الشجري",
+                                "grade": "daif",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ضعيف ، وكان ضريرا يتلقن .",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6994",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 125,
+                                    "name": "إبراهيم بن يحيى الشجري",
+                                    "grade": "daif",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "لين الحديث",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=125",
+                                    "children": [
+                                      {
+                                        "type": "narrator",
+                                        "rawy_id": 11555,
+                                        "name": "عبد الله بن شبيب الربعي",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": "واه",
+                                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11555",
+                                        "children": [
+                                          {
+                                            "type": "narrator",
+                                            "rawy_id": 11607,
+                                            "name": "محمد بن أحمد بن محمد المقدمي",
+                                            "grade": null,
+                                            "is_madar": true,
+                                            "is_partial_madar": false,
+                                            "hadith_count": null,
+                                            "tooltip": null,
+                                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11607",
+                                            "children": [
+                                              {
+                                                "type": "book_ref",
+                                                "rawy_id": null,
+                                                "name": "المعجم الكبير للطبراني (3)",
+                                                "grade": null,
+                                                "is_madar": false,
+                                                "is_partial_madar": false,
+                                                "hadith_count": null,
+                                                "tooltip": null,
+                                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=3",
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "مجمع الزاوئد ومنبع الفوائد (14291)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14291",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=3",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:4",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "4",
+    "numbering": {
+      "scheme": "default",
+      "number": 4,
+      "suffix": null,
+      "raw": "حدیث نمبر: 4"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا أَحْمَدُ بْنُ الْمُعَلَّى الدِّمَشْقِيُّ ، ثَنَا هِشَامُ بْنُ خَالِدٍ ، ثَنَا ضَمْرَةُ بْنُ رَبِيعَةَ ، عَنِ اللَّيْثِ بْنِ سَعْدٍ ، قَالَ: إِنَّمَا سُمِّيَ أَبُو بَكْرٍ - رَضِيَ اللهُ عَنْهُ - عَتِيقًا لَجَمَالِ وَجْهِهِ، وَاسْمُهُ عَبْدُ اللهِ بْنُ عُثْمَانَ .",
+      "plain": "حدثنا احمد بن المعلى الدمشقي ، ثنا هشام بن خالد ، ثنا ضمرة بن ربيعة ، عن الليث بن سعد ، قال: إنما سمي ابو بكر - رضي الله عنه - عتيقا لجمال وجهه، واسمه عبد الله بن عثمان .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 493,
+        "name_ar": "أَحْمَدُ بْنُ الْمُعَلَّى الدِّمَشْقِيُّ"
+      },
+      {
+        "rawy_id": 6692,
+        "name_ar": "هِشَامُ بْنُ خَالِدٍ"
+      },
+      {
+        "rawy_id": 2962,
+        "name_ar": "ضَمْرَةُ بْنُ رَبِيعَةَ"
+      },
+      {
+        "rawy_id": 5348,
+        "name_ar": "اللَّيْثِ بْنِ سَعْدٍ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبُو بَكْرٍ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      },
+      {
+        "rawy_id": 17537,
+        "name_ar": "عَبْدُ اللهِ بْنُ عُثْمَانَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Al-Layth bin Sa'd said: Abu Bakr (may Allah be pleased with him) was called Atiq because of the beauty of his face, and his name was Abdullah bin Uthman."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "لیث بن سعد بیان کرتے ہیں: ابوبکر رضی اللہ عنہ کو عتیق اس لیے کہا گیا کہ ان کا چہرہ خوبصورت تھا، اور ان کا نام عبداللہ بن عثمان تھا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 4]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 52، حدیث 4» «أخرجه الطبراني فى «الكبير» برقم: 6، 5»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=4",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=4",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3783,
+            "name": "أبو بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "خليفة رسول الله صلى الله عليه وسلم",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3783",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 5348,
+                "name": "الليث بن سعد",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة ثبت ، فقيه إمام مشهور",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5348",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2962,
+                    "name": "ضمرة بن ربيعة الفلسطيني",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق يهم قليلا",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2962",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6692,
+                        "name": "هشام بن خالد السلامي",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6692",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 493,
+                            "name": "أحمد بن المعلى الأسدي",
+                            "grade": "saduq",
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=493",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "المعجم الكبير للطبراني (4)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=4",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=4",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:5",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "5",
+    "numbering": {
+      "scheme": "default",
+      "number": 5,
+      "suffix": null,
+      "raw": "حدیث نمبر: 5"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ صَدَقَةَ ، قَالَ: سَمِعْتُ أَبَا حَفْصٍ عَمْرَو بْنَ عَلِيٍّ يَقُولُ: كَانَ أَبُو بَكْرٍ - رَضِيَ اللهُ عَنْهُ - مَعْرُوقَ الْوَجْهِ، وَإِنَّمَا سُمِّيَ عَتِيقًا لِعَتَاقَةِ وَجْهِهِ، وَكَانَ اسْمُهُ عَبْدَ اللهِ بْنَ عُثْمَانَ ، وَقَدْ رُوِيَ \" أَنَّ رَسُولَ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - سَمَّاهُ عَتِيقًا مِنَ النَّارِ \".",
+      "plain": "حدثنا احمد بن محمد بن صدقة ، قال: سمعت ابا حفص عمرو بن علي يقول: كان ابو بكر - رضي الله عنه - معروق الوجه، وإنما سمي عتيقا لعتاقة وجهه، وكان اسمه عبد الله بن عثمان ، وقد روي \" ان رسول الله - صلى الله عليه وسلم - سماه عتيقا من النار \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 11505,
+        "name_ar": "أَحْمَدُ بْنُ مُحَمَّدِ بْنِ صَدَقَةَ"
+      },
+      {
+        "rawy_id": 4869,
+        "name_ar": "أَبَا حَفْصٍ عَمْرَو بْنَ عَلِيٍّ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبُو بَكْرٍ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      },
+      {
+        "rawy_id": 17537,
+        "name_ar": "عَبْدَ اللهِ بْنَ عُثْمَانَ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Abu Hafs Amr bin Ali said: Abu Bakr (may Allah be pleased with him) had a lean face, and he was called Atiq precisely because of the fineness of his face, and his name was Abdullah bin Uthman. It is also narrated that the Messenger of Allah (peace and blessings be upon him) gave him the name \"Atiq\" in the sense of being freed from the Fire."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "ابوحفص عمرو بن علی بیان کرتے ہیں: ابوبکر رضی اللہ عنہ کا چہرہ دبلا پتلا تھا، اور انہیں عتیق اسی لیے کہا جاتا تھا کہ ان کے چہرے میں نکھار تھا، اور ان کا نام عبداللہ بن عثمان تھا۔ اور یہ بھی مروی ہے کہ رسول اللہ صلی اللہ علیہ وسلم نے انہیں آگ سے آزادی کے معنی میں ”عتیق“ کا نام دیا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 5]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 53، حدیث 5» «أخرجه الطبراني فى «الكبير» برقم: 4، 6»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": 3,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=5&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=5&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=5&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=5",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=5&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "9852",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+        "sahabi_name": "عبد الله بن الزبير",
+        "similarity_pct": null,
+        "grading": "حسن",
+        "matn_preview": "كان اسم أبي بكر عبد الله بن عثمان، فقال له النبي صلى الله عليه وسلم: أنت عتيق الله من النار …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14289",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14289",
+        "sahabi_name": "عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
+        "similarity_pct": null,
+        "grading": "إسنادہ صحیح",
+        "matn_preview": "أَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - نَظَرَ إِلَى أَبِي بَكْرٍ - رَضِيَ اللَّهُ عَنْهُ - فَقَالَ : \" …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14294",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14294",
+        "sahabi_name": "أَبِي حَفْصٍ عَمْرِو بْنِ عَلِيٍّ",
+        "similarity_pct": 96,
+        "grading": "إسنادہ جید حسن",
+        "matn_preview": "أَنَّهُ كَانَ يَقُولُ : كَانَ أَبُو بَكْرٍ مَعْرُوقَ الْوَجْهِ ، وَإِنَّمَا سُمِّيَ عَتِيقًا لِعَتَاقَةِ وَجْهِهِ ، وَكَانَ اسْمُهُ : عَبْدَ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "7",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=7",
+        "sahabi_name": "أَبِي بَكْرٍ عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": 71,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - عَتِيقًا مِنَ النَّارِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=5",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3783,
+            "name": "أبو بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "خليفة رسول الله صلى الله عليه وسلم",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3783",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4869,
+                "name": "الفلاس",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة حافظ",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4869",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 11505,
+                    "name": "أحمد بن محمد بن عبد الله البغدادي",
+                    "grade": "thiqah",
+                    "is_madar": true,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "الإمام الحافظ المتقن الفقيه",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11505",
+                    "children": [
+                      {
+                        "type": "book_ref",
+                        "rawy_id": null,
+                        "name": "المعجم الكبير للطبراني (5)",
+                        "grade": null,
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": null,
+                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=5",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "مجمع الزاوئد ومنبع الفوائد (14294)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14294",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=5",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:6",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "6",
+    "numbering": {
+      "scheme": "default",
+      "number": 6,
+      "suffix": null,
+      "raw": "حدیث نمبر: 6"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا أَبُو الزِّنْبَاعِ رَوْحُ بْنُ الْفَرَجِ الْمِصْرِيُّ ، ثَنَا يَحْيَى بْنُ بُكَيْرٍ ، ثَنَا قَيْسُ بْنُ أَبِي قَيْسٍ الْبُخَارِيُّ ، ثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ ، ثَنَا، ابْنُ لَهِيعَةَ ، عَنْ عُمَارَةَ بْنِ غَزِيَّةَ ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ ، عَنْ أَبِيهِ ، قَالَ: سَأَلْتُ عَائِشَةَ - رَضِيَ اللهُ عَنْهَا - عَنِ اسْمِ أَبِي بَكْرٍ ، فَقَالَتْ: \" عَبْدُ اللهِ \"، فَقُلْتُ: إِنَّهُمْ يَقُولُونَ: عَتِيقٌ ، فَقَالَتْ: إِنَّ أَبَا قُحَافَةَ كَانَ لَهُ ثَلَاثَةٌ، فَسَمَّى وَاحِدًا عَتِيقًا ، وَمُعَيْتِقًا، وَمُعْتَقًا \".",
+      "plain": "حدثنا ابو الزنباع روح بن الفرج المصري ، ثنا يحيى بن بكير ، ثنا قيس بن ابي قيس البخاري ، ثنا قتيبة بن سعيد ، ثنا، ابن لهيعة ، عن عمارة بن غزية ، عن عبد الرحمن بن القاسم ، عن ابيه ، قال: سالت عائشة - رضي الله عنها - عن اسم ابي بكر ، فقالت: \" عبد الله \"، فقلت: إنهم يقولون: عتيق ، فقالت: إن ابا قحافة كان له ثلاثة، فسمى واحدا عتيقا ، ومعيتقا، ومعتقا \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 10078,
+        "name_ar": "أَبُو الزِّنْبَاعِ رَوْحُ بْنُ الْفَرَجِ الْمِصْرِيُّ"
+      },
+      {
+        "rawy_id": 6952,
+        "name_ar": "يَحْيَى بْنُ بُكَيْرٍ"
+      },
+      {
+        "rawy_id": 11453,
+        "name_ar": "قَيْسُ بْنُ أَبِي قَيْسٍ الْبُخَارِيُّ"
+      },
+      {
+        "rawy_id": 5187,
+        "name_ar": "قُتَيْبَةُ بْنُ سَعِيدٍ"
+      },
+      {
+        "rawy_id": 3868,
+        "name_ar": "ابْنُ لَهِيعَةَ"
+      },
+      {
+        "rawy_id": 4641,
+        "name_ar": "عُمَارَةَ بْنِ غَزِيَّةَ"
+      },
+      {
+        "rawy_id": 3384,
+        "name_ar": "عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ"
+      },
+      {
+        "rawy_id": 5159,
+        "name_ar": "أَبِيهِ"
+      },
+      {
+        "rawy_id": 3026,
+        "name_ar": "عَائِشَةَ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 16965,
+        "name_ar": "عَبْدُ اللهِ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقٌ"
+      },
+      {
+        "rawy_id": 2438,
+        "name_ar": "أَبَا قُحَافَةَ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Qasim bin Muhammad said: I asked Sayyidah Aishah (may Allah be pleased with her) about the name of Abu Bakr (may Allah be pleased with him), and she said: \"Abdullah.\" I said: But people call him Atiq. She said: \"Abu Quhafah had three sons; he named one Atiq, the second Mu'aytiq, and the third Mu'taq.\""
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "قاسم بن محمد بیان کرتے ہیں: میں نے سیدہ عائشہ رضی اللہ عنہا سے ابوبکر رضی اللہ عنہ کا نام پوچھا تو انہوں نے فرمایا: ”عبداللہ۔“ میں نے عرض کیا: لوگ تو انہیں عتیق کہتے ہیں، تو انہوں نے فرمایا: ”ابوقحافہ کے ہاں تین بیٹے تھے، انہوں نے ایک کا نام عتیق، دوسرے کا معیتق، اور تیسرے کا معتق رکھا۔“ [المعجم الكبير للطبراني/العشرة/حدیث: 6]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 53، حدیث 6» «أخرجه الطبراني فى «الكبير» برقم: 4، 5»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": 3,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=6&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=6&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=6&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=6",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=6&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "9852",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+        "sahabi_name": "عبد الله بن الزبير",
+        "similarity_pct": 64,
+        "grading": "حسن",
+        "matn_preview": "كان اسم أبي بكر عبد الله بن عثمان، فقال له النبي صلى الله عليه وسلم: أنت عتيق الله من النار …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14293",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14293",
+        "sahabi_name": "الْقَاسِمِ بْنِ مُحَمَّدٍ",
+        "similarity_pct": 91,
+        "grading": "إسنادہ ضعیف",
+        "matn_preview": "سَأَلْتُ عَائِشَةَ عَنِ اسْمِ أَبِي بَكْرٍ ، فَقَالَتْ : عَبْدُ اللَّهِ ، فَقُلْتُ : إِنَّهُمْ يَقُولُونَ : عَتِيقٌ ؟ فَقَالَتْ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "7",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=7",
+        "sahabi_name": "أَبِي بَكْرٍ عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - عَتِيقًا مِنَ النَّارِ ."
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "13833",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=13833",
+        "sahabi_name": "عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَتِيقً مِنَ النَّارِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=6",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3026,
+            "name": "عائشة بنت أبي بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين ، أفقه النساء مطلقا",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3026",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 5159,
+                "name": "القاسم بن محمد بن أبي بكر الصديق",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5159",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 3384,
+                    "name": "عبد الرحمن بن القاسم بن محمد بن أبي بكر",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة جليل",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3384",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 4641,
+                        "name": "عمارة بن غزية",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "لا بأس به",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4641",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 3868,
+                            "name": "عبد الله بن لهيعة",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق ، خلط بعد احتراق كتبه ، ورواية ابن المبارك وابن وهب عنه أعدل من غيرهما",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3868",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 5187,
+                                "name": "قتيبة بن سعيد",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة ثبت",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=5187",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 11453,
+                                    "name": "قيس بن مسلم بن منصور البخاري",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11453",
+                                    "children": [
+                                      {
+                                        "type": "narrator",
+                                        "rawy_id": 6952,
+                                        "name": "يحيى بن عبد الله بن بكير المخزومي",
+                                        "grade": "thiqah",
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": "ثقة في الليث ، وتكلموا في سماعه من مالك",
+                                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6952",
+                                        "children": [
+                                          {
+                                            "type": "narrator",
+                                            "rawy_id": 10078,
+                                            "name": "روح بن الفرج القطان",
+                                            "grade": "thiqah",
+                                            "is_madar": true,
+                                            "is_partial_madar": false,
+                                            "hadith_count": null,
+                                            "tooltip": "ثقة",
+                                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=10078",
+                                            "children": [
+                                              {
+                                                "type": "book_ref",
+                                                "rawy_id": null,
+                                                "name": "المعجم الكبير للطبراني (6)",
+                                                "grade": null,
+                                                "is_madar": false,
+                                                "is_partial_madar": false,
+                                                "hadith_count": null,
+                                                "tooltip": null,
+                                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=6",
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "مجمع الزاوئد ومنبع الفوائد (14293)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14293",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=6",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:7",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "7",
+    "numbering": {
+      "scheme": "default",
+      "number": 7,
+      "suffix": null,
+      "raw": "حدیث نمبر: 7"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا الْحُسَيْنُ بْنُ إِسْحَاقَ التُّسْتَرِيُّ ، ثَنَا حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ ، ثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ ، عَنْ زِيَادِ بْنِ سَعْدٍ ، عَنْ عَامِرِ بْنِ عَبْدِ اللهِ بْنِ الزُّبَيْرِ ، عَنْ أَبِيهِ ، قَالَ: كَانَ اسْمُ أَبِي بَكْرٍ عَبْدَ اللهِ بْنَ عُثْمَانَ فَسَمَّاهُ رَسُولُ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - عَتِيقًا مِنَ النَّارِ.",
+      "plain": "حدثنا الحسين بن إسحاق التستري ، ثنا حامد بن يحيى البلخي ، ثنا سفيان بن عيينة ، عن زياد بن سعد ، عن عامر بن عبد الله بن الزبير ، عن ابيه ، قال: كان اسم ابي بكر عبد الله بن عثمان فسماه رسول الله - صلى الله عليه وسلم - عتيقا من النار.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 13375,
+        "name_ar": "الْحُسَيْنُ بْنُ إِسْحَاقَ التُّسْتَرِيُّ"
+      },
+      {
+        "rawy_id": 1263,
+        "name_ar": "حَامِدُ بْنُ يَحْيَى الْبَلْخِيُّ"
+      },
+      {
+        "rawy_id": 2478,
+        "name_ar": "سُفْيَانُ بْنُ عُيَيْنَةَ"
+      },
+      {
+        "rawy_id": 2141,
+        "name_ar": "زِيَادِ بْنِ سَعْدٍ"
+      },
+      {
+        "rawy_id": 3079,
+        "name_ar": "عَامِرِ بْنِ عَبْدِ اللهِ بْنِ الزُّبَيْرِ"
+      },
+      {
+        "rawy_id": 3655,
+        "name_ar": "أَبِيهِ"
+      },
+      {
+        "rawy_id": 1088,
+        "name_ar": "أَبِي بَكْرٍ عَبْدَ اللهِ بْنَ عُثْمَانَ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Sayyiduna Abdullah bin al-Zubayr (may Allah be pleased with him) said: The name of Abu Bakr was Abdullah bin Uthman; then the Messenger of Allah (peace and blessings be upon him), giving him the glad tidings of freedom from the Fire, gave him the name \"Atiq\"."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدنا عبداللہ بن زبیر رضی اللہ عنہ فرماتے ہیں: ابوبکر کا نام عبداللہ بن عثمان تھا، پھر رسول اللہ صلی اللہ علیہ وسلم نے انہیں آگ سے آزادی کی بشارت دیتے ہوئے ”عتیق“ کا نام دیا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 7]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 53، حدیث 7» «أخرجه ابن حبان فى «صحيحه» برقم: 6864، والضياء المقدسي فى «الأحاديث المختارة» برقم: 264، 265، والبزار فى «مسنده» برقم: 2213، والطبراني فى «الكبير» برقم: 14819»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 4,
+      "shawahid_count": 6,
+      "takhreej_count": 10,
+      "jadwal_count": 10,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=7&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=7&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=7&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=7",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=7&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 37,
+        "target_book_name": "صحیح ابن حبان",
+        "target_hadith_number": "6864",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=37&hadith_number=6864",
+        "sahabi_name": "عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
+        "similarity_pct": 88,
+        "grading": "الألباني: صحيح شعيب الأرنؤوط: إسناده صحيح",
+        "matn_preview": "كَانَ اسْمُ أَبِي بَكْرٍ عَبْدَ اللَّهِ بْنَ عُثْمَانَ ، فَقَالَ لَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : \" أَنْتَ عَتِيقُ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "9852",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+        "sahabi_name": "عبد الله بن الزبير",
+        "similarity_pct": 79,
+        "grading": "حسن",
+        "matn_preview": "كان اسم أبي بكر عبد الله بن عثمان، فقال له النبي صلى الله عليه وسلم: أنت عتيق الله من النار …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14289",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14289",
+        "sahabi_name": "عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
+        "similarity_pct": 75,
+        "grading": "إسنادہ صحیح",
+        "matn_preview": "أَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - نَظَرَ إِلَى أَبِي بَكْرٍ - رَضِيَ اللَّهُ عَنْهُ - فَقَالَ : \" …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14293",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14293",
+        "sahabi_name": "الْقَاسِمِ بْنِ مُحَمَّدٍ",
+        "similarity_pct": null,
+        "grading": "إسنادہ ضعیف",
+        "matn_preview": "سَأَلْتُ عَائِشَةَ عَنِ اسْمِ أَبِي بَكْرٍ ، فَقَالَتْ : عَبْدُ اللَّهِ ، فَقُلْتُ : إِنَّهُمْ يَقُولُونَ : عَتِيقٌ ؟ فَقَالَتْ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14294",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14294",
+        "sahabi_name": "أَبِي حَفْصٍ عَمْرِو بْنِ عَلِيٍّ",
+        "similarity_pct": 71,
+        "grading": "إسنادہ جید حسن",
+        "matn_preview": "أَنَّهُ كَانَ يَقُولُ : كَانَ أَبُو بَكْرٍ مَعْرُوقَ الْوَجْهِ ، وَإِنَّمَا سُمِّيَ عَتِيقًا لِعَتَاقَةِ وَجْهِهِ ، وَكَانَ اسْمُهُ : عَبْدَ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "3",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=3",
+        "sahabi_name": "عَتِيقًا",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "لِحُسْنِ وَجْهِهِ \" ."
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "5",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=5",
+        "sahabi_name": "عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": 71,
+        "grading": null,
+        "matn_preview": "وَقَدْ رُوِيَ \" أَنَّ رَسُولَ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - سَمَّاهُ عَتِيقًا مِنَ النَّارِ \" ."
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "6",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=6",
+        "sahabi_name": "عَتِيقًا",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "وَمُعَيْتِقًا ، وَمُعْتَقًا \" ."
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 46,
+        "target_book_name": "المطالب العالية بزوائد المسانيد الثمانية",
+        "target_hadith_number": "3870",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3870",
+        "sahabi_name": "عَائِشَةُ",
+        "similarity_pct": null,
+        "grading": "إسناده منقطع",
+        "matn_preview": "أُمُّ الْمُؤْمِنِينَ - رَضِيَ اللهُ عَنْهَا - : أَلَا أَقْضِي بَيْنَكُمَا ؟ إِنَّ أَبَا بَكْرٍ - رَضِيَ اللهُ عَنْهُ - …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 54,
+        "target_book_name": "الاحادیث المختارہ",
+        "target_hadith_number": "3224",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=54&hadith_number=3224",
+        "sahabi_name": "عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": null,
+        "grading": "هذا حديث باطل",
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَتِيقًا مِنَ النَّارِ ."
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 5,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=7",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3655,
+            "name": "عبد الله بن الزبير",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "كان أول مولود في الإسلام بالمدينة من المهاجرين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3655",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 3079,
+                "name": "عامر بن عبد الله بن الزبير بن العوام",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة عابد",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3079",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 2141,
+                    "name": "زياد بن سعد الخراساني",
+                    "grade": "thiqah",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ثقة ثبت",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2141",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2478,
+                        "name": "سفيان بن عيينة",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة حافظ فقيه , إمام حجة إلا أنه تغير حفظه بأخرة , وكان ربما دلس لكن عن الثقات",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2478",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 1263,
+                            "name": "حامد بن يحيى البلخي",
+                            "grade": "thiqah",
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة حافظ",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1263",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 13375,
+                                "name": "الحسين بن إسحاق التستري",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "كان من الحفاظ الرحالة",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13375",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 13901,
+                                    "name": "الطبراني",
+                                    "grade": "thiqah",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "الحافظ الثبت",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13901",
+                                    "children": [
+                                      {
+                                        "type": "narrator",
+                                        "rawy_id": 12880,
+                                        "name": "ابن ريذة محمد بن عبد الله الأصبهاني",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12880",
+                                        "children": [
+                                          {
+                                            "type": "narrator",
+                                            "rawy_id": 12879,
+                                            "name": "فاطمة بنت عبد الله الجوزدانية",
+                                            "grade": null,
+                                            "is_madar": false,
+                                            "is_partial_madar": false,
+                                            "hadith_count": null,
+                                            "tooltip": null,
+                                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12879",
+                                            "children": [
+                                              {
+                                                "type": "narrator",
+                                                "rawy_id": 12878,
+                                                "name": "ابن روح أسعد بن سعيد الأصبهاني",
+                                                "grade": null,
+                                                "is_madar": false,
+                                                "is_partial_madar": false,
+                                                "hadith_count": null,
+                                                "tooltip": null,
+                                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12878",
+                                                "children": [
+                                                  {
+                                                    "type": "book_ref",
+                                                    "rawy_id": null,
+                                                    "name": "الأحاديث المختارة (3224)",
+                                                    "grade": null,
+                                                    "is_madar": false,
+                                                    "is_partial_madar": false,
+                                                    "hadith_count": null,
+                                                    "tooltip": null,
+                                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=54&hadith_number=3224",
+                                                    "children": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الكبير للطبراني (7)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=7",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "type": "narrator",
+                                "rawy_id": 104735,
+                                "name": "إبراهيم بن أبي أمية الطرسوسي",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=104735",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "صحیح ابن حبان (6864)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=37&hadith_number=6864",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "الجامع الكامل (9852)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=7",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:8",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "8",
+    "numbering": {
+      "scheme": "default",
+      "number": 8,
+      "suffix": null,
+      "raw": "حدیث نمبر: 8"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا الْمِقْدَامُ بْنُ دَاوُدَ الْمِصْرِيُّ، ثَنَا حَبِيبُ بْنُ رُزَيْقٍ، ثَنَا عَبْدُ اللهِ بْنُ عَامِرٍ الْأَسْلَمِيُّ، عَنْ عَمْرِو بْنِ سُلَيْمٍ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ الزُّبَيْرِ، يَقُولُ: \" كَانَ اسْمُ أَبِي بَكْرٍ - رَضِيَ اللهُ عَنْهُ -: عَبْدَ اللهِ بْنَ عُثْمَانَ \".",
+      "plain": "حدثنا المقدام بن داود المصري، ثنا حبيب بن رزيق، ثنا عبد الله بن عامر الاسلمي، عن عمرو بن سليم، قال: سمعت عبد الله بن الزبير، يقول: \" كان اسم ابي بكر - رضي الله عنه -: عبد الله بن عثمان \".",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 13788,
+        "name_ar": "الْمِقْدَامُ بْنُ دَاوُدَ الْمِصْرِيُّ"
+      },
+      {
+        "rawy_id": 1279,
+        "name_ar": "حَبِيبُ بْنُ رُزَيْقٍ"
+      },
+      {
+        "rawy_id": 3726,
+        "name_ar": "عَبْدُ اللهِ بْنُ عَامِرٍ الْأَسْلَمِيُّ"
+      },
+      {
+        "rawy_id": 4898,
+        "name_ar": "عَمْرِو بْنِ سُلَيْمٍ"
+      },
+      {
+        "rawy_id": 3655,
+        "name_ar": "عَبْدَ اللهِ بْنَ الزُّبَيْرِ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "أَبِي بَكْرٍ"
+      },
+      {
+        "rawy_id": 3783,
+        "name_ar": "عَبْدَ اللهِ بْنَ عُثْمَانَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Amr bin Sulaym said: I heard Sayyiduna Abdullah bin al-Zubayr (may Allah be pleased with him) say: \"The name of Abu Bakr (may Allah be pleased with him) was Abdullah bin Uthman.\""
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "عمرو بن سلیم بیان کرتے ہیں: میں نے سیدنا عبداللہ بن زبیر رضی اللہ عنہ کو فرماتے سنا: ”ابوبکر رضی اللہ عنہ کا نام عبداللہ بن عثمان تھا۔“ [المعجم الكبير للطبراني/العشرة/حدیث: 8]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 53، حدیث 8»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": null,
+      "shawahid_count": null,
+      "takhreej_count": null,
+      "jadwal_count": null,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "شجرۃ الاسناد"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": null,
+        "shawahid": null,
+        "takhreej": null,
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=8",
+        "jadwal": null,
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 1,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=8",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3655,
+            "name": "عبد الله بن الزبير",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "كان أول مولود في الإسلام بالمدينة من المهاجرين",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3655",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 4898,
+                "name": "عمرو بن مسلم بن عمارة الجندعي",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "صدوق",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4898",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 3726,
+                    "name": "عبد الله بن عامر الأسلمي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3726",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 1279,
+                        "name": "حبيب بن أبي حبيب الحنفي",
+                        "grade": "matruk",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "متروك",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=1279",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 13788,
+                            "name": "المقدام بن داود الرعيني",
+                            "grade": null,
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ذكر له حديثا وقال: موضوع على سند الصحيحين ومقدام متكلم فيه والافة منه",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=13788",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "المعجم الكبير للطبراني (8)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=8",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=8",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:9",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "9",
+    "numbering": {
+      "scheme": "default",
+      "number": 9,
+      "suffix": null,
+      "raw": "حدیث نمبر: 9"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ الْعُمَرِيُّ الْقَاضِي ، ثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ ، حَدَّثَنِي إِسْحَاقُ بْنُ يَحْيَى بْنِ طَلْحَةَ ، عَنْ عَمِّهِ إِسْحَاقَ بْنِ طَلْحَةَ ، قَالَ: دَخَلْتُ عَلَى عَائِشَةَ أُمِّ الْمُؤْمِنِينَ -رَضِيَ اللهُ عَنْهَا - فَقَالَتْ: إِنَّ أَبَا بَكْرٍ دَخَلَ عَلَى رَسُولِ اللهِ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - فَقَالَ لَهُ: أَنْتَ عَتِيقٌ مِنَ النَّارِ، فَمِنْ يَوْمِئِذٍ سُمِّيَ عَتِيقًا .",
+      "plain": "حدثنا عبد الله بن محمد العمري القاضي ، ثنا إسماعيل بن ابي اويس ، حدثني إسحاق بن يحيى بن طلحة ، عن عمه إسحاق بن طلحة ، قال: دخلت على عائشة ام المؤمنين -رضي الله عنها - فقالت: إن ابا بكر دخل على رسول الله - صلى الله عليه وسلم - فقال له: انت عتيق من النار، فمن يومئذ سمي عتيقا .",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 14276,
+        "name_ar": "عَبْدُ اللهِ بْنُ مُحَمَّدٍ الْعُمَرِيُّ الْقَاضِي"
+      },
+      {
+        "rawy_id": 676,
+        "name_ar": "إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ"
+      },
+      {
+        "rawy_id": 602,
+        "name_ar": "إِسْحَاقُ بْنُ يَحْيَى بْنِ طَلْحَةَ"
+      },
+      {
+        "rawy_id": 578,
+        "name_ar": "إِسْحَاقَ بْنِ طَلْحَةَ"
+      },
+      {
+        "rawy_id": 3026,
+        "name_ar": "عَائِشَةَ"
+      },
+      {
+        "rawy_id": 932,
+        "name_ar": "أَبَا بَكْرٍ"
+      },
+      {
+        "rawy_id": 18380,
+        "name_ar": "عَتِيقًا"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "Ishaq bin Talhah said: I went to Sayyidah Aishah, the Mother of the Believers (may Allah be pleased with her), and she said: Abu Bakr came to the Messenger of Allah (peace and blessings be upon him), and he (peace and blessings be upon him) said to him: \"You are freed from Hell.\" From that day on he came to be called Atiq."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "اسحاق بن طلحہ بیان کرتے ہیں: میں سیدہ عائشہ ام المومنین رضی اللہ عنہا کے پاس حاضر ہوا تو انہوں نے فرمایا: ابوبکر رسول اللہ صلی اللہ علیہ وسلم کی خدمت میں حاضر ہوئے تو آپ صلی اللہ علیہ وسلم نے ان سے فرمایا: ”تم جہنم سے آزاد ہو۔“ اسی دن سے انہیں عتیق کہا جانے لگا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 9]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 53، حدیث 9» «أخرجه الحاكم فى «المستدرك» برقم: 3578، 4429، 5656، والترمذي فى «جامعه» برقم: 3679، وأبو يعلى فى «مسنده» برقم: 4898، 4899، وابن حجر فى «المطالب العالية» برقم: 3870 / 1، 3870 / 2، 3983، والطبراني فى «الكبير» برقم: 10، والطبراني فى «الأوسط» برقم: 9382، 9384»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 1,
+      "shawahid_count": 3,
+      "takhreej_count": 4,
+      "jadwal_count": 4,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=9&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=9&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=9&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=9",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=9&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 37,
+        "target_book_name": "صحیح ابن حبان",
+        "target_hadith_number": "6864",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=37&hadith_number=6864",
+        "sahabi_name": "عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
+        "similarity_pct": null,
+        "grading": "الألباني: صحيح شعيب الأرنؤوط: إسناده صحيح",
+        "matn_preview": "كَانَ اسْمُ أَبِي بَكْرٍ عَبْدَ اللَّهِ بْنَ عُثْمَانَ ، فَقَالَ لَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : \" أَنْتَ عَتِيقُ …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 23,
+        "target_book_name": "مشکوۃ المصابیح",
+        "target_hadith_number": "6031",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=23&hadith_number=6031",
+        "sahabi_name": "عَائِشَةَ",
+        "similarity_pct": 79,
+        "grading": "الألباني: ضَعِيف زبير علي زئي: صحيح",
+        "matn_preview": "أَنَّ أَبَا بَكْرٍ دَخَلَ عَلَى رَسُولِ اللَّهِ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - فَقَالَ: ( أَنْتَ عَتِيقُ اللَّهِ مِنَ النَّارِ …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 41,
+        "target_book_name": "الجامع الكامل",
+        "target_hadith_number": "9852",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=41&hadith_number=9852",
+        "sahabi_name": "عبد الله بن الزبير",
+        "similarity_pct": null,
+        "grading": "حسن",
+        "matn_preview": "كان اسم أبي بكر عبد الله بن عثمان، فقال له النبي صلى الله عليه وسلم: أنت عتيق الله من النار …"
+      },
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 43,
+        "target_book_name": "مجمع الزاوئد ومنبع الفوائد",
+        "target_hadith_number": "14289",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=43&hadith_number=14289",
+        "sahabi_name": "عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ",
+        "similarity_pct": 51,
+        "grading": "إسنادہ صحیح",
+        "matn_preview": "أَنَّ النَّبِيَّ - صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ - نَظَرَ إِلَى أَبِي بَكْرٍ - رَضِيَ اللَّهُ عَنْهُ - فَقَالَ : \" …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 2,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=9",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3026,
+            "name": "عائشة بنت أبي بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين ، أفقه النساء مطلقا",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3026",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 578,
+                "name": "إسحاق بن طلحة القرشي التيمي",
+                "grade": "maqbul",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "مقبول",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=578",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 602,
+                    "name": "إسحاق بن يحيى بن طلحة التيمي",
+                    "grade": "daif",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "ضعيف",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=602",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 676,
+                        "name": "إسماعيل بن أبي أويس",
+                        "grade": "saduq",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "صدوق ، أخطأ في أحاديث من حفظه",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=676",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 14276,
+                            "name": "عبيد الله بن محمد بن عبد العزيز العمري",
+                            "grade": null,
+                            "is_madar": true,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": null,
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=14276",
+                            "children": [
+                              {
+                                "type": "book_ref",
+                                "rawy_id": null,
+                                "name": "المعجم الكبير للطبراني (9)",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": null,
+                                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=9",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "book_ref",
+                "rawy_id": null,
+                "name": "مشكوة المصابيح (6031)",
+                "grade": null,
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": null,
+                "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=23&hadith_number=6031",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=9",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  },
+  {
+    "id": "al-mu-jam-al-kabir-tabarani:10",
+    "book": {
+      "id": 45,
+      "slug": "al-mu-jam-al-kabir-tabarani",
+      "name_ar": "المعجم الكبير للطبراني",
+      "name_en": "Al-Mu'jam al-Kabir (Tabarani)"
+    },
+    "chapter": {
+      "id": 2494,
+      "number": 1,
+      "title_ar": "العشرة",
+      "title_ur": "عشرہ مبشرہ رضی اللہ عنہم",
+      "title_en": "The Ten Promised Paradise (may Allah be pleased with them)"
+    },
+    "bab": {
+      "number": 1,
+      "title_ar": "نسبة أبي بكر الصديق \" واسمه رضي الله عنه: أبو بكر عبد الله بن عثمان بن عامر بن عمرو بن كعب بن سعد بن تيم بن مرة \"",
+      "title_ur": "سیدنا ابوبکر صدیق رضی اللہ عنہ کا نسب، اور آپ کا نام: ابوبکر عبداللہ بن عثمان بن عامر بن عمرو بن کعب بن سعد بن تیم بن مرہ",
+      "title_en": "Lineage of Abu Bakr al-Siddiq (may Allah be pleased with him), and his name: Abu Bakr Abdullah bin Uthman bin Amir bin Amr bin Ka'b bin Sa'd bin Taym bin Murrah"
+    },
+    "hadith_number": "10",
+    "numbering": {
+      "scheme": "default",
+      "number": 10,
+      "suffix": null,
+      "raw": "حدیث نمبر: 10"
+    },
+    "arabic": {
+      "with_tashkeel": "حَدَّثَنَا مُحَمَّدُ بْنُ عَلِيٍّ الصَّائِغُ الْمَكِّيُّ، وَأَبُو زُرْعَةَ عَبْدُ الرَّحْمَنِ بْنُ عَمْرٍو الدِّمَشْقِيُّ قَالَا: ثَنَا سَعِيدُ بْنُ مَنْصُورٍ ، ثَنَا صَالِحُ بْنُ مُوسَى الطَّلْحِيُّ ، عَنْ مُعَاوِيَةَ بْنِ إِسْحَاقَ ، عَنْ عَائِشَةَ بِنْتِ طَلْحَةَ ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ أَنَّ أَبَا بَكْرٍ - رَضِيَ اللهُ عَنْهُمَا - مَرَّ بِالنَّبِيِّ - صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ - فَقَالَ: مَنْ أَرَادَ أَنْ يَنْظُرَ إِلَى عَتِيقٍ مِنَ النَّارِ فَلْيَنْظُرْ إِلَى هَذَا، قَالَتْ: وَاسْمُهُ الذِّي سَمَّاهُ أَهْلُهُ عَبْدُ اللهِ بْنُ عُثْمَانَ - رَضِيَ اللهُ عَنْهُ -.",
+      "plain": "حدثنا محمد بن علي الصائغ المكي، وابو زرعة عبد الرحمن بن عمرو الدمشقي قالا: ثنا سعيد بن منصور ، ثنا صالح بن موسى الطلحي ، عن معاوية بن إسحاق ، عن عائشة بنت طلحة ، عن عائشة ام المؤمنين ان ابا بكر - رضي الله عنهما - مر بالنبي - صلى الله عليه وسلم - فقال: من اراد ان ينظر إلى عتيق من النار فلينظر إلى هذا، قالت: واسمه الذي سماه اهله عبد الله بن عثمان - رضي الله عنه -.",
+      "notes": null
+    },
+    "narrators": [
+      {
+        "rawy_id": 11473,
+        "name_ar": "مُحَمَّدُ بْنُ عَلِيٍّ الصَّائِغُ الْمَكِّيُّ،"
+      },
+      {
+        "rawy_id": 10427,
+        "name_ar": "وَأَبُو زُرْعَةَ عَبْدُ الرَّحْمَنِ بْنُ عَمْرٍو الدِّمَشْقِيُّ"
+      },
+      {
+        "rawy_id": 2439,
+        "name_ar": "سَعِيدُ بْنُ مَنْصُورٍ"
+      },
+      {
+        "rawy_id": 2868,
+        "name_ar": "صَالِحُ بْنُ مُوسَى الطَّلْحِيُّ"
+      },
+      {
+        "rawy_id": 6227,
+        "name_ar": "مُعَاوِيَةَ بْنِ إِسْحَاقَ"
+      },
+      {
+        "rawy_id": 3028,
+        "name_ar": "عَائِشَةَ بِنْتِ طَلْحَةَ"
+      },
+      {
+        "rawy_id": 3026,
+        "name_ar": "عَائِشَةَ"
+      },
+      {
+        "rawy_id": 932,
+        "name_ar": "أَبَا بَكْرٍ"
+      },
+      {
+        "rawy_id": 17537,
+        "name_ar": "عَبْدُ اللهِ بْنُ عُثْمَانَ"
+      }
+    ],
+    "translations": [
+      {
+        "translator": null,
+        "language": "en",
+        "text": "It is narrated from Sayyidah Aishah, the Mother of the Believers (may Allah be pleased with her), that Abu Bakr (may Allah be pleased with him) passed by the Prophet (peace and blessings be upon him), and he (peace and blessings be upon him) said: \"Whoever wishes to look at a man freed from Hell, let him look at this man.\" Sayyidah Aishah (may Allah be pleased with her) said: And the name that his family had given him was Abdullah bin Uthman."
+      },
+      {
+        "translator": null,
+        "language": "ur",
+        "text": "سیدہ عائشہ ام المومنین رضی اللہ عنہا سے روایت ہے کہ ابوبکر رضی اللہ عنہ نبی کریم صلی اللہ علیہ وسلم کے پاس سے گزرے تو آپ صلی اللہ علیہ وسلم نے فرمایا: ”جو جہنم سے آزاد شخص کو دیکھنا چاہے وہ اسے دیکھ لے۔“ سیدہ عائشہ رضی اللہ عنہا فرماتی ہیں: اور ان کا وہ نام جو ان کے گھر والوں نے رکھا تھا، عبداللہ بن عثمان تھا۔ [المعجم الكبير للطبراني/العشرة/حدیث: 10]"
+      }
+    ],
+    "takhreej": "«المعجم الكبير للطبراني (مطبوعہ): جلد 1، صفحہ 54، حدیث 10» «أخرجه الحاكم فى «المستدرك» برقم: 3578، 4429، 5656، والترمذي فى «جامعه» برقم: 3679، وأبو يعلى فى «مسنده» برقم: 4898، 4899، وابن حجر فى «المطالب العالية» برقم: 3870 / 1، 3870 / 2، 3983، والطبراني فى «الكبير» برقم: 9، والطبراني فى «الأوسط» برقم: 9382، 9384»",
+    "grading": null,
+    "features_meta": {
+      "mukarrarat_count": null,
+      "atraf_count": 2,
+      "shawahid_count": 1,
+      "takhreej_count": 3,
+      "jadwal_count": 3,
+      "has_isnad_tree": true,
+      "has_tashkeel_toggle": true,
+      "new_badges": [
+        "اطراف",
+        "شواہد",
+        "تخریج",
+        "شجرۃ الاسناد",
+        "جامع تخریج و طرق"
+      ],
+      "urls": {
+        "mukarrat": null,
+        "itraf": "https://islamicurdubooks.com/hadith/itraf-.php?hadith_number=10&bookid=45",
+        "shawahid": "https://islamicurdubooks.com/hadith/shawahid-.php?hadith_number=10&bookid=45",
+        "takhreej": "https://islamicurdubooks.com/hadith/takhreej-.php?hadith_number=10&bookid=45",
+        "isnad_tree": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=10",
+        "jadwal": "https://islamicurdubooks.com/hadith/jadwal-.php?hadith_number=10&bookid=45",
+        "english": "https://en.islamicurdubooks.com/hadith/book.php?bc_id=2494&page=1"
+      }
+    },
+    "cross_references": [
+      {
+        "relation_types": [
+          "shahid"
+        ],
+        "target_book_id": 45,
+        "target_book_name": "المعجم الکبیر للطبرانی",
+        "target_hadith_number": "13833",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=13833",
+        "sahabi_name": "عَبْدَ اللهِ بْنَ عُثْمَانَ",
+        "similarity_pct": 70,
+        "grading": null,
+        "matn_preview": "فَسَمَّاهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَتِيقً مِنَ النَّارِ ."
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 46,
+        "target_book_name": "المطالب العالية بزوائد المسانيد الثمانية",
+        "target_hadith_number": "3870",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3870",
+        "sahabi_name": "عَائِشَةُ",
+        "similarity_pct": 85,
+        "grading": "إسناده منقطع",
+        "matn_preview": "أُمُّ الْمُؤْمِنِينَ - رَضِيَ اللهُ عَنْهَا - : أَلَا أَقْضِي بَيْنَكُمَا ؟ إِنَّ أَبَا بَكْرٍ - رَضِيَ اللهُ عَنْهُ - …"
+      },
+      {
+        "relation_types": [
+          "itraf",
+          "tk"
+        ],
+        "target_book_id": 46,
+        "target_book_name": "المطالب العالية بزوائد المسانيد الثمانية",
+        "target_hadith_number": "3983",
+        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3983",
+        "sahabi_name": "عَائِشَةَ أُمِّ الْمُؤْمِنِينَ",
+        "similarity_pct": null,
+        "grading": null,
+        "matn_preview": "وَاللهِ إِنِّي لَفِي بَيْتِي ذَاتَ يَوْمٍ ، وَرَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَصْحَابُهُ - رَضِيَ اللهُ عَنْهُمْ - فِي …"
+      }
+    ],
+    "isnad_tree": {
+      "narrations_count": null,
+      "chains_count": 3,
+      "sahabi_count": 1,
+      "source_url": "https://islamicurdubooks.com/hadith/isnad-tree-.php?bookid=45&hadith_number=10",
+      "tree": {
+        "type": "root",
+        "rawy_id": null,
+        "name": "رسول الله ﷺ",
+        "grade": "root",
+        "is_madar": false,
+        "is_partial_madar": false,
+        "hadith_count": null,
+        "tooltip": null,
+        "target_url": null,
+        "children": [
+          {
+            "type": "narrator",
+            "rawy_id": 3026,
+            "name": "عائشة بنت أبي بكر الصديق",
+            "grade": "sahabi",
+            "is_madar": false,
+            "is_partial_madar": false,
+            "hadith_count": null,
+            "tooltip": "أم المؤمنين ، أفقه النساء مطلقا",
+            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3026",
+            "children": [
+              {
+                "type": "narrator",
+                "rawy_id": 3028,
+                "name": "عائشة بنت طلحة التيمية",
+                "grade": "thiqah",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "ثقة",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=3028",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 6227,
+                    "name": "معاوية بن إسحاق بن طلحة التيمي",
+                    "grade": "saduq",
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": "صدوق ربما وهم",
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6227",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 2868,
+                        "name": "صالح بن موسى الطلحي",
+                        "grade": "matruk",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "متروك",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2868",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2439,
+                            "name": "سعيد بن منصور",
+                            "grade": "thiqah",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ثقة مصنف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2439",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 11473,
+                                "name": "محمد بن علي بن زيد الصائغ",
+                                "grade": null,
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "وصفه بالصدق والفهم وسعة الرواية",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=11473",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المعجم الكبير للطبراني (10)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=10",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "type": "narrator",
+                            "rawy_id": 2704,
+                            "name": "سويد بن سعيد الحدثاني",
+                            "grade": "saduq",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "صدوق في نفسه ، إلا أنه عمي فصار يتلقن ما ليس من حديثه",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2704",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 12390,
+                                "name": "أبو يعلى الموصلي",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة مشهور",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=12390",
+                                "children": [
+                                  {
+                                    "type": "book_ref",
+                                    "rawy_id": null,
+                                    "name": "المطالب العالية بزوائد المسانيد الثمانية (3983)",
+                                    "grade": null,
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": null,
+                                    "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3983",
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "narrator",
+                "rawy_id": 4024,
+                "name": "عبد الملك بن زيد بن سعيد القرشي",
+                "grade": "saduq",
+                "is_madar": false,
+                "is_partial_madar": false,
+                "hadith_count": null,
+                "tooltip": "قال النسائي : لا بأس به",
+                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=4024",
+                "children": [
+                  {
+                    "type": "narrator",
+                    "rawy_id": 16023,
+                    "name": "عيسى بن عبد الله بن الحكم الأنصاري",
+                    "grade": null,
+                    "is_madar": false,
+                    "is_partial_madar": false,
+                    "hadith_count": null,
+                    "tooltip": null,
+                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=16023",
+                    "children": [
+                      {
+                        "type": "narrator",
+                        "rawy_id": 6427,
+                        "name": "موسى بن طلحة بن عبيد الله التيمي",
+                        "grade": "thiqah",
+                        "is_madar": false,
+                        "is_partial_madar": false,
+                        "hadith_count": null,
+                        "tooltip": "ثقة جليل",
+                        "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=6427",
+                        "children": [
+                          {
+                            "type": "narrator",
+                            "rawy_id": 602,
+                            "name": "إسحاق بن يحيى بن طلحة التيمي",
+                            "grade": "daif",
+                            "is_madar": false,
+                            "is_partial_madar": false,
+                            "hadith_count": null,
+                            "tooltip": "ضعيف",
+                            "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=602",
+                            "children": [
+                              {
+                                "type": "narrator",
+                                "rawy_id": 2730,
+                                "name": "شبابة بن سوار المدائني",
+                                "grade": "thiqah",
+                                "is_madar": false,
+                                "is_partial_madar": false,
+                                "hadith_count": null,
+                                "tooltip": "ثقة حافظ , رمي بالإرجاء",
+                                "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=2730",
+                                "children": [
+                                  {
+                                    "type": "narrator",
+                                    "rawy_id": 549,
+                                    "name": "إسحاق ابن راهويه",
+                                    "grade": "thiqah",
+                                    "is_madar": false,
+                                    "is_partial_madar": false,
+                                    "hadith_count": null,
+                                    "tooltip": "ثقة حافظ مجتهد",
+                                    "target_url": "https://islamicurdubooks.com/hadith/iub_rawy_details.php?rawyid=549",
+                                    "children": [
+                                      {
+                                        "type": "book_ref",
+                                        "rawy_id": null,
+                                        "name": "المطالب العالية بزوائد المسانيد الثمانية (3870)",
+                                        "grade": null,
+                                        "is_madar": false,
+                                        "is_partial_madar": false,
+                                        "hadith_count": null,
+                                        "tooltip": null,
+                                        "target_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=46&hadith_number=3870",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "source_url": "https://islamicurdubooks.com/hadith/hadith-.php?bookid=45&hadith_number=10",
+    "retrieved_at": "2026-12-19T08:00:40Z"
+  }
+]

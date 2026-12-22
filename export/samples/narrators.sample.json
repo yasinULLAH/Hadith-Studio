@@ -1,0 +1,3983 @@
+[
+  {
+    "rawy_id": 0,
+    "name_full": "[راو لم نهتد إلى تعيينه]",
+    "name_short": "[راو لم نهتد إلى تعيينه]",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": null,
+    "tabaqah": null,
+    "residence": null,
+    "death_text": null,
+    "country_of_death": null,
+    "kinship": null,
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "غير مدونة في البيانات",
+      "dhahabi": "غير مدونة في البيانات"
+    },
+    "narrations_count": 2328,
+    "classifications": [],
+    "jarh_wa_tadil": [],
+    "teachers": [],
+    "students": [],
+    "sources": [],
+    "books_of_narration": [],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=0&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:43:00Z"
+  },
+  {
+    "rawy_id": 1,
+    "name_full": "[راو لم نقف له على ترجمة]",
+    "name_short": "[راو لم نقف له على ترجمة]",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": null,
+    "tabaqah": null,
+    "residence": null,
+    "death_text": null,
+    "country_of_death": null,
+    "kinship": null,
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "غير مدونة في البيانات",
+      "dhahabi": "غير مدونة في البيانات"
+    },
+    "narrations_count": 7465,
+    "classifications": [],
+    "jarh_wa_tadil": [],
+    "teachers": [],
+    "students": [],
+    "sources": [],
+    "books_of_narration": [],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=1&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:52:58Z"
+  },
+  {
+    "rawy_id": 2,
+    "name_full": "[راو موضع إبهام]",
+    "name_short": "[راو موضع إبهام]",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": null,
+    "tabaqah": null,
+    "residence": null,
+    "death_text": null,
+    "country_of_death": null,
+    "kinship": null,
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "غير مدونة في البيانات",
+      "dhahabi": "غير مدونة في البيانات"
+    },
+    "narrations_count": 7056,
+    "classifications": [],
+    "jarh_wa_tadil": [],
+    "teachers": [],
+    "students": [],
+    "sources": [],
+    "books_of_narration": [],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=2&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:43:00Z"
+  },
+  {
+    "rawy_id": 3,
+    "name_full": "آدم بن أبي إياس : عبد الرحمن بن محمد ، وقيل : ناهية بن شعيب",
+    "name_short": "آدم بن أبي إياس",
+    "kunyah": "أبو الحسن",
+    "laqab": null,
+    "nasab": "العسقلاني ، الخرساني الأصل ، المروذي ، التيمى مولاهم",
+    "tabaqah": "التاسعة",
+    "residence": "عسقلان ، بغداد",
+    "death_text": "220 هـ ، وقيل : 221 هـ",
+    "country_of_death": "عسقلان",
+    "kinship": "مولى بني تميم أو تيم ، ابنه عبيد",
+    "travel_countries": "الكوفة , والبصرة , والحجاز , ومصر , والشام",
+    "ranks": {
+      "ibn_hajar": "ثقة عابد",
+      "dhahabi": "قال أبو حاتم : ثقة مأمون متعبد من خيار عباد الله"
+    },
+    "narrations_count": 732,
+    "classifications": [
+      {
+        "text": "إثبات سماع الراوي · شعبة بن الحجاج بن الورد",
+        "related_rawy_id": 2779,
+        "related_name": "شعبة بن الحجاج بن الورد"
+      },
+      {
+        "text": "إثبات سماع الراوي · شعبة بن الحجاج بن الورد",
+        "related_rawy_id": 2779,
+        "related_name": "شعبة بن الحجاج بن الورد"
+      }
+    ],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو داود السجستاني",
+        "quote_text": "قال أبو داود : ثقة",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 1,
+        "n_scientist_id": 133101
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "قال وقال أحمد : كان مكينا عند شعبة",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 2,
+        "n_scientist_id": 111781
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال محمد بن سهل بن عسكر ، عن أحمد بن حنبل : كان من الستة أو السبعة الذين كانوا يضبطون الحديث عند شعبة",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 3,
+        "n_scientist_id": 132495
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال أبو العباس بن عقدة ، عن القاسم بن عبد الله بن عامر : سمعت يحيى بن معين : سئل عن آدم بن أبي إياس ، فقال : ثقة ، ربما حدث عن قوم ضعفى .",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 4,
+        "n_scientist_id": 110582
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : لا بأس به",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 5,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "وقال أبو حاتم : ثقة مأمون . متعبد من خيار عباد الله",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 6,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو داود السجستاني",
+        "quote_text": "قال أبو داود : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 9,
+        "n_scientist_id": 133101
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال أحمد : كان مكينا عند شعبة",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 10,
+        "n_scientist_id": 111781
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال أحمد : كان من الستة أو السبعة الذين يضبطون الحديث عند شعبة",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 11,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال ابن معين : ثقة ربما حدث عن قوم ضعفاء",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 12,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "وقال أبو حاتم : ثقة مأمون متعبد من خيار عباد الله",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 13,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : لا بأس به",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 14,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "العجلي",
+        "quote_text": "وقال العجلي : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 16,
+        "n_scientist_id": 143264
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وذكره ابن حبان في الثقات",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 17,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "العجلي",
+        "quote_text": "ذكره العجلي ، وذكره ابن حبان في كتاب « الثقات » وقال : كان وراقا وكان قصير القامة . وخرج هو والحاكم حديثه في صحيحيهما .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 19,
+        "n_scientist_id": 143264
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "ذكره العجلي ، وذكره ابن حبان في كتاب « الثقات » وقال : كان وراقا وكان قصير القامة . وخرج هو والحاكم حديثه في صحيحيهما .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 19,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الحاكم",
+        "quote_text": "ذكره العجلي ، وذكره ابن حبان في كتاب « الثقات » وقال : كان وراقا وكان قصير القامة . وخرج هو والحاكم حديثه في صحيحيهما .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 19,
+        "n_scientist_id": 119158
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "محمد بن سعد",
+        "quote_text": "وقال ابن سعد في « الطبقات الكبير » : سمع من شعبة سماعا كثيرا صحيحا .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 21,
+        "n_scientist_id": 112145
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن شاهين",
+        "quote_text": "وذكره ابن شاهين في « الثقات »",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 30",
+        "say_id": 22,
+        "n_scientist_id": 143271
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الخطيب البغدادي",
+        "quote_text": "وقال الخطيب : هو من المشهورين بالسنة شديد التمسك بها والحض على اعتقادها .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 30",
+        "say_id": 23,
+        "n_scientist_id": 143272
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو نعيم الأصبهاني",
+        "quote_text": "وقال أبو نعيم : كان ثقة مأمونا متعبدا .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 30",
+        "say_id": 24,
+        "n_scientist_id": 143538
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "وقال أبو حاتم الرازي : صدوق .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 30",
+        "say_id": 25,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وفي سؤالات القاسم عن يحيى : ثقة وربما حدث عن قوم ضعفاء",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 30",
+        "say_id": 26,
+        "n_scientist_id": 110872
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن محمد القرطبي",
+        "quote_text": "وذكره الحافظ أبو عبد الملك بن أحمد بن محمد بن عبد البر في « تاريخ قرطبة » فقال : ثقة",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 31",
+        "say_id": 27,
+        "n_scientist_id": 143275
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو سعد السمعاني",
+        "quote_text": "وقال السمعاني : كان ثقة حافظا .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 31",
+        "say_id": 28,
+        "n_scientist_id": 143276
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "روى عن : شعبة ، وإسرائيل ، والمسعودي ، وورقاء ، سمعت أبي يقول ذلك ، وسمعته يقول : هو ثقة صدوق",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+        "say_id": 30,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "سئل أبي عن آدم بن أبي إياس فقال : ثقة مأمون متعبد من خيار عباد الله",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+        "say_id": 31,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "مغلطاي",
+        "quote_text": "ثقة ، يقال إنه كان ممن يكتب عند شعبة ، وكان يقرئ القرآن",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 111265,
+        "n_scientist_id": 171894
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "قال أبو حاتم : ثقة مأمون متعبد من خيار عباد الله",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+        "say_id": 151166,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "ثقة عابد",
+        "citation": "تقريب التهذيب، ج 1، ص 102",
+        "say_id": 151167,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "إبراهيم بن الهيثم بن المهلب البلدي",
+        "quote_text": "وقال محمد بن إسحاق الثقفي السراج ، عن إبراهيم بن الهيثم البلدي : بلغ آدم بن أبي إياس نيفا وتسعين سنة ، وكان لا يخضب ، كان أشغل من ذلك أن يخضب - يعني من العبادة",
+        "citation": "تهذيب الكمال، ج 2، ص 304",
+        "say_id": 7,
+        "n_scientist_id": 111026
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "محمد بن سعد",
+        "quote_text": "قال محمد بن سعد : كان من أبناء أهل خراسان ، من أهل مرو الروذ ، طلب الحديث ببغداد ، وسمع من شعبة سماعا كثيرا صحيحا",
+        "citation": "تهذيب الكمال، ج 2، ص 306",
+        "say_id": 8,
+        "n_scientist_id": 112145
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "محمد بن سعد",
+        "quote_text": "وقال ابن سعد : سمع من شعبة سماعا كثيرا",
+        "citation": "تهذيب التهذيب، ج 1، ص 101",
+        "say_id": 15,
+        "n_scientist_id": 112145
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "آدم بن أبي إياس",
+        "quote_text": "وفي كتاب ابن أبي حاتم عن أبيه عن آدم قال : كنت أكتب عند شعبة ، وكنت سريع الخط ، وكان الناس يأخذون من عندي",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 18,
+        "n_scientist_id": 110583
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن عدي",
+        "quote_text": "وفي كتاب « مشايخ البخاري » لأبي أحمد بن عدي : كان من الزهاد .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 29",
+        "say_id": 20,
+        "n_scientist_id": 143269
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الحسين بن القاسم الكوكبي",
+        "quote_text": "ذكر الكوكبي في « أخباره » : أنه لما احتضر ختم القرآن ، وهو مسجى ثم قال : بحبي لك إلا رفقت بي لهذا المصرع ، كنت أؤملك لهذا اليوم ، كنت أرجوك ، ثم قال لا إله إلا الله ، ثم قضى",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 31",
+        "say_id": 29,
+        "n_scientist_id": 143277
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال له رجل : سمعت أحمد [بن محمد] بن حنبل وسئل عن شعبة كان يملي عليهم ببغداد أو يقرأ ؟ قال : كان يقرأ ، وكان أربعة أنفس يكتبون آدم وعلي النسائي ، فقال آدم : صدق كنت سريع الخط ، وكنت أكتب ، وكان الناس يأخذون من عندي ، وقدم شعبة بغداد فحدث فيها أربعين مجلسا في كل مجلس مائة حديث ، فحضرت أنا منها عشرين مجلسا سمعت ألفي حديث ، وفاتني عشرون مجلسا",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+        "say_id": 111266,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "آدم بن أبي إياس",
+        "quote_text": "وقال له رجل : سمعت أحمد [بن محمد] بن حنبل وسئل عن شعبة كان يملي عليهم ببغداد أو يقرأ ؟ قال : كان يقرأ ، وكان أربعة أنفس يكتبون آدم وعلي النسائي ، فقال آدم : صدق كنت سريع الخط ، وكنت أكتب ، وكان الناس يأخذون من عندي ، وقدم شعبة بغداد فحدث فيها أربعين مجلسا في كل مجلس مائة حديث ، فحضرت أنا منها عشرين مجلسا سمعت ألفي حديث ، وفاتني عشرون مجلسا",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+        "say_id": 111266,
+        "n_scientist_id": 169463
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 4021,
+        "name_ar": "أبو مالك : عبد الملك بن الحسين ، ويقال : عبادة بن الحسين ، وقيل : ابن أبي الحسين",
+        "kunyah": "أبو مالك",
+        "rank_ibn_hajar": "متروك",
+        "rank_dhahabi": "ضعفوه",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 611,
+        "name_ar": "إسرائيل بن يونس بن أبي إسحاق",
+        "kunyah": "أبو يوسف",
+        "rank_ibn_hajar": "ثقة ، تُكلم فيه بلا حجة",
+        "rank_dhahabi": "قال أحمد : ثقة ، وتعجب من حفظه ، وقال أبو حاتم : هو من أتقن أصحاب أبي إسحاق ، وضعفه ابن المديني",
+        "narrations_in_relation": 14
+      },
+      {
+        "rawy_id": 684,
+        "name_ar": "إسماعيل بن عياش بن سليم",
+        "kunyah": "أبو عتبة",
+        "rank_ibn_hajar": "صدوق في روايته عن أهل بلده ، مخلط في غيرهم",
+        "rank_dhahabi": "عالم الشاميين",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 1947,
+        "name_ar": "الربيع بن بدر بن عمرو بن جراد",
+        "kunyah": "أبو العلاء",
+        "rank_ibn_hajar": "متروك",
+        "rank_dhahabi": "واه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5152,
+        "name_ar": "القاسم بن الفضل بن معدان بن قريط",
+        "kunyah": "أبو المغيرة",
+        "rank_ibn_hajar": "ثقة ، رمي بالإرجاء",
+        "rank_dhahabi": "وثقوه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5348,
+        "name_ar": "الليث بن سعد بن عبد الرحمن",
+        "kunyah": "أبو الحارث",
+        "rank_ibn_hajar": "ثقة ثبت ، فقيه إمام مشهور",
+        "rank_dhahabi": "ثبت من نظراء مالك ، قيل : كان مغله في العام ثمانين ألف دينار ، فما وجبت عليه زكاة",
+        "narrations_in_relation": 20
+      },
+      {
+        "rawy_id": 13823,
+        "name_ar": "الهيثم بن جماز",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6785,
+        "name_ar": "الوضاح بن عبد الله",
+        "kunyah": "أبو عوانة",
+        "rank_ibn_hajar": "ثقة ثبت ، من السابعة",
+        "rank_dhahabi": "ثقة متقن لكتابه",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 968,
+        "name_ar": "بقية بن الوليد بن صائد بن كعب بن حريز",
+        "kunyah": "أبو يحمد",
+        "rank_ibn_hajar": "صدوق ، كثير التدليس عن الضعفاء",
+        "rank_dhahabi": "الحافظ ، وثقه الجمهور فيما سمعه من الثقات ، وقال النسائي : إذا قال حدثنا وأخبرنا فهو ثقة",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 973,
+        "name_ar": "بكر بن خنيس",
+        "kunyah": null,
+        "rank_ibn_hajar": "صدوق له أغلاط ، أفرط فيه ابن حبان",
+        "rank_dhahabi": "واه",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 1268,
+        "name_ar": "حبان بن علي",
+        "kunyah": "أبو علي ،وقيل : أبو عبد الله ، أبو بكر",
+        "rank_ibn_hajar": "ضعيف ، وكان له فقه وفضل",
+        "rank_dhahabi": "فقيه صالح لين الحديث",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 1366,
+        "name_ar": "حريز بن عثمان بن جبر بن أبي أحمر بن أسعد",
+        "kunyah": "أبو عثمان , ويقال : أبو عون",
+        "rank_ibn_hajar": "ثقة ثبت ، رمي بالنصب",
+        "rank_dhahabi": "ثقة ، له نحو مائتي حديث ، وهو ناصبي",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 1537,
+        "name_ar": "حفص بن أبي داود : سليمان بن المغيرة",
+        "kunyah": "أبو عمر",
+        "rank_ibn_hajar": "متروك الحديث مع إمامته في القراءة",
+        "rank_dhahabi": "ثبت في القراءة ، واهي الحديث ، قال البخاري : تركوه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 1558,
+        "name_ar": "حفص بن ميسرة",
+        "kunyah": "أبو عمر",
+        "rank_ibn_hajar": "ثقة ، ربما وهم",
+        "rank_dhahabi": "وثقه أحمد ، وقال أبو حاتم : صالح الحديث",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 1620,
+        "name_ar": "حماد بن سلمة بن دينار",
+        "kunyah": "أبو سلمة.",
+        "rank_ibn_hajar": "ثقه عابد ، أثبت الناس في ثابت ، وتغير حفظه بآخره",
+        "rank_dhahabi": "أحد الأعلام ، ثقة صدوق يغلط ، وليس في قوة مالك.",
+        "narrations_in_relation": 25
+      },
+      {
+        "rawy_id": 2029,
+        "name_ar": "روح بن عبادة بن العلاء بن حسان بن عمرو بن مرثد",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "ثقة فاضل ، له تصانيف",
+        "rank_dhahabi": "صنف الكتب ، وكان من العلماء",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2478,
+        "name_ar": "سفيان بن عيينة بن أبي عمران : ميمون",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "ثقة حافظ فقيه , إمام حجة إلا أنه تغير حفظه بأخرة , وكان ربما دلس لكن عن الثقات",
+        "rank_dhahabi": "أحد الأعلام ، ثقة ، ثبت ، حافظ ، إمام",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2493,
+        "name_ar": "سلام بن مسكين بن ربيعة ، قال أبو داود : اسمه سليمان",
+        "kunyah": "أبو روح",
+        "rank_ibn_hajar": "ثقة ، رمي بالقدر",
+        "rank_dhahabi": "قال التبوذكي : كان من أعبد أهل زمانه ، قال أحمد : ثقة ، كثير الحديث",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2636,
+        "name_ar": "سليمان بن المغيرة",
+        "kunyah": "أبو سعيد , وكناه ابن سعد:أبو سعد",
+        "rank_ibn_hajar": "ثقة ثقة ـ قاله يحيى بن معين",
+        "rank_dhahabi": "جليل ، قال شعبة : هو سيد أهل البصرة ، وقال أحمد : ثبت ثبت",
+        "narrations_in_relation": 7
+      },
+      {
+        "rawy_id": 2588,
+        "name_ar": "سليمان بن حيان",
+        "kunyah": "أبو خالد",
+        "rank_ibn_hajar": "صدوق يخطئ",
+        "rank_dhahabi": "صدوق ، إمام",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2777,
+        "name_ar": "شريك بن عبد الله بن أبي شريك : الحارث بن أوس بن الحارث بن الأذهل بن وهبيل بن سعد بن مالك بن النخع",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "صدوق يخطئ كثيرا , تغير حفظه منذ ولي القضاء بالكوفة ، وكان عادلا فاضلا عابدا شديدا على أهل البدع",
+        "rank_dhahabi": "أحد الأعلام , وثقه ابن معين ، وقال غيره : سيئ الحفظ ، وقال النسائي : ليس به بأس ، هو أعلم بحديث الكوفيين من الثوري",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 2779,
+        "name_ar": "شعبة بن الحجاج بن الورد",
+        "kunyah": "أبو بسطام",
+        "rank_ibn_hajar": "ثقة حافظ , متقن",
+        "rank_dhahabi": "أمير المؤمنين في الحديث , ثبت حجة ويخطئ في الأسماء قليلا",
+        "narrations_in_relation": 404
+      },
+      {
+        "rawy_id": 2792,
+        "name_ar": "شعيب بن رزيق",
+        "kunyah": "أبو شيبة",
+        "rank_ibn_hajar": "صدوق يخطئ",
+        "rank_dhahabi": "وثقه الدارقطني",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2821,
+        "name_ar": "شيبان بن عبد الرحمن",
+        "kunyah": "أبو معاوية",
+        "rank_ibn_hajar": "ثقة , صاحب كتاب",
+        "rank_dhahabi": "حجة",
+        "narrations_in_relation": 55
+      },
+      {
+        "rawy_id": 3216,
+        "name_ar": "عبد الرحمن بن أبي الزناد : عبد الله بن ذكوان",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "صدوق ، تغير حفظه لما قدم بغداد ، وكان فقيها",
+        "rank_dhahabi": "قال ابن معين : هو أثبت الناس في هشام بن عروة . وقال أبو حاتم وغيره : لا يحتج به",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3340,
+        "name_ar": "عبد الرحمن بن عبد الله بن عتبة بن عبد الله بن مسعود",
+        "kunyah": null,
+        "rank_ibn_hajar": "صدوق ، اختلط قبل موته ، وضابطه : أن من سمع منه ببغداد فبعد الاختلاط",
+        "rank_dhahabi": "من كبار العلماء",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 3662,
+        "name_ar": "عبد الله بن زياد بن سليمان بن سمعان ، وقد ينسب إلى جده",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "متروك ، اتهمه بالكذب أبو داود وغيره",
+        "rank_dhahabi": "أحد المتروكين في الحديث",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3868,
+        "name_ar": "عبد الله بن لهيعة بن عقبة بن فرعان بن ربيعة بن ثوبان",
+        "kunyah": "أبو عبد الرحمن ، ويقال : أبو النضر . والأول أصح",
+        "rank_ibn_hajar": "صدوق ، خلط بعد احتراق كتبه ، ورواية ابن المبارك وابن وهب عنه أعدل من غيرهما",
+        "rank_dhahabi": "ضعف ، العمل على تضعيف حديثه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4076,
+        "name_ar": "عبد الوارث بن سعيد بن ذكوان",
+        "kunyah": "أبو عبيدة",
+        "rank_ibn_hajar": "ثقة ثبت , رمي بالقدر ولم يثبت عنه",
+        "rank_dhahabi": "مقرئ فصيح مفوه ، ثبت صالح ، لكنه قدري",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4431,
+        "name_ar": "عقبة بن عبد الله",
+        "kunyah": null,
+        "rank_ibn_hajar": "ضعيف ، وربما دلس",
+        "rank_dhahabi": "ضعيف",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4983,
+        "name_ar": "عيسى بن أبي عيسى: ماهان , وقيل : عيسى بن ماهان بن إسماعيل , وقيل : عيسى بن عبد الله بن ماهان",
+        "kunyah": "أبو جعفر",
+        "rank_ibn_hajar": "صدوق . سيئ الحفظ خصوصا عن مغيرة",
+        "rank_dhahabi": "قال أبو زرعة : يهم كثيرا . وقال النسائي : ليس بالقوي . ووثقه أبو حاتم",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5020,
+        "name_ar": "عيسى بن ميمون ، ويقال : إنه الذى يحدث عنه حماد بن سلمة ويسميه : الطفيل بن سخبرة",
+        "kunyah": "أبو عيسى",
+        "rank_ibn_hajar": "ضعيف",
+        "rank_dhahabi": "ضعفوه",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5244,
+        "name_ar": "قيس بن الربيع",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "صدوق تغير لما كبر ، وأدخل عليه ابنه ما ليس من حديثه فحدث به",
+        "rank_dhahabi": "كان شعبة يثني عليه ، وقال ابن معين : ليس بشيء . وقال أبو حاتم : ليس بقوي ومحله الصدق . وقال ابن عدي : عامة رواياته مستقيمة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5395,
+        "name_ar": "مبارك بن فضالة بن أبي أمية بن كنانة",
+        "kunyah": "أبو فضالة",
+        "rank_ibn_hajar": "صدوق يدلس ويسوي",
+        "rank_dhahabi": "من علماء البصرة قال عفان : ثقة من النساك ، وكان وكان .. وقال أبو زرعة : إذا قال : حدثنا فهو ثقة ، وقال النسائي : ضعيف",
+        "narrations_in_relation": 9
+      },
+      {
+        "rawy_id": 5500,
+        "name_ar": "محمد بن إسماعيل بن مسلم بن أبي فديك : دينار",
+        "kunyah": "أبو إسماعيل",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "صدوق",
+        "narrations_in_relation": 7
+      },
+      {
+        "rawy_id": 5533,
+        "name_ar": "محمد بن جعفر بن أبي كثير",
+        "kunyah": null,
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5712,
+        "name_ar": "محمد بن عبد الرحمن بن المغيرة بن الحارث بن أبي ذئب : هشام بن شعبة بن عبد الله بن أبي قيس بن عبد ود بن نصر بن مالك بن حسل بن عامر بن لؤي بن غالب",
+        "kunyah": "أبو الحارث",
+        "rank_ibn_hajar": "ثقة فقيه فاضل",
+        "rank_dhahabi": "أحد الأعلام كبير الشأن ثقة",
+        "narrations_in_relation": 57
+      },
+      {
+        "rawy_id": 5923,
+        "name_ar": "محمد بن مطرف بن داود بن مطرف بن عبد الله بن سارية ، ويقال : محمد بن طريف ، والأول أصح",
+        "kunyah": "أبو غسان",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "إمام",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 6521,
+        "name_ar": "نجيح بن عبد الرحمن",
+        "kunyah": "أبو معشر",
+        "rank_ibn_hajar": "ضعيف ، أسن واختلط",
+        "rank_dhahabi": "قال أحمد: صدوق لا يقيم الإسناد ، وقال ابن معين: ليس بالقوي ، وقال ابن عدي : يكتب حديثه مع ضعفه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6709,
+        "name_ar": "هشيم بن بشير بن أبي خازم : القاسم بن دينار",
+        "kunyah": "أبو معاوية",
+        "rank_ibn_hajar": "ثقة ثبت كثير التدليس والإرسال الخفي",
+        "rank_dhahabi": "إمام ثقة مدلس",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 6782,
+        "name_ar": "ورقاء بن عمر بن كليب",
+        "kunyah": "أبو بشر ، أبو عمرو",
+        "rank_ibn_hajar": "صدوق ، في حديثه عن منصور لين",
+        "rank_dhahabi": "صدوق صالح",
+        "narrations_in_relation": 66
+      },
+      {
+        "rawy_id": 7069,
+        "name_ar": "يزيد بن زريع",
+        "kunyah": "أبو معاوية .",
+        "rank_ibn_hajar": "ثقة ثبت .",
+        "rank_dhahabi": "قال أحمد : إليه المنتهى في التثبت بالبصرة .",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12746,
+        "name_ar": "يعقوب بن إبراهيم بن حبيب بن حبيش بن سعد بن بجير بن معاوية",
+        "kunyah": "أبو يوسف",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 102881,
+        "name_ar": "أبو القاسم عبد الرحمن بن عبد الرحمن الهاشمي",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 410,
+        "name_ar": "أحمد بن الأزهر بن منيع بن سليط بن إبراهيم",
+        "kunyah": "أبو الأزهر",
+        "rank_ibn_hajar": "صدوق ، كان يحفظ , ثم كبر فصار كتابه أثبت من حفظه",
+        "rank_dhahabi": "قاله أبو حاتم وجزرة :صدوق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12949,
+        "name_ar": "أحمد بن الفضل",
+        "kunyah": "أبو جعفر",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 14115,
+        "name_ar": "أحمد بن عبد الله",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 502,
+        "name_ar": "أحمد بن نصر بن زياد",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة فقيه حافظ",
+        "rank_dhahabi": "أحد الأئمة ، والزهاد",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12270,
+        "name_ar": "أيوب بن سليمان بن داود",
+        "kunyah": "أبو علي",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 12679,
+        "name_ar": "إبراهيم بن أبي داود : سليمان بن داود",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 9
+      },
+      {
+        "rawy_id": 12123,
+        "name_ar": "إبراهيم بن الحسين بن علي بن مهران بن ديزيل",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 222
+      },
+      {
+        "rawy_id": 12762,
+        "name_ar": "إبراهيم بن الهيثم بن المهلب",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "صادق",
+        "narrations_in_relation": 5
+      },
+      {
+        "rawy_id": 107,
+        "name_ar": "إبراهيم بن محمد بن يوسف بن سرج",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "صدوق ، تكلم فيه",
+        "rank_dhahabi": "صدوق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12749,
+        "name_ar": "إبراهيم بن هانئ",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 10071,
+        "name_ar": "الربيع بن محمد بن عيسى",
+        "kunyah": "أبو الفضل",
+        "rank_ibn_hajar": "لا بأس به",
+        "rank_dhahabi": "صدوق",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5093,
+        "name_ar": "الفضل بن دكين : عمرو بن حماد بن زهير بن درهم",
+        "kunyah": "أبو نعيم",
+        "rank_ibn_hajar": "ثقة ثبت",
+        "rank_dhahabi": "الحافظ",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 103894,
+        "name_ar": "الهيثم بن خالد الأصبهاني",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 104350,
+        "name_ar": "بكر بن إدريس",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 17704,
+        "name_ar": "بكر بن إدريس بن الحجاج بن هارون",
+        "kunyah": "أبو القاسم",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 17
+      },
+      {
+        "rawy_id": 11585,
+        "name_ar": "ثابت بن نعيم",
+        "kunyah": "أبو معن",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 14
+      },
+      {
+        "rawy_id": 13450,
+        "name_ar": "جعفر بن محمد بن حماد",
+        "kunyah": "أبو الفضل",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 87
+      },
+      {
+        "rawy_id": 101453,
+        "name_ar": "حميد بن الأصبغ",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12452,
+        "name_ar": "طاهر بن خالد بن نزار بن مغيرة بن سليم",
+        "kunyah": "أبو الطيب",
+        "rank_ibn_hajar": "صدوق وله ما ينكر",
+        "rank_dhahabi": "صدوق، وله ما ينكر",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3147,
+        "name_ar": "عباس بن الوليد بن صبح",
+        "kunyah": "أبو الفضل",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "صويلح",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 103800,
+        "name_ar": "عبد الرحمن بن عبد الرحمن الهاشمي",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 10427,
+        "name_ar": "عبد الرحمن بن عمرو بن عبد الله بن صفوان بن عمرو",
+        "kunyah": "أبو زرعة",
+        "rank_ibn_hajar": "ثقة حافظ ، مصنف",
+        "rank_dhahabi": "الحافظ ، ثقة إمام",
+        "narrations_in_relation": 36
+      },
+      {
+        "rawy_id": 16176,
+        "name_ar": "عبد الله بن أحمد بن شبوية",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 12057,
+        "name_ar": "عبد الله بن الحسين بن جابر",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "لم يوافق الحاكم على توثيقه وذكر قول ابن حبان",
+        "narrations_in_relation": 5
+      },
+      {
+        "rawy_id": 3741,
+        "name_ar": "عبد الله بن عبد الرحمن بن الفضل بن بهرام بن عبد الصمد",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "ثقة ، فاضل ، متقن",
+        "rank_dhahabi": "الحافظ ، عالم سمرقند",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 10474,
+        "name_ar": "عبد الملك بن مروان",
+        "kunyah": "أبو بشر",
+        "rank_ibn_hajar": "مقبول",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 4177,
+        "name_ar": "عبيد الله بن عبد الكريم بن يزيد بن فروخ",
+        "kunyah": "أبو زرعة",
+        "rank_ibn_hajar": "إمام حافظ ، ثقة مشهور",
+        "rank_dhahabi": "قال ابن راهويه : كل حديث لا يعرفه أبو زرعة فليس له أصل ، مناقبه تطول",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 10498,
+        "name_ar": "عبيد بن آدم بن أبي إياس",
+        "kunyah": null,
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 12772,
+        "name_ar": "عبيد بن عبد الواحد بن شريك",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 17678,
+        "name_ar": "عصام بن رواد بن الجراح",
+        "kunyah": "أبو صالح",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4536,
+        "name_ar": "علي داود بن يزيد",
+        "kunyah": "أبو الحسن",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 4675,
+        "name_ar": "عمر بن الخطاب",
+        "kunyah": "أبو حفص",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "الحافظ",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4900,
+        "name_ar": "عمرو بن منصور",
+        "kunyah": "أبو سعيد",
+        "rank_ibn_hajar": "ثقة ثبت",
+        "rank_dhahabi": "حافظ جوال",
+        "narrations_in_relation": 11
+      },
+      {
+        "rawy_id": 11650,
+        "name_ar": "فهد بن سليمان",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5484,
+        "name_ar": "محمد بن إدريس بن المنذر بن داود بن مهران",
+        "kunyah": "أبو حاتم",
+        "rank_ibn_hajar": "أحد الحفاظ",
+        "rank_dhahabi": "الحافظ ، قال موسى بن إسحاق الأنصاري : ما رأيت أحفظ منه",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5495,
+        "name_ar": "محمد بن إسماعيل بن إبراهيم بن المغيرة ابن بذدزبة ، وقيل : بردزبة ، وقيل : ابن الأحنف",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "جبل الحفظ وإمام الدنيا في فقه الحديث",
+        "rank_dhahabi": "كان إماما حافظا حجة رأسا في الفقه والحديث مجتهدا ، من أفراد العالم مع الدين والورع والتأله",
+        "narrations_in_relation": 195
+      },
+      {
+        "rawy_id": 13439,
+        "name_ar": "محمد بن الجهم بن هارون",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ماعلمت فيه جرحا",
+        "rank_dhahabi": "ما علمت فيه جرحا",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 5897,
+        "name_ar": "محمد بن المتوكل بن أبي السري : عبد الرحمن بن حسان",
+        "kunyah": "أبو عبد الله ، أبو السري",
+        "rank_ibn_hajar": "صدوق عارف له أوهام كثيرة",
+        "rank_dhahabi": "حافظ ، وثق ، ولينه أبو حاتم",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5593,
+        "name_ar": "محمد بن خلف بن عمار بن العلاء بن غزوان",
+        "kunyah": "أبو نصر",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "صدوق",
+        "narrations_in_relation": 11
+      },
+      {
+        "rawy_id": 14739,
+        "name_ar": "محمد بن داود بن يزيد",
+        "kunyah": "أبو جعفر",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "أتى عن خيرون بحديثين باطلين",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 17513,
+        "name_ar": "محمد بن عبد الرحيم",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 8
+      },
+      {
+        "rawy_id": 10835,
+        "name_ar": "محمد بن عبد الوهاب بن حبيب بن مهران",
+        "kunyah": "أبو أحمد",
+        "rank_ibn_hajar": "ثقة عارف",
+        "rank_dhahabi": "كان كثير العلوم حافظا",
+        "narrations_in_relation": 8
+      },
+      {
+        "rawy_id": 19560,
+        "name_ar": "محمد بن عبد الوهاب بن موسى",
+        "kunyah": "أبو قرصافة",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5912,
+        "name_ar": "محمد بن مسكين بن نميلة",
+        "kunyah": "أبو الحسن",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5918,
+        "name_ar": "محمد بن مسلم بن عثمان بن عبد الله",
+        "kunyah": "أبو عبدالله",
+        "rank_ibn_hajar": "ثقة حافظ",
+        "rank_dhahabi": "الحافظ",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5987,
+        "name_ar": "محمد بن يحيى بن محمد بن كثير",
+        "kunyah": "أبو عبدالله",
+        "rank_ibn_hajar": "ثقة صاحب حديث",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 6424,
+        "name_ar": "موسى بن سهل بن قادم ، ويقال : ابن موسى",
+        "kunyah": "أبو عمران ، ويقال : أبو موسى",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6474,
+        "name_ar": "ميمون بن الأصبغ بن الفرات",
+        "kunyah": "أبو جعفر",
+        "rank_ibn_hajar": "مقبول",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 11484,
+        "name_ar": "نصر بن مرزوق",
+        "kunyah": "أبو الفتح",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 17654,
+        "name_ar": "هاشم بن محمد بن يزيد بن يعلى",
+        "kunyah": "أبو الدرداء",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 13820,
+        "name_ar": "هاشم بن مرثد",
+        "kunyah": "أبو سعيد",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "من كبار شيوخ الطبراني سمع منه بطبرية في سنة 273 وما هو بذاك المجود",
+        "narrations_in_relation": 31
+      },
+      {
+        "rawy_id": 7156,
+        "name_ar": "يعقوب بن سفيان بن جوان",
+        "kunyah": "أبو يوسف",
+        "rank_ibn_hajar": "ثقة حافظ",
+        "rank_dhahabi": "ثقة مصنف خير صالح",
+        "narrations_in_relation": 9
+      }
+    ],
+    "sources": [
+      "الثقات، ج 8، ص 134",
+      "سير أعلام النبلاء، ج 10، ص 335",
+      "تاريخ الإسلام، ج 5، ص 269",
+      "إكمال تهذيب الكمال، ج 2، ص 29",
+      "تقريب التهذيب، ج 1، ص 102",
+      "تهذيب التهذيب، ج 1، ص 101",
+      "تهذيب الكمال، ج 2، ص 301",
+      "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+      "تاريخ بغداد، ج 7، ص 486"
+    ],
+    "books_of_narration": [
+      "صحيح البخاري",
+      "صحيح ابن خزيمة",
+      "صحيح ابن حبان",
+      "الأحاديث المختارة",
+      "المستدرك على الصحيحين",
+      "سنن النسائي",
+      "السنن الكبرى",
+      "جامع الترمذي",
+      "سنن ابن ماجه",
+      "سنن البيهقي الكبرى",
+      "سنن الدارقطني",
+      "مسند البزار",
+      "المطالب العالية",
+      "شرح معاني الآثار",
+      "شرح مشكل الآثار",
+      "الشمائل المحمدية",
+      "المعجم الكبير",
+      "المعجم الصغير",
+      "المعجم الأوسط"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=3&tab=bio&page=1",
+    "retrieved_at": "2026-12-19T07:30:49Z"
+  },
+  {
+    "rawy_id": 4,
+    "name_full": "آدم بن سليمان",
+    "name_short": "آدم بن سليمان",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": "القرشي مولاهم ، الكوفي",
+    "tabaqah": "السابعة",
+    "residence": null,
+    "death_text": "131 هـ : 140 هـ",
+    "country_of_death": null,
+    "kinship": "والد يحيى ، مولى خالد بن خالد بن عقبة بن أبي معيط",
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "صدوق",
+      "dhahabi": "غير مدونة في البيانات"
+    },
+    "narrations_count": 9,
+    "classifications": [
+      {
+        "text": "التوثيق الضمني",
+        "related_rawy_id": null,
+        "related_name": null
+      },
+      {
+        "text": "الإرسال · يحيى بن آدم بن سليمان",
+        "related_rawy_id": 6867,
+        "related_name": "يحيى بن آدم بن سليمان"
+      },
+      {
+        "text": "إثبات سماع الراوي · سعيد بن جبير بن هشام",
+        "related_rawy_id": 2343,
+        "related_name": "سعيد بن جبير بن هشام"
+      }
+    ],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "قال أبو حاتم : صالح",
+        "citation": "تهذيب الكمال، ج 2، ص 307",
+        "say_id": 33,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : ثقة",
+        "citation": "تهذيب الكمال، ج 2، ص 308",
+        "say_id": 34,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "قال أبو حاتم : صالح",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 35,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 36,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وذكره ابن حبان في الثقات",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 38,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وذكره ابن حبان في كتاب « الثقات » .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 32",
+        "say_id": 41,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "روى عن : سعيد بن جبير ، وعطاء ، ونافع . روى عنه : الثوري ، وشعبة ، وإسرائيل ، سمعت أبي يقول ذلك ، ويقول : هو صالح .",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+        "say_id": 42,
+        "n_scientist_id": 110607
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "صدوق",
+        "citation": "تقريب التهذيب، ج 1، ص 102",
+        "say_id": 151168,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الحاكم",
+        "quote_text": "خرج الحاكم حديثه في « صحيحه » .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 31",
+        "say_id": 39,
+        "n_scientist_id": 119158
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "ولم يدركه ابنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 111267,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الذهبى",
+        "quote_text": "سمع سعيد بن جبير",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+        "say_id": 111268,
+        "n_scientist_id": 143422
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 2343,
+        "name_ar": "سعيد بن جبير بن هشام",
+        "kunyah": "أبو محمد ، ويقال: أبو عبد الله",
+        "rank_ibn_hajar": "ثقة ثبت فقيه ، وروايته عن عائشة وأبي موسى ونحوهما مرسلة",
+        "rank_dhahabi": "أحد الأعلام",
+        "narrations_in_relation": 9
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 2472,
+        "name_ar": "سفيان بن سعيد بن مسروق",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة حافظ , فقيه عابد ، إمام حجة",
+        "rank_dhahabi": "أحد الأعلام علما وزهدا",
+        "narrations_in_relation": 8
+      },
+      {
+        "rawy_id": 7231,
+        "name_ar": "يونس بن أبي إسحاق : عمرو بن عبد الله",
+        "kunyah": "أبو إسرائيل",
+        "rank_ibn_hajar": "صدوق يهم قليلا .",
+        "rank_dhahabi": "صدوق .",
+        "narrations_in_relation": 1
+      }
+    ],
+    "sources": [
+      "الثقات، ج 6، ص 80",
+      "إكمال تهذيب الكمال، ج 2، ص 31",
+      "الجرح والتعديل لابن أبي حاتم، ج 2، ص 268",
+      "تهذيب التهذيب، ج 1، ص 102",
+      "تهذيب الكمال، ج 2، ص 307",
+      "تقريب التهذيب، ج 1، ص 102",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+      "تاريخ الإسلام، ج 3، ص 612"
+    ],
+    "books_of_narration": [
+      "صحيح مسلم",
+      "صحيح ابن حبان",
+      "المستدرك على الصحيحين",
+      "السنن الكبرى",
+      "جامع الترمذي",
+      "مسند أحمد",
+      "مسند البزار",
+      "مصنف ابن أبي شيبة"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=4&tab=bio&page=1",
+    "retrieved_at": "2026-12-19T07:30:45Z"
+  },
+  {
+    "rawy_id": 5,
+    "name_full": "آدم بن علي",
+    "name_short": "آدم بن علي",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": "العجلي ، الكوفي ، ويقال: الشيباني ، ويقال: البكري",
+    "tabaqah": "الثالثة",
+    "residence": "الكوفة",
+    "death_text": "في ولاية هشام بن عبد الملك",
+    "country_of_death": null,
+    "kinship": null,
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "صدوق",
+      "dhahabi": "ثقة"
+    },
+    "narrations_count": 26,
+    "classifications": [
+      {
+        "text": "المفاضلة بين الرواة",
+        "related_rawy_id": null,
+        "related_name": null
+      },
+      {
+        "text": "المفاضلة بين الرواة",
+        "related_rawy_id": null,
+        "related_name": null
+      },
+      {
+        "text": "المفاضلة بين الرواة",
+        "related_rawy_id": null,
+        "related_name": null
+      }
+    ],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "قال إبراهيم بن عبد الله بن الجنيد ، عن يحيى بن معين : آدم بن علي ثقة ، وجبلة بن سحيم ثقة ، وما أرى روي عن كليهما عشرين حديثا",
+        "citation": "تهذيب الكمال، ج 2، ص 309",
+        "say_id": 43,
+        "n_scientist_id": 110606
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : ليس به بأس",
+        "citation": "تهذيب الكمال، ج 2، ص 309",
+        "say_id": 44,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "قال ابن معين : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 45,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : ليس به بأس",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 46,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "قال ابن المديني : قلت ليحيى بن سعيد : أيهما أثبت أو أحب إليك جبلة أو آدم بن علي ؟ فقال : جبلة",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 47,
+        "n_scientist_id": 110746
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وقال ابن حبان في الثقات : مات في ولاية هشام بن عبد الملك",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 48,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفسوي",
+        "quote_text": "وقال يعقوب الفسوي : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 102",
+        "say_id": 49,
+        "n_scientist_id": 134613
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "وقال ابن أبي حاتم : ثنا صالح بن أحمد ثنا علي - يعني - بن المديني قال سمعت يحيى - يعني - بن سعيد القطان وقلت له : أيهما أثبت أو أحب إليك آدم ابن علي أو جبلة بن سحيم ؟ فقال : جبلة .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 33",
+        "say_id": 50,
+        "n_scientist_id": 110746
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "ولما ذكره أبو حاتم ابن حبان في كتاب « الثقات » ، قال : مات في ولاية هشام بن عبد الملك بن مروان ، وخرج أيضا حديثه في « صحيحه »",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 33",
+        "say_id": 51,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن شاهين",
+        "quote_text": "وذكره ابن شاهين في كتاب « الثقات » .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 34",
+        "say_id": 52,
+        "n_scientist_id": 143271
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "حدثنا عبد الرحمن ، نا صالح بن أحمد [بن حنبل] ، نا علي - يعني : ابن المديني - قال : سمعت يحيى - [يعني] ابن سعيد القطان - وقلت له : أيما أثبت أو أحب إليك آدم بن علي أو جبلة بن سحيم ؟ قال : جبلة",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 267",
+        "say_id": 53,
+        "n_scientist_id": 110746
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "حدثنا عبد الرحمن قال : ذكره أبي عن إسحاق الكوسج عن يحيى بن معين أنه قال : آدم بن علي ثقة",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 267",
+        "say_id": 54,
+        "n_scientist_id": 110574
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "سمعت أبي يقول : آدم بن علي شيخ .",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 267",
+        "say_id": 55,
+        "n_scientist_id": 110607
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفسوي",
+        "quote_text": "وقال يعقوب بن سفيان : روى عنه الأئمة من الكوفيين وهو ثقة .",
+        "citation": "إكمال تهذيب الكمال، ج 2، ص 34",
+        "say_id": 111269,
+        "n_scientist_id": 134613
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الذهبى",
+        "quote_text": "ثقة",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+        "say_id": 151169,
+        "n_scientist_id": 143422
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "صدوق",
+        "citation": "تقريب التهذيب، ج 1، ص 103",
+        "say_id": 151170,
+        "n_scientist_id": 221280
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 16809,
+        "name_ar": "خالد بن رباح",
+        "kunyah": "أبو رويحة",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3807,
+        "name_ar": "عبد الله بن عمر بن الخطاب",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "أحد المكثرين من الصحابة والعبادلة ، وكان من أشد الناس اتباعا للأثر",
+        "rank_dhahabi": "شهد الأحزاب والحديبية",
+        "narrations_in_relation": 25
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 81,
+        "name_ar": "إبراهيم بن عثمان بن خواستي",
+        "kunyah": "أبو شيبة ، أبو سعدة",
+        "rank_ibn_hajar": "متروك الحديث",
+        "rank_dhahabi": "ترك حديثه",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 611,
+        "name_ar": "إسرائيل بن يونس بن أبي إسحاق",
+        "kunyah": "أبو يوسف",
+        "rank_ibn_hajar": "ثقة ، تُكلم فيه بلا حجة",
+        "rank_dhahabi": "قال أحمد : ثقة ، وتعجب من حفظه ، وقال أبو حاتم : هو من أتقن أصحاب أبي إسحاق ، وضعفه ابن المديني",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2472,
+        "name_ar": "سفيان بن سعيد بن مسروق",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة حافظ , فقيه عابد ، إمام حجة",
+        "rank_dhahabi": "أحد الأعلام علما وزهدا",
+        "narrations_in_relation": 7
+      },
+      {
+        "rawy_id": 2489,
+        "name_ar": "سلام بن سليم",
+        "kunyah": "أبو الأحوص",
+        "rank_ibn_hajar": "ثقة , متقن , صاحب حديث",
+        "rank_dhahabi": "قال ابن معين : ثقة متقن",
+        "narrations_in_relation": 5
+      },
+      {
+        "rawy_id": 2779,
+        "name_ar": "شعبة بن الحجاج بن الورد",
+        "kunyah": "أبو بسطام",
+        "rank_ibn_hajar": "ثقة حافظ , متقن",
+        "rank_dhahabi": "أمير المؤمنين في الحديث , ثبت حجة ويخطئ في الأسماء قليلا",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 2821,
+        "name_ar": "شيبان بن عبد الرحمن",
+        "kunyah": "أبو معاوية",
+        "rank_ibn_hajar": "ثقة , صاحب كتاب",
+        "rank_dhahabi": "حجة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6092,
+        "name_ar": "مسعر بن كدام بن ظهير بن عبيدة بن الحارث بن هلال بن عامر بن صعصعة",
+        "kunyah": "أبو سلمة",
+        "rank_ibn_hajar": "ثقة ثبت فاضل",
+        "rank_dhahabi": "أحد الأعلام ، وكان من العباد القانتين",
+        "narrations_in_relation": 6
+      }
+    ],
+    "sources": [
+      "الجرح والتعديل لابن أبي حاتم، ج 2، ص 266",
+      "تاريخ الإسلام، ج 3، ص 367",
+      "إكمال تهذيب الكمال، ج 2، ص 32",
+      "تهذيب التهذيب، ج 1، ص 102",
+      "تهذيب الكمال، ج 2، ص 308",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 86",
+      "تقريب التهذيب، ج 1، ص 103",
+      "الثقات، ج 4، ص 51"
+    ],
+    "books_of_narration": [
+      "صحيح البخاري",
+      "صحيح ابن خزيمة",
+      "صحيح ابن حبان",
+      "الأحاديث المختارة",
+      "المستدرك على الصحيحين",
+      "السنن الكبرى",
+      "سنن سعيد بن منصور",
+      "مصنف عبد الرزاق",
+      "مصنف ابن أبي شيبة",
+      "المعجم الكبير",
+      "المعجم الأوسط"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=5&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:53:53Z"
+  },
+  {
+    "rawy_id": 6,
+    "name_full": "أم قيس بنت محصن بن حرثان بن قيس بن مرة بن كبير بن غنم ، يقال : اسمها آمنة",
+    "name_short": "أم قيس بنت محصن ، ويقال : آمنة",
+    "kunyah": "أم قيس",
+    "laqab": null,
+    "nasab": "الأسدية",
+    "tabaqah": "صحابية مشهورة",
+    "residence": "مكة",
+    "death_text": "51 هـ : 60 هـ",
+    "country_of_death": null,
+    "kinship": "أخت عكاشة ، مواليها : عدي بن دينار ، وأبو الحسن",
+    "travel_countries": "المدينة",
+    "ranks": {
+      "ibn_hajar": "صحابية مشهورة",
+      "dhahabi": "من المهاجرات"
+    },
+    "narrations_count": 97,
+    "classifications": [],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "وكانت ممن أسلم قديما بمكة ، وبايعت وهاجرت",
+        "citation": "الإصابة في تمييز الصحابة، ج 14، ص 484",
+        "say_id": 111270,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "المزي",
+        "quote_text": "لها صحبة",
+        "citation": "تهذيب الكمال، ج 35، ص 379",
+        "say_id": 111271,
+        "n_scientist_id": 118568
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الذهبى",
+        "quote_text": "من المهاجرات",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 5، ص 232",
+        "say_id": 151171,
+        "n_scientist_id": 143422
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "صحابية مشهورة",
+        "citation": "تقريب التهذيب، ج 1، ص 1383",
+        "say_id": 151172,
+        "n_scientist_id": 221280
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 22587,
+        "name_ar": "أحد الصحابة",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2214,
+        "name_ar": "زينب بنت جحش بن رباب بن يعمر بن صبرة بن مرة بن كثير بن غنم بن دودان بن أسد بن خزيمة",
+        "kunyah": null,
+        "rank_ibn_hajar": "أم المؤمنين",
+        "rank_dhahabi": "أم المؤمنين",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 15241,
+        "name_ar": "عكاشة بن محصن بن حرثان بن قيس بن مرة بن بكير بن غنم بن دودان بن أسد بن خزيمة",
+        "kunyah": "أبو محصن",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 176,
+        "name_ar": "أبو الحسن",
+        "kunyah": "أبو الحسن",
+        "rank_ibn_hajar": "مقبول",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 320,
+        "name_ar": "أبو عبيدة بن عبد الله بن زمعة بن الأسود بن المطلب بن أسد بن عبد العزى بن قصي",
+        "kunyah": "أبو عبيدة",
+        "rank_ibn_hajar": "مقبول",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 4184,
+        "name_ar": "عبيد الله بن عبد الله بن عتبة بن مسعود",
+        "kunyah": "أبو عبد الله ، أبو العباس",
+        "rank_ibn_hajar": "ثقة فقيه ثبت",
+        "rank_dhahabi": "كان من بحور العلم",
+        "narrations_in_relation": 67
+      },
+      {
+        "rawy_id": 4342,
+        "name_ar": "عدي بن دينار",
+        "kunyah": null,
+        "rank_ibn_hajar": "وثقه النسائى",
+        "rank_dhahabi": "وثق",
+        "narrations_in_relation": 15
+      },
+      {
+        "rawy_id": 4361,
+        "name_ar": "عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزي بن قصي",
+        "kunyah": "أبو عبدالله",
+        "rank_ibn_hajar": "ثقة فقيه مشهور",
+        "rank_dhahabi": "قال ابن سعد : كان فقيها عالما كثير الحديث ثبتا مأمونا",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 13809,
+        "name_ar": "نافع ، عن أم قيس",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 6763,
+        "name_ar": "وابصة بن معبد بن عتبة بن الحارث بن مالك بن الحارث بن قيس ، ويقال : بشير بن كعب بن سعد بن الحارث بن ثعلبة بن دودان بن أسد بن خزيمة بن مدركة بن إلياس بن مضر بن نزار بن معد بن عدنان ، ويقال : وابصة بن عبيدة",
+        "kunyah": "أبو سالم ، ويقال : أبو الشعثاء ، ويقال أبو سعيد ، وقال ابن عبد البر : يكنى أبا شداد ، ويقال : أبو فرصافة",
+        "rank_ibn_hajar": "صحابي",
+        "rank_dhahabi": "صحابى",
+        "narrations_in_relation": 4
+      }
+    ],
+    "sources": [
+      "الإصابة في تمييز الصحابة، ج 14، ص 484",
+      "الثقات، ج 3، ص 459",
+      "تهذيب الكمال، ج 35، ص 379",
+      "تهذيب التهذيب، ج 4، ص 700",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 5، ص 232",
+      "تقريب التهذيب، ج 1، ص 1383",
+      "تاريخ الإسلام، ج 2، ص 558"
+    ],
+    "books_of_narration": [
+      "صحيح البخاري",
+      "صحيح مسلم",
+      "موطأ مالك",
+      "المنتقى",
+      "صحيح ابن خزيمة",
+      "صحيح ابن حبان",
+      "المستدرك على الصحيحين",
+      "سنن النسائي",
+      "السنن الكبرى",
+      "سنن أبي داود",
+      "جامع الترمذي",
+      "مسند الدارمي",
+      "سنن ابن ماجه",
+      "سنن البيهقي الكبرى",
+      "مسند أحمد",
+      "مسند الطيالسي",
+      "مسند الحميدي",
+      "مصنف عبد الرزاق",
+      "مصنف ابن أبي شيبة",
+      "شرح معاني الآثار",
+      "شرح مشكل الآثار",
+      "المعجم الكبير",
+      "المعجم الأوسط"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=6&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:43:49Z"
+  },
+  {
+    "rawy_id": 7,
+    "name_full": "أم حرام ، يقال اسمها : آمنة",
+    "name_short": "أم حرام",
+    "kunyah": "أم حرام",
+    "laqab": null,
+    "nasab": null,
+    "tabaqah": "الرابعة",
+    "residence": null,
+    "death_text": null,
+    "country_of_death": null,
+    "kinship": "أم محمد بن زيد بن المهاجر بن قنفذ",
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "غير مدونة في البيانات",
+      "dhahabi": "غير مدونة في البيانات"
+    },
+    "narrations_count": 9,
+    "classifications": [],
+    "jarh_wa_tadil": [],
+    "teachers": [
+      {
+        "rawy_id": 6741,
+        "name_ar": "هند بنت أبي أمية : حذيفة , ويقال: سهيل بن المغيرة بن عبد الله بن عمر بن مخزوم",
+        "kunyah": "أم سلمة",
+        "rank_ibn_hajar": "أم المؤمنين",
+        "rank_dhahabi": "أم المؤمنين",
+        "narrations_in_relation": 9
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 5620,
+        "name_ar": "محمد بن زيد بن المهاجر بن قنفذ بن عمير بن جدعان",
+        "kunyah": "أبو بكر",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 9
+      }
+    ],
+    "sources": [
+      "تهذيب التهذيب، ج 4، ص 694",
+      "تقريب التهذيب، ج 1، ص 1378",
+      "تهذيب الكمال، ج 35، ص 343",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 5، ص 223",
+      "لسان الميزان، ج 9، ص 503",
+      "لسان الميزان، ج 9، ص 501"
+    ],
+    "books_of_narration": [
+      "موطأ مالك",
+      "سنن أبي داود",
+      "سنن البيهقي الكبرى",
+      "سنن الدارقطني",
+      "مصنف عبد الرزاق",
+      "مصنف ابن أبي شيبة"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=7&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:53:37Z"
+  },
+  {
+    "rawy_id": 8,
+    "name_full": "أبان بن أبي عياش : فيروز ، أو قيس ، ويقال : دينار",
+    "name_short": "أبان بن أبي عياش",
+    "kunyah": "أبو إسماعيل",
+    "laqab": null,
+    "nasab": "البصري ، العبدي مولاهم",
+    "tabaqah": "الخامسة",
+    "residence": "البصرة",
+    "death_text": "127هـ ، أو 128 هـ ، أو 138 هـ ، أو في حدود 140 هـ",
+    "country_of_death": null,
+    "kinship": "مولى أنس ، مولى عبد القيس",
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "متروك",
+      "dhahabi": "قال أحمد : متروك"
+    },
+    "narrations_count": 164,
+    "classifications": [
+      {
+        "text": "إثبات سماع الراوي · أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار",
+        "related_rawy_id": 822,
+        "related_name": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار"
+      },
+      {
+        "text": "إثبات سماع الراوي · الحسن بن أبي الحسن : يسار",
+        "related_rawy_id": 1389,
+        "related_name": "الحسن بن أبي الحسن : يسار"
+      },
+      {
+        "text": "إثبات سماع الراوي · أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار",
+        "related_rawy_id": 822,
+        "related_name": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار"
+      }
+    ],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفلاس",
+        "quote_text": "قال عمرو بن علي : أبان بن أبي عياش هو أبان بن فيروز مولى لأنس ، مولى لعبد القيس ، متروك الحديث ، وهو رجل صالح يكنى بأبي إسماعيل . وقال في موضع آخر : كان يحيى ، وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 56,
+        "n_scientist_id": 128134
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "قال عمرو بن علي : أبان بن أبي عياش هو أبان بن فيروز مولى لأنس ، مولى لعبد القيس ، متروك الحديث ، وهو رجل صالح يكنى بأبي إسماعيل . وقال في موضع آخر : كان يحيى ، وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 56,
+        "n_scientist_id": 110697
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "قال عمرو بن علي : أبان بن أبي عياش هو أبان بن فيروز مولى لأنس ، مولى لعبد القيس ، متروك الحديث ، وهو رجل صالح يكنى بأبي إسماعيل . وقال في موضع آخر : كان يحيى ، وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 56,
+        "n_scientist_id": 111291
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أيوب السختياني",
+        "quote_text": "وقال محمد بن موسى الحرشي ، وعبد الرحمن بن المبارك العيشي ، عن حماد بن زيد قلت لسلم العلوي : حدثني ، قال : يا بني عليك بأبان ؛ فإني قد رأيته يكتب بالليل عند أنس بن مالك عند السراج ، زاد العيشي عن حماد قال : فذكرت ذلك لأيوب ، فقال : ما زال نعرفه بالخير منذ كان",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 58,
+        "n_scientist_id": 112129
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "سلم بن قيس العلوي",
+        "quote_text": "وقال محمد بن موسى الحرشي ، وعبد الرحمن بن المبارك العيشي ، عن حماد بن زيد قلت لسلم العلوي : حدثني ، قال : يا بني عليك بأبان ؛ فإني قد رأيته يكتب بالليل عند أنس بن مالك عند السراج ، زاد العيشي عن حماد قال : فذكرت ذلك لأيوب ، فقال : ما زال نعرفه بالخير منذ كان",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 58,
+        "n_scientist_id": 111110
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الحسن البصري",
+        "quote_text": "وقال الحسن بن أبي الحسن لناس : من أين أنتم ؟ قالوا : من عند القيس . قال : فأين أنتم عن أحمر بن عبد القيس أبان بن أبي عياش ؟",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 105,
+        "n_scientist_id": 143333
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا أحمد بن الحسين الصوفي ، حدثنا عثمان بن أبي شيبة ، وأخبرنا ابن مكرم ، حدثنا أبو هشام الرفاعي قالا : حدثنا ابن إدريس ، قلت لشعبة : ما قولك في مهدي بن ميمون ، قال : ثقة ، قلت : إنه حدثني ابن سلم العلوي أنه رأى أبان يكتب عند أنس ، قال : سلم العلوي الذي يرى الهلال قبل الناس بليلتين",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 126,
+        "n_scientist_id": 110788
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "سلم بن قيس العلوي",
+        "quote_text": "حدثنا زكريا الساجي ، سمعت محمد بن موسى يقول : حدثنا حماد بن زيد ، قال : قلت لسلم العلوي : حدثني ، قال : يا بني عليك بأبان ، فإني قد رأيته يكتب بالليل عند أنس بن مالك عند السراج . كتب إلي محمد بن أيوب ، أخبرنا عبد الرحمن بن المبارك ، حدثنا حماد بن زيد بإسناده ، ونحوه ، وزاد فذكرت ذلك لأيوب ، فقال : ما زال يعرف بالخير منذ كان",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 129,
+        "n_scientist_id": 111110
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أيوب السختياني",
+        "quote_text": "حدثنا زكريا الساجي ، سمعت محمد بن موسى يقول : حدثنا حماد بن زيد ، قال : قلت لسلم العلوي : حدثني ، قال : يا بني عليك بأبان ، فإني قد رأيته يكتب بالليل عند أنس بن مالك عند السراج . كتب إلي محمد بن أيوب ، أخبرنا عبد الرحمن بن المبارك ، حدثنا حماد بن زيد بإسناده ، ونحوه ، وزاد فذكرت ذلك لأيوب ، فقال : ما زال يعرف بالخير منذ كان",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 129,
+        "n_scientist_id": 112129
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال عبد الله بن أحمد بن حنبل عن أبيه : قال عباد بن عباد المهلبي : أتيت شعبة أنا وحماد بن زيد فكلماه في أبان بن أبي عياش ، فقالا له : يا أبا بسطام : تمسك عنه ؟ ! فلقيهم بعد ذلك ، فقال : ما أراني يسعني السكوت عنه",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 59,
+        "n_scientist_id": 110920
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "وكيع بن الجراح",
+        "quote_text": "وقال عبد الله بن أحمد أيضا ، عن أبيه : أبان بن أبي عياش متروك الحديث ، ترك الناس حديثه منذ دهر من الدهر ، كان وكيع إذا أتى على حديثه يقول : رجل ، ولا يسميه استضعافا له",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 60,
+        "n_scientist_id": 113161
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال عبد الله بن أحمد أيضا ، عن أبيه : أبان بن أبي عياش متروك الحديث ، ترك الناس حديثه منذ دهر من الدهر ، كان وكيع إذا أتى على حديثه يقول : رجل ، ولا يسميه استضعافا له",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 60,
+        "n_scientist_id": 110587
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال أبو طالب أحمد بن حميد : سمعت أحمد بن حنبل يقول : لا يكتب عن أبان بن أبي عياش ، قلت : كان له هوى ؟ قال : كان منكر الحديث",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 61,
+        "n_scientist_id": 110591
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال معاوية بن صالح ، عن يحيى بن معين : ضعيف",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 62,
+        "n_scientist_id": 110637
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال أبو بكر بن أبي خيثمة ، عن يحيى : ليس حديثه بشيء",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 63,
+        "n_scientist_id": 110571
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال عباس الدوري ، عن يحيى : قال لي عفان : قال لي أبو عوانة : جمعت أحاديث الحسن عن الناس ، ثم أتيت بها أبان بن أبي عياش فحدثني بها ، قال يحيى : وأبان متروك الحديث",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 64,
+        "n_scientist_id": 110613
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال عباس الدوري ، عن يحيى : قال لي عفان : قال لي أبو عوانة : جمعت أحاديث الحسن عن الناس ، ثم أتيت بها أبان بن أبي عياش فحدثني بها ، قال يحيى : وأبان متروك الحديث",
+        "citation": "تهذيب الكمال، ج 2، ص 21",
+        "say_id": 64,
+        "n_scientist_id": 110833
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال البخاري ، عن يحيى بن معين ، عن عفان ، عن أبي عوانة لما مات الحسن اشتهيت كلامه فجمعته من أصحاب الحسن ، فأتيت أبان بن أبي عياش فقرأه علي عن الحسن فما أستحل أن أروي عنه شيئا",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 65,
+        "n_scientist_id": 110833
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عفان بن مسلم الصفار",
+        "quote_text": "وقال عبد الله بن أحمد ، عن أبيه ، عن عفان : أول من أهلك أبان بن أبي عياش أبو عوانة ؛ جمع حديث الحسن عامته فجاء به إلى أبان فقرأه عليه .",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 66,
+        "n_scientist_id": 116693
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "وقال أبو حاتم الرازي : متروك الحديث ، وكان رجلا صالحا ، ولكنه بلي بسوء الحفظ",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 67,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو زرعة الرازي",
+        "quote_text": "وقال عبد الرحمن بن أبي حاتم : سئل أبو زرعة عنه فقال : ترك حديثه ، ولم يقرأ علينا حديثه ، فقيل له : كان يتعمد الكذب ؟ قال : لا ، كان يسمع الحديث من أنس ، ومن شهر ، ومن الحسن فلا يميز بينهم",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 68,
+        "n_scientist_id": 110585
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال البخاري : كان شعبة سيء الرأي فيه",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 69,
+        "n_scientist_id": 110899
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : متروك الحديث . وقال في موضع آخر : ليس بثقة ، ولا يكتب حديثه",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 70,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن عدي",
+        "quote_text": "وقال أبو أحمد بن عدي : عامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وقد حدث عنه الثوري ، ومعمر ، وابن جريج ، وإسرائيل ، وحماد بن سلمة ، وغيرهم ، وأرجو أنه ممن لا يتعمد الكذب إلا أنه يشبه عليه ويغلط ، وعامة ما أتى أبان من جهة الرواة لا من جهته ؛ لأنه روى عنه قوم مجهولون لما أنه فيه ضعف ، وهو إلى الضعف أقرب منه إلى الصدق ، كما قال شعبة",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 71,
+        "n_scientist_id": 143269
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال أبو أحمد بن عدي : عامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وقد حدث عنه الثوري ، ومعمر ، وابن جريج ، وإسرائيل ، وحماد بن سلمة ، وغيرهم ، وأرجو أنه ممن لا يتعمد الكذب إلا أنه يشبه عليه ويغلط ، وعامة ما أتى أبان من جهة الرواة لا من جهته ؛ لأنه روى عنه قوم مجهولون لما أنه فيه ضعف ، وهو إلى الضعف أقرب منه إلى الصدق ، كما قال شعبة",
+        "citation": "تهذيب الكمال، ج 2، ص 22",
+        "say_id": 71,
+        "n_scientist_id": 125287
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفلاس",
+        "quote_text": "قال الفلاس : متروك الحديث ، وهو رجل صالح يكنى أبا إسماعيل ، وكان يحيى وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 73,
+        "n_scientist_id": 128134
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "قال الفلاس : متروك الحديث ، وهو رجل صالح يكنى أبا إسماعيل ، وكان يحيى وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 73,
+        "n_scientist_id": 111291
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "قال الفلاس : متروك الحديث ، وهو رجل صالح يكنى أبا إسماعيل ، وكان يحيى وعبد الرحمن لا يحدثان عنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 73,
+        "n_scientist_id": 110697
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال البخاري : كان شعبة سيئ الرأي فيه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 74,
+        "n_scientist_id": 110899
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال عباد المهلبي : أتيت شعبة أنا وحماد بن زيد فكلمناه في أبان أن يمسك عنه فأمسك ، ثم لقيته بعد ذلك فقال : ما أراني يسعني السكوت عنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 75,
+        "n_scientist_id": 110920
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال أحمد بن حنبل : متروك الحديث ترك الناس حديثه منذ دهر . وقال أيضا : لا يكتب عنه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 76,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "قيل : كان له هوى ؟ قال : كان منكر الحديث كان وكيع إذا أتى على حديثه يقول : رجل ولا يسميه استضعافا [له] . وقال مرة : منكر الحديث",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 77,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "وكيع بن الجراح",
+        "quote_text": "قيل : كان له هوى ؟ قال : كان منكر الحديث كان وكيع إذا أتى على حديثه يقول : رجل ولا يسميه استضعافا [له] . وقال مرة : منكر الحديث",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 77,
+        "n_scientist_id": 113161
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال ابن معين : ليس حديثه بشيء . وقال مرة : ضعيف . وقال مرة : متروك الحديث ، وكذا قال النسائي ، والدارقطني ، وأبو حاتم ، وزاد وكان رجلا صالحا ، ولكنه بلي بسوء الحفظ",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 78,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال ابن معين : ليس حديثه بشيء . وقال مرة : ضعيف . وقال مرة : متروك الحديث ، وكذا قال النسائي ، والدارقطني ، وأبو حاتم ، وزاد وكان رجلا صالحا ، ولكنه بلي بسوء الحفظ",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 78,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الدارقطني",
+        "quote_text": "وقال ابن معين : ليس حديثه بشيء . وقال مرة : ضعيف . وقال مرة : متروك الحديث ، وكذا قال النسائي ، والدارقطني ، وأبو حاتم ، وزاد وكان رجلا صالحا ، ولكنه بلي بسوء الحفظ",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 78,
+        "n_scientist_id": 111877
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "وقال ابن معين : ليس حديثه بشيء . وقال مرة : ضعيف . وقال مرة : متروك الحديث ، وكذا قال النسائي ، والدارقطني ، وأبو حاتم ، وزاد وكان رجلا صالحا ، ولكنه بلي بسوء الحفظ",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 78,
+        "n_scientist_id": 113664
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال عفان : قال لي أبو عوانة : جمعت أحاديث الحسن عن الناس ثم أتيت بها أبان بن أبي عياش فحدثني بها كلها",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 79,
+        "n_scientist_id": 110833
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال أبو عوانة مرة : لا أستحل أن أروي عنه شيئا",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 80,
+        "n_scientist_id": 143313
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو زرعة الرازي",
+        "quote_text": "وقال ابن أبي حاتم : سئل أبو زرعة عنه فقال : ترك حديثه ، ولم يقرأه علينا ، فقيل له : كان يتعمد الكذب ؟ قال : لا ، كان يسمع الحديث من أنس ، ومن شهر ، ومن الحسن ، فلا يميز بينهم",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 81,
+        "n_scientist_id": 110585
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "قال النسائي في موضع آخر : ليس بثقة ، ولا يكتب حديثه",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 82,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن عدي",
+        "quote_text": "وقال ابن عدي : عامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وأرجو أنه لا يتعمد الكذب إلا أنه يشبه عليه ، ويغلط ، وهو إلى الضعف أقرب منه إلى الصدق كما قال شعبة",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 83,
+        "n_scientist_id": 143269
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال ابن عدي : عامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وأرجو أنه لا يتعمد الكذب إلا أنه يشبه عليه ، ويغلط ، وهو إلى الضعف أقرب منه إلى الصدق كما قال شعبة",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 83,
+        "n_scientist_id": 125287
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وقال ابن حبان : كان من العباد سمع من أنس أحاديث ، وجالس الحسن فكان يسمع من كلامه فإذا حدث به جعل كلام الحسن عن أنس مرفوعا ، وهو لا يعلم ، ولعله حدث عن أنس بأكثر من ألف وخمسمائة حديث ما لكثير شيء منها أصل",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 86,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال ابن معين مرة : ليس بثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 87,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الجوزجاني",
+        "quote_text": "وقال الجوزجاني : ساقط .",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 88,
+        "n_scientist_id": 143320
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "علي ابن المديني",
+        "quote_text": "وقال ابن المديني : كان ضعيفا",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 89,
+        "n_scientist_id": 111733
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الساجي",
+        "quote_text": "وقال الساجي : كان رجلا صالحا سخيا فيه غفلة يهم في الحديث ، ويخطئ فيه",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 90,
+        "n_scientist_id": 113740
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال يزيد بن هارون : قال شعبة : ردائي وحماري في المساكين صدقة إن لم يكن ابن أبي عياش يكذب في الحديث",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 91,
+        "n_scientist_id": 110847
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "قال شعيب بن حرب سمعت شعبة يقول : لأن أشرب من بول حماري أحب إلي من أن أقول حدثني أبان",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 92,
+        "n_scientist_id": 110846
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال ابن إدريس عن شعبة : لأن يزني الرجل خير من أن يروي عن أبان",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 93,
+        "n_scientist_id": 110788
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال سليمان بن حرب حدثنا حماد بن زيد قال : جاءني أبان بن أبي عياش فقال : أحب إن تكلم شعبة أن يكف عني . قال : فكلمته فكف عنه أياما ثم أتاني في الليل فقال : إنه لا يحل الكف عنه ، إنه يكذب على رسول الله صلى الله عليه وآله وسلم",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 94,
+        "n_scientist_id": 111096
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يزيد بن زريع العيشي",
+        "quote_text": "وقال يزيد بن زريع حدثني عن أنس بحديث فقلت له عن النبي صلى الله عليه وآله وسلم فقال : وهل يروي أنس عن غير النبي صلى الله عليه وآله وسلم فتركته",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 95,
+        "n_scientist_id": 113019
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "محمد بن سعد",
+        "quote_text": "وقال ابن سعد : بصري متروك الحديث",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 96,
+        "n_scientist_id": 112145
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو داود السجستاني",
+        "quote_text": "وقال أبو عبيد الآجري عن أبي داود : لا يكتب حديثه ، وحكى الخليلي في الإرشاد بسند صحيح أن أحمد قال ليحيى بن معين وهو يكتب عن عبد الرزاق عن معمر عن أبان نسخة ، تكتب هذه وأنت تعلم أن أبان كذاب ، فقال : يرحمك الله يا أبا عبد الله أكتبها وأحفظها ، حتى إذا جاء كذاب يرويها عن معمر عن ثابت عن أنس أقول له : كذبت إنما هو أبان",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 97,
+        "n_scientist_id": 110650
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال أبو عبيد الآجري عن أبي داود : لا يكتب حديثه ، وحكى الخليلي في الإرشاد بسند صحيح أن أحمد قال ليحيى بن معين وهو يكتب عن عبد الرزاق عن معمر عن أبان نسخة ، تكتب هذه وأنت تعلم أن أبان كذاب ، فقال : يرحمك الله يا أبا عبد الله أكتبها وأحفظها ، حتى إذا جاء كذاب يرويها عن معمر عن ثابت عن أنس أقول له : كذبت إنما هو أبان",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 97,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال أبو عبيد الآجري عن أبي داود : لا يكتب حديثه ، وحكى الخليلي في الإرشاد بسند صحيح أن أحمد قال ليحيى بن معين وهو يكتب عن عبد الرزاق عن معمر عن أبان نسخة ، تكتب هذه وأنت تعلم أن أبان كذاب ، فقال : يرحمك الله يا أبا عبد الله أكتبها وأحفظها ، حتى إذا جاء كذاب يرويها عن معمر عن ثابت عن أنس أقول له : كذبت إنما هو أبان",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 97,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو أحمد الحاكم",
+        "quote_text": "وقال الحاكم أبو أحمد : منكر الحديث ، تركه شعبة ، وأبو عوانة ، ويحيى ، وعبد الرحمن",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 98,
+        "n_scientist_id": 143325
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال الحاكم أبو أحمد : منكر الحديث ، تركه شعبة ، وأبو عوانة ، ويحيى ، وعبد الرحمن",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 98,
+        "n_scientist_id": 143326
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال الحاكم أبو أحمد : منكر الحديث ، تركه شعبة ، وأبو عوانة ، ويحيى ، وعبد الرحمن",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 98,
+        "n_scientist_id": 143327
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "وقال الحاكم أبو أحمد : منكر الحديث ، تركه شعبة ، وأبو عوانة ، ويحيى ، وعبد الرحمن",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 98,
+        "n_scientist_id": 143328
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "وقال الحاكم أبو أحمد : منكر الحديث ، تركه شعبة ، وأبو عوانة ، ويحيى ، وعبد الرحمن",
+        "citation": "تهذيب التهذيب، ج 1، ص 56",
+        "say_id": 98,
+        "n_scientist_id": 143329
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وذكر المزي أن ابن أبي خيثمة قال عن يحيى بن معين : ليس حديثه بشيء ، والذي رأيت في تاريخه : ليس بثقة",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 99,
+        "n_scientist_id": 110571
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الحاكم",
+        "quote_text": "وقال أبو عبد الله الحاكم في \" تاريخ نيسابور \" ، وصالح بن محمد جزرة : ضعيف ، أبو بكر بن عياش ليس حديثه بشيء",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 100,
+        "n_scientist_id": 119158
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "صالح جزرة",
+        "quote_text": "وقال أبو عبد الله الحاكم في \" تاريخ نيسابور \" ، وصالح بن محمد جزرة : ضعيف ، أبو بكر بن عياش ليس حديثه بشيء",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 100,
+        "n_scientist_id": 123803
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الجوزجاني",
+        "quote_text": "وقال الجوزجاني : ساقط",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 101,
+        "n_scientist_id": 143320
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "علي ابن المديني",
+        "quote_text": "وقال محمد بن عثمان بن أبي شيبة : سألت ابن المديني - يعني عنه - فقال : كان ضعيفا ضعيفا عندنا",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 102,
+        "n_scientist_id": 112066
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال الساجي في كتاب \" الجرح والتعديل \" تأليفه : كان رجلا صالحا سخيا كريما ، فيه غفلة ، يهم في الحديث ويخطئ فيه ، روى عنه الناس ، ترك حديثه لغفلة كانت فيه لم يحدث عنه شعبة ، ولا عبد الرحمن ، ولا يحيى ، وقيل لشعبة : ما تقول في يونس عن الحسن ؟ قال : سمن وعسل ، قيل : فعون عن الحسن ؟ قال : خل وزيت ، قيل : فأبان قال : إن تركتني وإلا تقيأت . وفي رواية : بول حمار منتن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 103,
+        "n_scientist_id": 125286
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "وقال الساجي في كتاب \" الجرح والتعديل \" تأليفه : كان رجلا صالحا سخيا كريما ، فيه غفلة ، يهم في الحديث ويخطئ فيه ، روى عنه الناس ، ترك حديثه لغفلة كانت فيه لم يحدث عنه شعبة ، ولا عبد الرحمن ، ولا يحيى ، وقيل لشعبة : ما تقول في يونس عن الحسن ؟ قال : سمن وعسل ، قيل : فعون عن الحسن ؟ قال : خل وزيت ، قيل : فأبان قال : إن تركتني وإلا تقيأت . وفي رواية : بول حمار منتن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 103,
+        "n_scientist_id": 223341
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "وقال الساجي في كتاب \" الجرح والتعديل \" تأليفه : كان رجلا صالحا سخيا كريما ، فيه غفلة ، يهم في الحديث ويخطئ فيه ، روى عنه الناس ، ترك حديثه لغفلة كانت فيه لم يحدث عنه شعبة ، ولا عبد الرحمن ، ولا يحيى ، وقيل لشعبة : ما تقول في يونس عن الحسن ؟ قال : سمن وعسل ، قيل : فعون عن الحسن ؟ قال : خل وزيت ، قيل : فأبان قال : إن تركتني وإلا تقيأت . وفي رواية : بول حمار منتن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 103,
+        "n_scientist_id": 113636
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "سلام بن أبي مطيع الخزاعي",
+        "quote_text": "وقال الأنصاري : قال لي سلام ابن أبي مطيع : لا تحدث عن أبان شيئا",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 104,
+        "n_scientist_id": 110756
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الساجي",
+        "quote_text": "قال أبو يحيى : وأبان ليس بحجة في الأحكام والفروج ، يحتمل الرواية عنه في الزهد والرقائق",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 106,
+        "n_scientist_id": 113740
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال يحيى بن معين : من روى عنه بعد استكماله ثلاثا وستين سنة فقد روى عن الموتى",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 107,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال العقيلي : قال شعبة ردائي وحماري في المساكين صدقة إن لم يكن ابن عياش يكذب ، وقال أيضا : لأن أشرب من بول حماري أحب إلي من أن أقول : حدثني أبان",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 108,
+        "n_scientist_id": 111096
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يزيد بن زريع العيشي",
+        "quote_text": "وقال يزيد بن زريع : تركته لأنه روى عن أنس حديثا واحدا فقلت له عن النبي صلى الله عليه وسلم ؟ فقال : وهل يروي أنس عن غير النبي صلى الله عليه وسلم ؟ !",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 168",
+        "say_id": 109,
+        "n_scientist_id": 113019
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "محمد بن سعد",
+        "quote_text": "وقال ابن سعد : مصري متروك الحديث",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 110,
+        "n_scientist_id": 112145
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفسوي",
+        "quote_text": "وذكره يعقوب بن سفيان الفسوي في \" باب من يرغب عن الرواية عنهم وكنت أسمع أصحابنا يضعفونهم \"",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 111,
+        "n_scientist_id": 134613
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن عبد الله ابن البرقي",
+        "quote_text": "وذكره البرقي في \" طبقة من ترك حديثه \" ، وابن شاهين في كتاب \" الضعفاء والكذابين \" ، وقال في كتاب \" المختلف فيهم \" : قد روى عنه نبلاء الرجال فما نفعه ذلك ولا يعمل على شيء من روايته إلا ما وافقه عليه غيره ، وما انفرد به من حديث فليس عليه عمل",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 112,
+        "n_scientist_id": 143339
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن شاهين",
+        "quote_text": "وذكره البرقي في \" طبقة من ترك حديثه \" ، وابن شاهين في كتاب \" الضعفاء والكذابين \" ، وقال في كتاب \" المختلف فيهم \" : قد روى عنه نبلاء الرجال فما نفعه ذلك ولا يعمل على شيء من روايته إلا ما وافقه عليه غيره ، وما انفرد به من حديث فليس عليه عمل",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 112,
+        "n_scientist_id": 143271
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وذكر عن شعبة أنه قال : لولا الحياء ما صليت عليه",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 113,
+        "n_scientist_id": 111096
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وضرب أحمد بن حنبل على حديثه",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 114,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن الجارود",
+        "quote_text": "وقال ابن الجارود في كتاب \" الضعفاء \" ، والجوزقاني في كتاب \" الموضوعات \" : متروك",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 116,
+        "n_scientist_id": 143343
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الجوزقاني",
+        "quote_text": "وقال ابن الجارود في كتاب \" الضعفاء \" ، والجوزقاني في كتاب \" الموضوعات \" : متروك",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 116,
+        "n_scientist_id": 143344
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "سويد بن سعيد الحدثاني",
+        "quote_text": "وقال ابن أبي حاتم عن أبيه : حدثني سويد بن سعيد قال : سمعت أنا وحمزة الزيات من أبان سماعا كثيرا فلقيت حمزة فأخبرني أنه رأى النبي صلى الله عليه وسلم فعرض عليه ما سمعنا فلم يعرف منها إلا شيئا يسيرا ، فتركنا الحديث عنه",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 117,
+        "n_scientist_id": 223544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "حمزة الزيات",
+        "quote_text": "وقال ابن أبي حاتم عن أبيه : حدثني سويد بن سعيد قال : سمعت أنا وحمزة الزيات من أبان سماعا كثيرا فلقيت حمزة فأخبرني أنه رأى النبي صلى الله عليه وسلم فعرض عليه ما سمعنا فلم يعرف منها إلا شيئا يسيرا ، فتركنا الحديث عنه",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 117,
+        "n_scientist_id": 274498
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو داود السجستاني",
+        "quote_text": "وقال أبو عبيد الآجري : قلت لأبي داود : ابن أبي عياش يكتب حديثه ؟ قال : لا يكتب حديثه",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 118,
+        "n_scientist_id": 110650
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "وقال الخليلي في كتاب \" الإرشاد \" : قال أحمد ليحيى وهو بصنعاء ، ويحيى يكتب عن عبد الرزاق عن معمر عن أبان بن أبي عياش : تكتب نسخة أبان وأنت تعلم أنه كذاب يضع الحديث ؟ فقال : يرحمك الله يا أبا عبد الله أكتبه حتى لو جاء كذاب يرويه عن معمر عن ثابت عن أنس أقول له : كذبت ليس هذا من حديث ثابت إنما هو من حديث أبان",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 119,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "وقال الخليلي في كتاب \" الإرشاد \" : قال أحمد ليحيى وهو بصنعاء ، ويحيى يكتب عن عبد الرزاق عن معمر عن أبان بن أبي عياش : تكتب نسخة أبان وأنت تعلم أنه كذاب يضع الحديث ؟ فقال : يرحمك الله يا أبا عبد الله أكتبه حتى لو جاء كذاب يرويه عن معمر عن ثابت عن أنس أقول له : كذبت ليس هذا من حديث ثابت إنما هو من حديث أبان",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 119,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو أحمد الحاكم",
+        "quote_text": "وقال أبو أحمد الحاكم : منكر الحديث تركه شعبة وأبو عوانة ويحيى بن سعيد وعبد الرحمن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 120,
+        "n_scientist_id": 143325
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال أبو أحمد الحاكم : منكر الحديث تركه شعبة وأبو عوانة ويحيى بن سعيد وعبد الرحمن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 120,
+        "n_scientist_id": 143326
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "وقال أبو أحمد الحاكم : منكر الحديث تركه شعبة وأبو عوانة ويحيى بن سعيد وعبد الرحمن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 120,
+        "n_scientist_id": 143327
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "وقال أبو أحمد الحاكم : منكر الحديث تركه شعبة وأبو عوانة ويحيى بن سعيد وعبد الرحمن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 120,
+        "n_scientist_id": 143328
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "وقال أبو أحمد الحاكم : منكر الحديث تركه شعبة وأبو عوانة ويحيى بن سعيد وعبد الرحمن",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 120,
+        "n_scientist_id": 143329
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الدارقطني",
+        "quote_text": "وقال أبو الحسن الدارقطني في كتاب \" الجرح والتعديل \" : متروك ، وكان أبو عوانة يقول لا أستحل أن أروي عنه شيئا ، أتيته بكتاب فيه حديث من حديثه وفي أسفل الكتاب حديث رجل من أهل واسط فقرأه علي أجمع",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 121,
+        "n_scientist_id": 111877
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو عوانة الإسفراييني",
+        "quote_text": "وقال أبو الحسن الدارقطني في كتاب \" الجرح والتعديل \" : متروك ، وكان أبو عوانة يقول لا أستحل أن أروي عنه شيئا ، أتيته بكتاب فيه حديث من حديثه وفي أسفل الكتاب حديث رجل من أهل واسط فقرأه علي أجمع",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 121,
+        "n_scientist_id": 143346
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الفلاس",
+        "quote_text": "حدثنا خالد بن النضر ، حدثنا عمرو بن علي ، قال : أبان بن أبي عياش هو أبان بن فيروز ، مولى لأنس مولى لعبد القيس ، وفي رواية غير خالد ، متروك الحديث ، وهو رجل صالح يكنى : أبا إسماعيل .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 122,
+        "n_scientist_id": 113626
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا أحمد بن محمد بن شيب ، حدثنا أحمد بن أسد أبو جعفر ، حدثنا شعيب بن حرب ، قال : سمعت شعبة يقول : لأن أشرب من بول حمار حتى أروى أحب إلي من أن أقول : حدثنا أبان بن أبي عياش .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 123,
+        "n_scientist_id": 110846
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "كتب إلي محمد بن أيوب ، أخبرني الحسين بن شعيب ، سمعت يزيد بن هارون يقول : قال شعبة : لأن أزني سبعين مرة أحب إلي من أن أحدث عن أبان بن أبي عياش",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 124,
+        "n_scientist_id": 110847
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا الحسن بن سفيان حدثني عبد العزيز بن سلام ، حدثنا رافع ، أخبرنا عبد الله بن إدريس سمعت شعبة يقول : ولأن يفعل الرجل بالزنا خير له من أن يروي عن أبان .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 125,
+        "n_scientist_id": 110788
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا محمد بن أحمد بن حماد ، قال : قال عبد الله بن أحمد : سمعت أبي يقول : قال عباد بن عباد المهلبي : أتيت شعبة أنا وحماد بن زيد ، وكلمته في أبان بن أبي عياش ، فقال له : يا أبا بسطام ، تمسك عنه ، فلقيه بعد ذلك ، فقال : ما أراني يسعني السكوت عنه .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 130,
+        "n_scientist_id": 110920
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا الجنيدي ، حدثنا البخاري ، قال : هو أبان بن أبي عياش بن فيروز يقول مولى عبد القيس ، كان شعبة سيئ الرأي فيه .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 131,
+        "n_scientist_id": 110899
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "سمعت ابن حماد يقول : قال البخاري : أبان بن عياش هو أبان بن فيروز أبو إسماعيل البصري ، عن أنس كان شعبة سيئ الراي فيه .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 132,
+        "n_scientist_id": 110899
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "قال الشيخ : حدثت عن محمد بن توبة ، عن يزيد بن هارون ، قال : قال شعبة إزاري وحماري في المساكين إن أبان يكذب ، ثم قال بعد : حدثنا أبان ، عن إبراهيم ، عن علقمة ، عن عبد الله : أن النبي - صلى الله عليه وسلم - أوتر بعدما ركع ، قال : فقلت له : أتقول في أبان ما قلت وتحدث عنه ، قال : اسكت ، فإني لم أصب هذا الحديث إلا عنده .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 133,
+        "n_scientist_id": 110847
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "حدثنا ابن حماد ، حدثنا عبد الله بن أحمد سمعت أبي يقول : أبان بن أبي عياش ، متروك الحديث ، ترك الناس حديثه منذ دهر من الدهر ، كان وكيع إذا أتى على حديث أبان بن أبي عياش يقول : رجل ولا يسميه استضعافا له .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 134,
+        "n_scientist_id": 110587
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "وكيع بن الجراح",
+        "quote_text": "حدثنا ابن حماد ، حدثنا عبد الله بن أحمد سمعت أبي يقول : أبان بن أبي عياش ، متروك الحديث ، ترك الناس حديثه منذ دهر من الدهر ، كان وكيع إذا أتى على حديث أبان بن أبي عياش يقول : رجل ولا يسميه استضعافا له .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 134,
+        "n_scientist_id": 113161
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "حدثنا ابن أبي عصمة ، حدثنا أبو طالب أحمد بن حميد ، سمعت أحمد بن حنبل يقول : لا يكتب عن أبان بن أبي عياش ، قلت : أبان كان له هوى ، قال : كان منكر الحديث .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 135,
+        "n_scientist_id": 110591
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "معاوية بن يحيى الصدفي",
+        "quote_text": "حدثنا ابن حماد ، حدثنا معاوية بن يحيى ، قال : أبان ضعيف .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 136,
+        "n_scientist_id": 110789
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "حدثنا ابن حماد ، حدثنا العباس سمعت يحيى يقول : قال لي عفان ، قال لي أبو عوانة : جمعت أحاديث الحسن عن الناس ، ثم أتيت بها أبان بن أبي عياش ، فحدثني بها . قال يحيى : وأبان ، متروك الحديث ، وفي موضع آخر قال : سمعت يحيى يقول : سمعت عفان يقول : سمعت أبا عوانة يقول : كنت لا أسمع حديثا بالبصرة عن الحسن إلا جئت به إلى أبان بن أبي عياش ، فحدثني به عن الحسن حتى جمعت منه مصحفا ، قال عفان : وكان أبو عوانة لا يحدث عن أبان . حدثنا الجنيدي ، حدثنا البخاري حدثني يحيى بن معين ، عن عفان ، عن أبي عوانة بهذه القصة إلى قوله : فحدثني بها ، وزاد فما أستحل أن أروي عنه شيئا",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 137,
+        "n_scientist_id": 110613
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "حدثنا ابن حماد ، حدثنا العباس سمعت يحيى يقول : قال لي عفان ، قال لي أبو عوانة : جمعت أحاديث الحسن عن الناس ، ثم أتيت بها أبان بن أبي عياش ، فحدثني بها . قال يحيى : وأبان ، متروك الحديث ، وفي موضع آخر قال : سمعت يحيى يقول : سمعت عفان يقول : سمعت أبا عوانة يقول : كنت لا أسمع حديثا بالبصرة عن الحسن إلا جئت به إلى أبان بن أبي عياش ، فحدثني به عن الحسن حتى جمعت منه مصحفا ، قال عفان : وكان أبو عوانة لا يحدث عن أبان . حدثنا الجنيدي ، حدثنا البخاري حدثني يحيى بن معين ، عن عفان ، عن أبي عوانة بهذه القصة إلى قوله : فحدثني بها ، وزاد فما أستحل أن أروي عنه شيئا",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 137,
+        "n_scientist_id": 110833
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عفان بن مسلم الصفار",
+        "quote_text": "حدثنا ابن حماد ، حدثني عبد الله بن أحمد ، قال : قال أبي : قال عفان : أول من أهلك أبان بن أبي عياش أبو عوانة جمع أحاديث الحسن عامته ، فجاء به إلى أبان ، فقرأه عليه",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 138,
+        "n_scientist_id": 116693
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "حدثنا الجنيدي ، حدثنا البخاري ، حدثنا يحيى بن معين ، عن عفان ، عن أبي إسحاق ، أنه لما مات الحسن اشتهيت كلاما جمعت من أصحاب الحسن ، فأتيت أبان بن أبي عياش فقرأه علي عن الحسن ، فما استحل أن أروي عنه شيئا",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 139,
+        "n_scientist_id": 110833
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "كتب إلي محمد بن علي بن بحر البرتي ، حدثنا عمرو بن علي : كان يحيى وعبد الرحمن لا يحدثان عن أبان بن أبي عياش .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 61",
+        "say_id": 141,
+        "n_scientist_id": 111291
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "كتب إلي محمد بن علي بن بحر البرتي ، حدثنا عمرو بن علي : كان يحيى وعبد الرحمن لا يحدثان عن أبان بن أبي عياش .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 61",
+        "say_id": 141,
+        "n_scientist_id": 110697
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الجوزجاني",
+        "quote_text": "سمعت ابن حماد يقول : قال السعدي : أبان بن أبي عياش ساقط .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 61",
+        "say_id": 142,
+        "n_scientist_id": 110674
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "النسائي",
+        "quote_text": "وقال النسائي : أبان بن أبي عياش ، متروك الحديث .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 62",
+        "say_id": 143,
+        "n_scientist_id": 117641
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "إبراهيم بن طهمان",
+        "quote_text": "سمعت محمد بن الرومي النيسابوري يقول : جاء رجل إلى إبراهيم بن طهمان ، وأظنه ذكره ، عن أحمد بن حفص ، عن أبيه سأله أن يخرج له شيئا ، فأخرج إليه حديث أبان بن أبي عياش ، فقال له الرجل : أبان ضعيف ، فقال له إبراهيم : تراه أضعف منك ؟ !",
+        "citation": "الكامل في الضعفاء، ج 2، ص 64",
+        "say_id": 145,
+        "n_scientist_id": 112077
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا عبد الرحمن قال : ذكره أبي ، نا القاسم بن محمد بن الحارث المروزي ، أخبرنا عبدان - يعني : عبد الله بن عثمان بن جبلة بن أبي رواد - ، قال : سمعت أبي يقول : سمعت شعبة يقول : لولا الحياء ما صليت على أبان - يعني : ابن أبي عياش - عندما مات",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 1، ص 134",
+        "say_id": 147,
+        "n_scientist_id": 111485
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا عبد الرحمن ، نا محمد بن سعيد المقرئ قال : سمعت عبد الرحمن بن الحكم بن بشير قال : سمعت بهز بن أسد وسأله جرير عن أبان بن أبي عياش فذكر عن شعبة قال : كتبت حديث الحسن وحديث الحسن عن أنس فدفعتها إليه فقرأها علي .",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 1، ص 134",
+        "say_id": 148,
+        "n_scientist_id": 110922
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا عبد الرحمن ، نا محمد بن يحيى ، أخبرني الحسن بن شعيب قال : سمعت يزيد بن هارون يقول : قال شعبة : لأن أرتكب سبعين كبيرة أحب إلي من أن أحدث عن أبان بن أبي عياش .",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 1، ص 134",
+        "say_id": 149,
+        "n_scientist_id": 110847
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا عبد الرحمن ، نا أحمد بن سلمة النيسابوري ، نا محمد بن أبان - يعني : البلخي - قال : سمعت وكيعا يقول : ذكر شعبة أبان بن أبي عياش فأي شيء لقي منه",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 1، ص 134",
+        "say_id": 150,
+        "n_scientist_id": 111332
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الوضاح بن عبد الله اليشكري",
+        "quote_text": "حدثنا عبد الرحمن ، نا عمر بن شبة النميري ، نا موسى بن إسماعيل ، نا أبو عوانة قال : أتيت أبان بن عياش بكتاب فيه حديث من حديثه وفي أسفل الكتاب حديث رجل من أهل واسط فقرأه علي أجمع",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 295",
+        "say_id": 151,
+        "n_scientist_id": 111179
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "علي بن مسهر القرشي",
+        "quote_text": "حدثنا عبد الرحمن ، حدثني أبي ، حدثني سويد بن سعيد قال : سمعت علي بن مسهر يقول : سمعت أنا وحمزة الزيات من أبان بن أبي عياش سماعا كثيرا ، فلقيت حمزة فأخبرني أنه رأى النبي صلى الله عليه وسلم في المنام ، فعرض عليه ما سمعنا من أبان ، فلم يعرف منها إلا شيئا يسيرا ، فتركنا الحديث عنه",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 295",
+        "say_id": 152,
+        "n_scientist_id": 113640
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "حدثنا عبد الرحمن ، نا محمد بن حمويه بن الحسن قال : سمعت أبا طالب قال : قال أحمد - يعني : ابن حنبل - : لا تكتب عن أبان بن عياش شيئا . قلت : كان له هوى ؟ قال : كان منكر الحديث",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 153,
+        "n_scientist_id": 110591
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى القطان",
+        "quote_text": "حدثنا عبد الرحمن ، نا علي بن الحسين قال : سمعت أبا حفص - يعني : عمرو بن علي الصيرفي - يقول : كان يحيى وعبد الرحمن لا يحدثان عن أبان بن أبي عياش",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 154,
+        "n_scientist_id": 111291
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "عبد الرحمن بن مهدي",
+        "quote_text": "حدثنا عبد الرحمن ، نا علي بن الحسين قال : سمعت أبا حفص - يعني : عمرو بن علي الصيرفي - يقول : كان يحيى وعبد الرحمن لا يحدثان عن أبان بن أبي عياش",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 154,
+        "n_scientist_id": 110697
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "حدثنا عبد الرحمن ، أنا ابن أبي خيثمة فيما كتب إلي قال : سمعت يحيى بن معين يقول : أبان بن أبي عياش ليس حديثه بشيء",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 155,
+        "n_scientist_id": 110571
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو حاتم الرازي",
+        "quote_text": "سمعت أبي يقول : أبان بن أبي عياش متروك الحديث ، وكان رجلا صالحا لكن بلي بسوء الحفظ",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 156,
+        "n_scientist_id": 110607
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أبو زرعة الرازي",
+        "quote_text": "سئل أبو زرعة عن أبان بن أبي عياش فقال : بصري متروك حديثه ، ولم يقرأ علينا حديثه ، فقيل له : كان يتعمد الكذب ؟ قال : لا ، كان يسمع الحديث من أنس وشهر بن حوشب ومن الحسن ، فلا يميز [بينهم",
+        "citation": "الجرح والتعديل لابن أبي حاتم، ج 2، ص 296",
+        "say_id": 157,
+        "n_scientist_id": 110585
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "حفص بن عبد الله بن راشد النيسابوري",
+        "quote_text": "وفي كتاب \" ابن عدي \" : جاء حفص أبو أحمد إلى إبراهيم بن طهمان أن يخرج له شيئا فأخرج له حديث أبان فقال له : أبان ضعيف ، فقال له إبراهيم : تراه أضعف منك .",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 170",
+        "say_id": 111272,
+        "n_scientist_id": 274680
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن عدي",
+        "quote_text": "قال الشيخ : وأبان بن أبي عياش له روايات غير ما ذكرت ، وعامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وقد حدث عنه كما ذكرته الثوري ، ومعمر ، وابن جريج ، وإسرائيل ، وحماد بن سلمة ، وغيرهم ممن لم نذكرهم ، وأرجو أنه ممن لا يتعمد الكذب إلا أن يشبه عليه ويغلط ، وعامة ما أتي أبان من جهة الرواة لا من جهته ، لأن أبان روى عنه قوم مجهولون ، بما أنه فيه ضعف ، وهو إلى الضعف أقرب منه إلى الصدق ، كما قال شعبة",
+        "citation": "الكامل في الضعفاء، ج 2، ص 67",
+        "say_id": 111275,
+        "n_scientist_id": 143269
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "قال الشيخ : وأبان بن أبي عياش له روايات غير ما ذكرت ، وعامة ما يرويه لا يتابع عليه ، وهو بين الأمر في الضعف ، وقد حدث عنه كما ذكرته الثوري ، ومعمر ، وابن جريج ، وإسرائيل ، وحماد بن سلمة ، وغيرهم ممن لم نذكرهم ، وأرجو أنه ممن لا يتعمد الكذب إلا أن يشبه عليه ويغلط ، وعامة ما أتي أبان من جهة الرواة لا من جهته ، لأن أبان روى عنه قوم مجهولون ، بما أنه فيه ضعف ، وهو إلى الضعف أقرب منه إلى الصدق ، كما قال شعبة",
+        "citation": "الكامل في الضعفاء، ج 2، ص 67",
+        "say_id": 111275,
+        "n_scientist_id": 125287
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أحمد بن حنبل",
+        "quote_text": "قال أحمد : متروك",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 41",
+        "say_id": 151173,
+        "n_scientist_id": 111213
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "متروك",
+        "citation": "تقريب التهذيب، ج 1، ص 103",
+        "say_id": 151174,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "وقال عثمان بن أبي شيبة وغيره ، عن عبد الله بن إدريس : قلت لشعبة : ما قولك في مهدي بن ميمون ؟ قال : ثقة ، قلت : فإنه حدثني عن سلم العلوي أنه رأى أبان بن أبي عياش يكتب عند أنس ، قال : سلم العلوي الذي كان يرى الهلال قبل الناس بليلتين !",
+        "citation": "تهذيب الكمال، ج 2، ص 20",
+        "say_id": 57,
+        "n_scientist_id": 110788
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "مالك بن دينار الناجي",
+        "quote_text": "وقال إسحاق بن أبي إسرائيل ، عن سفيان بن عيينة : كان مالك بن دينار يقول : كان أبان بن أبي عياش طاوس القراء",
+        "citation": "تهذيب الكمال، ج 2، ص 23",
+        "say_id": 72,
+        "n_scientist_id": 111027
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "مالك بن دينار الناجي",
+        "quote_text": "وقال مالك بن دينار : أبان بن أبي عياش طاووس القراء",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 84,
+        "n_scientist_id": 143316
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "أيوب السختياني",
+        "quote_text": "وقال أيوب : ما زلنا نعرفه بالخير منذ دهر",
+        "citation": "تهذيب التهذيب، ج 1، ص 55",
+        "say_id": 85,
+        "n_scientist_id": 125736
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "البزار",
+        "quote_text": "وفي \" إيضاح الإشكال \" لابن سعيد حافظ مصر : قال البزار : إني لأستحيي من الله عز وجل أن أقول إن أبان بن أبي عياش وصالحا المري كذابان ، قال عبد الغني : وهو أبان بن فيروز ، وهو أبو الأغر الذي يروي عنه الثوري",
+        "citation": "إكمال تهذيب الكمال، ج 1، ص 169",
+        "say_id": 115,
+        "n_scientist_id": 111181
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "شعبة بن الحجاج",
+        "quote_text": "حدثنا زكريا الساجي ، حدثني بعض أصحابنا ، حدثنا محمد بن العلاء ، حدثنا عبد الله بن إدريس ، قلت لشعبة : حدثنا مهدي بن ميمون ، عن سلم العلوي ، قال : رأيت أبان بن أبي عياش يكتب عند أنس بن مالك بالليل ، فقال شعبة : سلم العلوي يرى الهلال قبل الناس بليلتين .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 57",
+        "say_id": 127,
+        "n_scientist_id": 110788
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "سلم بن قيس العلوي",
+        "quote_text": "حدثنا محمد بن عمر بن العلاء ، حدثنا أبو الربيع الزهراني ، حدثنا حماد بن زيد ، حدثنا سلم العلوي ، قال : رأيت أبان بن أبي عياش عند أنس بن مالك عند السراج في سكرجة .",
+        "citation": "الكامل في الضعفاء، ج 2، ص 58",
+        "say_id": 128,
+        "n_scientist_id": 111110
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "علي بن مسهر القرشي",
+        "quote_text": "حدثت عن سويد الأنباري ، عن علي بن مسهر ، قال : سمعت أنا ، وحمزة الزيات ، عن أبان بن أبي عياش ، عن النبي - صلى الله عليه وسلم - نحوا من ألف ، قال حمزة : فرأيت النبي - صلى الله عليه وسلم - في المنام فعرضتها عليه ، فما عرف منها إلا حديثا أو نحو هذا",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 140,
+        "n_scientist_id": 113640
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "حمزة الزيات",
+        "quote_text": "حدثت عن سويد الأنباري ، عن علي بن مسهر ، قال : سمعت أنا ، وحمزة الزيات ، عن أبان بن أبي عياش ، عن النبي - صلى الله عليه وسلم - نحوا من ألف ، قال حمزة : فرأيت النبي - صلى الله عليه وسلم - في المنام فعرضتها عليه ، فما عرف منها إلا حديثا أو نحو هذا",
+        "citation": "الكامل في الضعفاء، ج 2، ص 59",
+        "say_id": 140,
+        "n_scientist_id": 223483
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "مالك بن دينار الناجي",
+        "quote_text": "حدثنا محمد بن جعفر الإمام ، قال : قيل لإسحاق بن أبي إسرائيل : حدثكم سفيان بن عيينة ، قال : كان مالك بن دينار يقول لأبان بن أبي عياش : طاوس القراء",
+        "citation": "الكامل في الضعفاء، ج 2، ص 63",
+        "say_id": 144,
+        "n_scientist_id": 111027
+      },
+      {
+        "tab_key": "sch315035",
+        "scholar_name": "متروك",
+        "quote_text": "قال الألباني في السلسلة الصحيحة: «وأبان - هو ابن أبي عياش - متروك» [ح 1930]",
+        "citation": null,
+        "say_id": null,
+        "n_scientist_id": null
+      },
+      {
+        "tab_key": "sch315075",
+        "scholar_name": "متروك",
+        "quote_text": "قال الأعظمي في الجامع الكامل: «رواه يحيى بن آدم في كتاب الخراج (371)، وفيه أبان بن أبي عياش متروك» [ح 3986]",
+        "citation": null,
+        "say_id": null,
+        "n_scientist_id": null
+      },
+      {
+        "tab_key": "sch315075",
+        "scholar_name": "متروك الحديث",
+        "quote_text": "قال الأعظمي في الجامع الكامل: «ولكن أبان بن أبي عياش متروك الحديث كما قال الإمام أحمد» [ح 4521]",
+        "citation": "مستند الحكم: الإمام أحمد",
+        "say_id": null,
+        "n_scientist_id": null
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 398,
+        "name_ar": "أبي بن كعب بن قيس بن عبيد بن زيد بن معاوية بن عمرو وهو حديلة ، وهو اسم أمه ، ويقال لبني عمرو هذا بنو حديلة وهو ابن مالك بن النجار ، واسمه تيم اللات ، ويقال : تيم الله بن ثعلبة بن عمرو بن الخزرج الأكبر",
+        "kunyah": "أبو المنذر ، ويقال: أبو الطفيل",
+        "rank_ibn_hajar": "من فضلاء الصحابة",
+        "rank_dhahabi": "بدري",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 22587,
+        "name_ar": "أحد الصحابة",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 822,
+        "name_ar": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار",
+        "kunyah": "أبو حمزة ، أبو النضر ، أبو ثمامة",
+        "rank_ibn_hajar": "صحابي مشهور",
+        "rank_dhahabi": "الصحابي",
+        "narrations_in_relation": 69
+      },
+      {
+        "rawy_id": 128,
+        "name_ar": "إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربيعة بن ذهل بن ربيعة بن ذهل بن سعد بن مالك بن النخع",
+        "kunyah": "أبو عمران",
+        "rank_ibn_hajar": "ثقة إلا أنه يرسل كثيرا",
+        "rank_dhahabi": "وكان عجبا في الورع ، والخير متوقيا للشهرة ، رأسا في العلم",
+        "narrations_in_relation": 13
+      },
+      {
+        "rawy_id": 1389,
+        "name_ar": "الحسن بن أبي الحسن : يسار",
+        "kunyah": "أبو سعيد",
+        "rank_ibn_hajar": "ثقة فقيه ، فاضل مشهور ، وكان يرسل كثيرا ويدلس",
+        "rank_dhahabi": "كبير الشأن ، رفيع الذكر ، رأسا في العلم والعمل",
+        "narrations_in_relation": 12
+      },
+      {
+        "rawy_id": 100241,
+        "name_ar": "الحكم بن حيان المحاربي",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4468,
+        "name_ar": "العلاء بن زياد بن مطر بن شريح",
+        "kunyah": "أبو نصر",
+        "rank_ibn_hajar": "أحد العباد ثقة",
+        "rank_dhahabi": "وكان عابدا قانتا بكاء",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 6347,
+        "name_ar": "المنذر بن مالك بن قطعة",
+        "kunyah": "أبو نضرة",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "فصيح بليغ مفوه ثقة ، يخطئ",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 882,
+        "name_ar": "باذام ، ويقال : باذان",
+        "kunyah": "أبو صالح",
+        "rank_ibn_hajar": "ضعيف مدلس",
+        "rank_dhahabi": "قال أبو حاتم وغيره : لا يحتج به ، عامة ما عنده تفسير",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 100768,
+        "name_ar": "بعضهم",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 981,
+        "name_ar": "بكر بن عمرو ، ويقال : ابن قيس",
+        "kunyah": "أبو الصديق",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 1098,
+        "name_ar": "جابر بن يزيد بن الحارث بن عبد يغوث بن كعب بن الحارث بن معاوية بن وائل بن مرئي بن جعفى",
+        "kunyah": "أبو عبد الله , ويقال : أبو يزيد ، ويقال : أبو محمد ، وقال ابن عدي : أبو زيد",
+        "rank_ibn_hajar": "ضعيف رافضي",
+        "rank_dhahabi": "من أكبر علماء الشيعة ، وثقه شعبة فشذ ، وتركه الحفاظ ، قال أبو داود : ليس في كتابي له شيء سوى حديث السهو",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 106728,
+        "name_ar": "جعفر بن زيد",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 15627,
+        "name_ar": "جيلان بن فروة ، أو : ابن أبي فروة",
+        "kunyah": "أبو الجلد",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 1819,
+        "name_ar": "خليد بن عبد الله",
+        "kunyah": "أبو سليمان",
+        "rank_ibn_hajar": "صدوق يرسل",
+        "rank_dhahabi": "وثق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100052,
+        "name_ar": "رجل",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 2070,
+        "name_ar": "زرارة بن أوفى",
+        "kunyah": "أبو حاجب",
+        "rank_ibn_hajar": "ثقة ، عابد",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2142,
+        "name_ar": "زياد بن صبيح",
+        "kunyah": "أبو مريم",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2155,
+        "name_ar": "زياد بن كليب",
+        "kunyah": "أبو معشر",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "حافظ متقن",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 15177,
+        "name_ar": "سعد بن مسعود",
+        "kunyah": "أبو مسعود",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2436,
+        "name_ar": "سعيد بن المسيب بن حزن بن أبي وهب بن عمرو بن عائذ بن عمران بن مخزوم",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "أحد العلماء الأثبات الفقهاء الكبار",
+        "rank_dhahabi": "الإمام ، أحد الأعلام ، وسيد التابعين ، ثقة ، حجة ، فقيه ، رفيع الذكر ، رأس في العلم والعمل",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2343,
+        "name_ar": "سعيد بن جبير بن هشام",
+        "kunyah": "أبو محمد ، ويقال: أبو عبد الله",
+        "rank_ibn_hajar": "ثقة ثبت فقيه ، وروايته عن عائشة وأبي موسى ونحوهما مرسلة",
+        "rank_dhahabi": "أحد الأعلام",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 104109,
+        "name_ar": "سلام",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 13550,
+        "name_ar": "سليم بن قيس",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2629,
+        "name_ar": "سليمان بن قيس",
+        "kunyah": null,
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة قديم",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2819,
+        "name_ar": "شهر بن حوشب",
+        "kunyah": "أبو سعيد ، ويقال : أبو عبد الله ، ويقال : أبو عبد الرحمن ، ويقال : أبو الجعد",
+        "rank_ibn_hajar": "صدوق , كثير الإرسال والأوهام",
+        "rank_dhahabi": "روى شبابة عن شعبة : لقيت شهرا فلم أعتد به ، وقال النسائي : ليس بالقوي . ووثقه أحمد وابن معين . وقال أبو حاتم : ليس بدون أبي الزبير",
+        "narrations_in_relation": 8
+      },
+      {
+        "rawy_id": 2986,
+        "name_ar": "طريف بن مجالد",
+        "kunyah": "أبو تميمة",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "وثق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3667,
+        "name_ar": "عبد الله بن زيد بن عمرو ، ويقال : ابن عامر بن ناتل بن مالك بن عبيد بن علقمة بن سعد بن كثير بن غالب بن عدي بن بيهس بن طرود بن قدامة بن جرم بن ربان بن حلوان بن عمران بن الحاف بن قضاعة",
+        "kunyah": "أبو قلابة",
+        "rank_ibn_hajar": "ثقة فاضل ، كثير الإرسال",
+        "rank_dhahabi": "من أئمة التابعين",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 4458,
+        "name_ar": "عكرمة",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة ثبت عالم بالتفسير ، لم يثبت تكذيبه عن ابن عمر ، ولا تثبت عنه بدعة",
+        "rank_dhahabi": "ثبت لكنه إباضي ، يرى السيف",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 4677,
+        "name_ar": "عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد الله بن قرط بن رزاح بن عدي بن كعب بن لؤي بن غالب",
+        "kunyah": "أبو حفص",
+        "rank_ibn_hajar": "أمير المؤمنين مشهور جم المناقب",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100054,
+        "name_ar": "عمن",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100076,
+        "name_ar": "غيره",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5410,
+        "name_ar": "مجاهد بن جبر ، ويقال : ابن جبير ، والأول أصح",
+        "kunyah": "أبو الحجاج ، وقيل : أبو محمد",
+        "rank_ibn_hajar": "ثقة ، إمام في التفسير وفي العلم",
+        "rank_dhahabi": "إمام في القراءة والتفسير ، حجة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5657,
+        "name_ar": "محمد بن أبي عمرة : سيرين",
+        "kunyah": "أبو بكر",
+        "rank_ibn_hajar": "ثقة ثبت عابد كبير القدر ، كان لا يرى الرواية بالمعنى",
+        "rank_dhahabi": "أحد الأعلام ، ثقة حجة ، كبير العلم ، ورع ، بعيد الصيت",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5826,
+        "name_ar": "محمد بن علي بن الحسين بن علي بن أبي طالب",
+        "kunyah": "أبو جعفر",
+        "rank_ibn_hajar": "ثقة فاضل",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 6390,
+        "name_ar": "مورق بن مشمرج بن رفاعة بن بدر بن ضبيعة بن عجل بن لجيم بن صعب بن علي بن بكر بن وائل ، ويقال: مورق بن عبد الله",
+        "kunyah": "أبو المعتمر",
+        "rank_ibn_hajar": "ثقة عابد",
+        "rank_dhahabi": "ثقة عابد مجاهد بار",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 6509,
+        "name_ar": "نافع",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة ثبت فقيه مشهور",
+        "rank_dhahabi": "من أئمة التابعين وأعلامهم",
+        "narrations_in_relation": 1
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 16363,
+        "name_ar": "أبان بن المحبر",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 59,
+        "name_ar": "إبراهيم بن طهمان بن شعبة",
+        "kunyah": "أبو سعيد ، وقيل : أبو عمرو",
+        "rank_ibn_hajar": "ثقة يغرب ، تكلم فيه للإرجاء ، ويقال : رجع عنه",
+        "rank_dhahabi": "من أئمة الإسلام وفيه إرجاء",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 95,
+        "name_ar": "إبراهيم بن محمد بن أبي يحيى: سمعان ، وقد ينسب إلى جده ، ومنهم من قال فيه : إبراهيم بن محمد بن أبي عطاء",
+        "kunyah": "أبو إسحاق ، وقيل : أبو الزينب",
+        "rank_ibn_hajar": "متروك",
+        "rank_dhahabi": "قال البخاري : جهمي تركه ابن المبارك والناس ، وقال أحمد : قدري معتزلي جهمي كل بلاء فيه ، وقال يحيى القطان : كذاب",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 96,
+        "name_ar": "إبراهيم بن محمد بن الحارث بن أسماء بن خارجة بن حصن بن حذيفة بن بدر بن عمرو بن جؤية بن لوذان بن ثعلبة بن عدي بن فزارة بن ذبيان بن بغيض بن ريث بن غطفان بن سعد بن قيس عيلان بن مضر بن نزار بن معد بن عدنان",
+        "kunyah": "أبو إسحاق",
+        "rank_ibn_hajar": "ثقة حافظ ، له تصانيف",
+        "rank_dhahabi": "قال أبو حاتم : ثقة مأمون إمام",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 684,
+        "name_ar": "إسماعيل بن عياش بن سليم",
+        "kunyah": "أبو عتبة",
+        "rank_ibn_hajar": "صدوق في روايته عن أهل بلده ، مخلط في غيرهم",
+        "rank_dhahabi": "عالم الشاميين",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 1829,
+        "name_ar": "الخليل بن مرة",
+        "kunyah": null,
+        "rank_ibn_hajar": "ضعيف",
+        "rank_dhahabi": "قال أبو حاتم : ليس بقوي ، كان أحد الصالحين",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5129,
+        "name_ar": "القاسم بن أبي أيوب : بهرام",
+        "kunyah": "أبو همدان",
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "وثق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 13785,
+        "name_ar": "المفضل بن صدقة بن سعيد",
+        "kunyah": "أبو حماد",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 1153,
+        "name_ar": "جعفر بن سليمان",
+        "kunyah": "أبو سليمان",
+        "rank_ibn_hajar": "صدوق زاهد ، لكنه كان يتشيع",
+        "rank_dhahabi": "ثقة فيه شيء مع كثرة علومه ، قيل : كان أميا ، وهو من زهاد الشيعة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 1620,
+        "name_ar": "حماد بن سلمة بن دينار",
+        "kunyah": "أبو سلمة.",
+        "rank_ibn_hajar": "ثقه عابد ، أثبت الناس في ثابت ، وتغير حفظه بآخره",
+        "rank_dhahabi": "أحد الأعلام ، ثقة صدوق يغلط ، وليس في قوة مالك.",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 1743,
+        "name_ar": "خالد بن عبد الله بن عبد الرحمن بن يزيد.",
+        "kunyah": "أبو الهيثم ، ويقال: أبو محمد.",
+        "rank_ibn_hajar": "ثقة ثبت.",
+        "rank_dhahabi": "أحد العلماء ، ثقة ، عابد.",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2041,
+        "name_ar": "زائدة بن قدامة",
+        "kunyah": "أبو الصلت",
+        "rank_ibn_hajar": "ثقة ثبت ، صاحب سنة",
+        "rank_dhahabi": "ثقة حجة ، صاحب سنة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 2141,
+        "name_ar": "زياد بن سعد بن عبد الرحمن",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "ثقة ثبت",
+        "rank_dhahabi": "ثقة ، وثبت في الزهري",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 2386,
+        "name_ar": "سعيد بن عامر",
+        "kunyah": "أبو محمد",
+        "rank_ibn_hajar": "ثقة صالح",
+        "rank_dhahabi": "أحد الأعلام ، قال يحيى القطان : هو شيخ البصرة منذ أربعين سنة ، قال ابن معين : ثقة مأمون",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2472,
+        "name_ar": "سفيان بن سعيد بن مسروق",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة حافظ , فقيه عابد ، إمام حجة",
+        "rank_dhahabi": "أحد الأعلام علما وزهدا",
+        "narrations_in_relation": 15
+      },
+      {
+        "rawy_id": 2987,
+        "name_ar": "طعمة بن عمرو",
+        "kunyah": null,
+        "rank_ibn_hajar": "صدوق عابد",
+        "rank_dhahabi": "قال أبو حاتم : صالح الحديث",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3447,
+        "name_ar": "عبد الرزاق بن همام بن نافع",
+        "kunyah": "أبو بكر",
+        "rank_ibn_hajar": "ثقة حافظ مصنف شهير ، عمي في آخر عمره فتغير ، وكان يتشيع",
+        "rank_dhahabi": "الحافظ ، أحد الأعلام ، صنف التصانيف",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 3480,
+        "name_ar": "عبد العزيز بن عبد الصمد",
+        "kunyah": "أبو عبد الصمد",
+        "rank_ibn_hajar": "ثقة حافظ",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100733,
+        "name_ar": "عبد الله بن سليمان",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 3712,
+        "name_ar": "عبد الله بن شوذب",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "صدوق عابد",
+        "rank_dhahabi": "وثقه جماعة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4035,
+        "name_ar": "عبد الملك بن عبد العزيز بن جريج",
+        "kunyah": "أبو الوليد ، وأبو خالد",
+        "rank_ibn_hajar": "ثقة فقيه فاضل ، وكان يدلس ويرسل",
+        "rank_dhahabi": "الفقيه ، أحد الأعلام ، قال ابن عيينة : سمعته يقول : ما دون العلم تدويني أحد ، وكان يبيح المتعة ويفعلها",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4592,
+        "name_ar": "علي بن مسهر بن علي بن عمير بن عاصم بن عبيد بن مسهر",
+        "kunyah": "أبو الحسن",
+        "rank_ibn_hajar": "ثقة له غرائب بعد ما أضر",
+        "rank_dhahabi": "وكان فقيها محدثا ثقة",
+        "narrations_in_relation": 2
+      },
+      {
+        "rawy_id": 4705,
+        "name_ar": "عمر بن عبد الرحمن بن قيس",
+        "kunyah": "أبو حفص",
+        "rank_ibn_hajar": "صدوق وكان يحفظ وقد عمي",
+        "rank_dhahabi": "الحافظ ، قال أحمد : ما به بأس",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 4767,
+        "name_ar": "عمران بن داور",
+        "kunyah": "أبو العوام",
+        "rank_ibn_hajar": "صدوق يهم ورمي برأي الخوارج",
+        "rank_dhahabi": "ضعفه النسائي ، ومشاه أحمد وغيره",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 17181,
+        "name_ar": "عمرو بن جميع",
+        "kunyah": "أبو المنذر ، وقيل : أبو عثمان",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5116,
+        "name_ar": "فضيل بن عياض بن مسعود بن بشر",
+        "kunyah": "أبو علي",
+        "rank_ibn_hajar": "ثقة عابد إمام",
+        "rank_dhahabi": "ثقة رفيع الذكر",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 12667,
+        "name_ar": "مجاعة بن الزبير العتكي",
+        "kunyah": "أبو عبيدة",
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5529,
+        "name_ar": "محمد بن جحادة",
+        "kunyah": null,
+        "rank_ibn_hajar": "ثقة",
+        "rank_dhahabi": "ثقة صالح",
+        "narrations_in_relation": 4
+      },
+      {
+        "rawy_id": 5601,
+        "name_ar": "محمد بن دينار",
+        "kunyah": "أبو بكر",
+        "rank_ibn_hajar": "صدوق سيئ الحفظ ، رمي بالقدر وتغير قبل موته",
+        "rank_dhahabi": "حسنوا أمره",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5603,
+        "name_ar": "محمد بن راشد",
+        "kunyah": "أبو عبد الله ، ويقال : أبو يحيى",
+        "rank_ibn_hajar": "صدوق يهم ورمي بالقدر",
+        "rank_dhahabi": "وثقه أحمد وجماعة . وقال دحيم : يذكر بالقدر ، وعن أبي مسهر قال : كان يرى رأي الخوارج ، وكان ورعا",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100956,
+        "name_ar": "محمد بن سعد",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100073,
+        "name_ar": "محمد بن سعيد",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 7380,
+        "name_ar": "محمد بن سعيد بن غالب",
+        "kunyah": "أبو يحيى",
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "الإمام المحدث الصدوق",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5879,
+        "name_ar": "محمد بن فضيل بن غزوان بن جرير",
+        "kunyah": "أبو عبد الرحمن",
+        "rank_ibn_hajar": "صدوق عارف ، رمي بالتشيع",
+        "rank_dhahabi": "ثقة شيعي",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 5991,
+        "name_ar": "محمد بن يزيد",
+        "kunyah": "أبو سعيد ، ويقال : أبو يزيد ، ويقال : أبو إسحاق",
+        "rank_ibn_hajar": "ثقة ثبت عابد",
+        "rank_dhahabi": "حجة يعد من الأبدال",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6068,
+        "name_ar": "مروان بن معاوية بن الحارث بن أسماء بن خارجة بن عيينة بن حصن بن حذيفة بن بدر",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة حافظ ، وكان يدلس أسماء الشيوخ",
+        "rank_dhahabi": "الحافظ",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6188,
+        "name_ar": "مطعم بن المقدام بن غنيم",
+        "kunyah": null,
+        "rank_ibn_hajar": "صدوق",
+        "rank_dhahabi": "ثقة نبيل",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6279,
+        "name_ar": "معمر بن راشد",
+        "kunyah": "أبو عروة",
+        "rank_ibn_hajar": "ثقة ثبت فاضل ، إلا أن في روايته عن ثابت والأعمش وعاصم بن أبي النجود ، وهشام بن عروة شيئا ، وكذا فيما حدث به بالبصرة",
+        "rank_dhahabi": "وقال أحمد : لا تضم معمرا إلى أحد إلا وجدته يتقدمه ، كان من أطلب أهل زمانه للعلم",
+        "narrations_in_relation": 85
+      },
+      {
+        "rawy_id": 6739,
+        "name_ar": "همام بن يحيى بن دينار",
+        "kunyah": "أبو عبد الله ، ويقال : أبو بكر",
+        "rank_ibn_hajar": "ثقة ربما وهم",
+        "rank_dhahabi": "قال أحمد : هو ثبت في كل المشايخ",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 6860,
+        "name_ar": "وهيب بن الورد بن أبي الورد ، يقال اسمه : عبد الوهاب ، وقيل : وهيب ، وعبد الوهاب أخوان ، والأول أشهر",
+        "kunyah": "أبو عثمان ، ويقال : أبو أمية",
+        "rank_ibn_hajar": "ثقة عابد",
+        "rank_dhahabi": "ثقة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 100873,
+        "name_ar": "يحيى بن حميد",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 7130,
+        "name_ar": "يزيد بن هارون بن زاذي ، ويقال : زاذان بن ثابت .",
+        "kunyah": "أبو خالد .",
+        "rank_ibn_hajar": "ثقة متقن عابد .",
+        "rank_dhahabi": "قال أحمد : حافظ متقن ، وقال ابن المديني : ما رأيت أحفظ منه ، وقال العجلي : ثبت متعبد حسن الصلاة جدا ، يصلي الضحى ست عشرة ركعة ، وقد عمي .",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 11196,
+        "name_ar": "يوسف بن عطية بن ثابت",
+        "kunyah": "أبو سهل",
+        "rank_ibn_hajar": "متروك",
+        "rank_dhahabi": "ذكر له حديث وقال أنه وضعه",
+        "narrations_in_relation": 1
+      }
+    ],
+    "sources": [
+      "الجرح والتعديل لابن أبي حاتم، ج 2، ص 295",
+      "إكمال تهذيب الكمال، ج 1، ص 167",
+      "تاريخ الإسلام، ج 3، ص 807",
+      "تهذيب التهذيب، ج 1، ص 55",
+      "الكامل في الضعفاء، ج 2، ص 57",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 41",
+      "الجرح والتعديل لابن أبي حاتم، ج 1، ص 134",
+      "لسان الميزان، ج 9، ص 248",
+      "تهذيب الكمال، ج 2، ص 19",
+      "تقريب التهذيب، ج 1، ص 103"
+    ],
+    "books_of_narration": [
+      "الأحاديث المختارة",
+      "المستدرك على الصحيحين",
+      "سنن أبي داود",
+      "مسند الدارمي",
+      "سنن البيهقي الكبرى",
+      "سنن الدارقطني",
+      "مسند أحمد",
+      "مسند أبي يعلى الموصلي",
+      "مسند عبد بن حميد",
+      "مسند البزار",
+      "المطالب العالية",
+      "مصنف عبد الرزاق",
+      "مصنف ابن أبي شيبة",
+      "شرح مشكل الآثار",
+      "المعجم الكبير",
+      "المعجم الأوسط"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=8&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:45:04Z"
+  },
+  {
+    "rawy_id": 9,
+    "name_full": "أبان بن إسحاق",
+    "name_short": "أبان بن إسحاق",
+    "kunyah": null,
+    "laqab": null,
+    "nasab": "الأسدي ، الكوفي ، النحوي",
+    "tabaqah": "السادسة",
+    "residence": null,
+    "death_text": null,
+    "country_of_death": null,
+    "kinship": null,
+    "travel_countries": null,
+    "ranks": {
+      "ibn_hajar": "ثقة",
+      "dhahabi": "فيه لين"
+    },
+    "narrations_count": 12,
+    "classifications": [],
+    "jarh_wa_tadil": [
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "قال أحمد بن محمد بن القاسم بن محرز البغدادي ، عن يحيى بن معين : ليس به بأس",
+        "citation": "تهذيب الكمال، ج 2، ص 5",
+        "say_id": 158,
+        "n_scientist_id": 110850
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "العجلي",
+        "quote_text": "وقال أحمد بن عبد الله العجلي : ثقة",
+        "citation": "تهذيب الكمال، ج 2، ص 5",
+        "say_id": 159,
+        "n_scientist_id": 143264
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "يحيى بن معين",
+        "quote_text": "قال ابن معين : ليس به بأس",
+        "citation": "تهذيب التهذيب، ج 1، ص 53",
+        "say_id": 161,
+        "n_scientist_id": 110596
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "العجلي",
+        "quote_text": "وقال العجلي : ثقة",
+        "citation": "تهذيب التهذيب، ج 1، ص 53",
+        "say_id": 162,
+        "n_scientist_id": 143264
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حبان",
+        "quote_text": "وذكره ابن حبان في الثقات",
+        "citation": "تهذيب التهذيب، ج 1، ص 53",
+        "say_id": 164,
+        "n_scientist_id": 140544
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الذهبى",
+        "quote_text": "صح",
+        "citation": "لسان الميزان، ج 9، ص 248",
+        "say_id": 111276,
+        "n_scientist_id": 143422
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "ابن حجر",
+        "quote_text": "ثقة",
+        "citation": "تقريب التهذيب، ج 1، ص 103",
+        "say_id": 151176,
+        "n_scientist_id": 221280
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الأزدي",
+        "quote_text": "وقال أبو الفتح الأزدي : متروك",
+        "citation": "تهذيب الكمال، ج 2، ص 5",
+        "say_id": 160,
+        "n_scientist_id": 111057
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الأزدي",
+        "quote_text": "وأما الأزدي فقال : متروك الحديث",
+        "citation": "تهذيب التهذيب، ج 1، ص 53",
+        "say_id": 163,
+        "n_scientist_id": 111057
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الأزدي",
+        "quote_text": "تكلم فيه الأزدي بلا حجة",
+        "citation": "تقريب التهذيب، ج 1، ص 103",
+        "say_id": 165,
+        "n_scientist_id": 111057
+      },
+      {
+        "tab_key": "quotes",
+        "scholar_name": "الذهبى",
+        "quote_text": "فيه لين",
+        "citation": "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 38",
+        "say_id": 151175,
+        "n_scientist_id": 143422
+      }
+    ],
+    "teachers": [
+      {
+        "rawy_id": 822,
+        "name_ar": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن عدي بن النجار",
+        "kunyah": "أبو حمزة ، أبو النضر ، أبو ثمامة",
+        "rank_ibn_hajar": "صحابي مشهور",
+        "rank_dhahabi": "الصحابي",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 102764,
+        "name_ar": "رجل من بجيلة",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 106685,
+        "name_ar": "رجل من عرينة",
+        "kunyah": null,
+        "rank_ibn_hajar": "غير مدونة",
+        "rank_dhahabi": "غير مدونة",
+        "narrations_in_relation": 1
+      },
+      {
+        "rawy_id": 2873,
+        "name_ar": "صباح بن محمد بن أبي حازم",
+        "kunyah": null,
+        "rank_ibn_hajar": "ضعيف",
+        "rank_dhahabi": "رفع حديثين هما من قول عبد الله",
+        "narrations_in_relation": 9
+      }
+    ],
+    "students": [
+      {
+        "rawy_id": 3955,
+        "name_ar": "عبد الله بن نمير",
+        "kunyah": "أبو هشام",
+        "rank_ibn_hajar": "ثقة ، صاحب حديث من أهل السنة",
+        "rank_dhahabi": "حجة",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 5786,
+        "name_ar": "محمد بن عبيد بن أبي أمية : عبد الرحمن ، وقيل : إسماعيل",
+        "kunyah": "أبو عبدالله",
+        "rank_ibn_hajar": "ثقة يحفظ",
+        "rank_dhahabi": "كان يحفظ حديثه",
+        "narrations_in_relation": 6
+      },
+      {
+        "rawy_id": 6068,
+        "name_ar": "مروان بن معاوية بن الحارث بن أسماء بن خارجة بن عيينة بن حصن بن حذيفة بن بدر",
+        "kunyah": "أبو عبد الله",
+        "rank_ibn_hajar": "ثقة حافظ ، وكان يدلس أسماء الشيوخ",
+        "rank_dhahabi": "الحافظ",
+        "narrations_in_relation": 3
+      },
+      {
+        "rawy_id": 7182,
+        "name_ar": "يعلى بن عبيد بن أبي أمية",
+        "kunyah": "أبو يوسف .",
+        "rank_ibn_hajar": "ثقة إلا في حديثه عن الثوري ففيه لين .",
+        "rank_dhahabi": "ثقه عابد .",
+        "narrations_in_relation": 1
+      }
+    ],
+    "sources": [
+      "تهذيب الكمال، ج 2، ص 5",
+      "الكاشف في معرفة من له رواية في الكتب الستة، ج 2، ص 37",
+      "لسان الميزان، ج 9، ص 248",
+      "الجرح والتعديل لابن أبي حاتم، ج 2، ص 299",
+      "تقريب التهذيب، ج 1، ص 103",
+      "الثقات، ج 8، ص 130",
+      "تهذيب التهذيب، ج 1، ص 53"
+    ],
+    "books_of_narration": [
+      "المستدرك على الصحيحين",
+      "جامع الترمذي",
+      "مسند أحمد",
+      "مسند أبي يعلى الموصلي",
+      "مسند البزار",
+      "المطالب العالية",
+      "مصنف ابن أبي شيبة"
+    ],
+    "source_url": "https://islamicurdubooks.com/narratorsdb/rawy-details.php?rawyid=9&tab=bio&page=1",
+    "retrieved_at": "2026-12-21T12:53:52Z"
+  }
+]
