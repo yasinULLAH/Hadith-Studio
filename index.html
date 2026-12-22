@@ -129,32 +129,39 @@ html[data-theme="dark"]{
   --mark-text:#fff8dc;
 }
 *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
-html{font-size:16px;scrollbar-gutter:stable;overflow-x:clip;scroll-behavior:smooth;}
-html:has(dialog:modal),html.has-modal{overflow:hidden !important;scrollbar-gutter:auto;}
+html{font-size:16px;scroll-behavior:smooth;scroll-padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 16px);}
+@media(hover:hover) and (pointer:fine){html{scrollbar-gutter:stable;}}
 body{
-  margin:0;padding:0;min-height:100svh;overflow-x:clip;
+  margin:0;padding:0;min-height:100dvh;overflow-wrap:break-word;
   background:var(--bg);color:var(--text);font-family:var(--font-ui);
   line-height:1.58;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
-  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 20px);
+  padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px);
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 20px);
 }
+img,video,canvas{max-inline-size:100%;block-size:auto;}
+:where(a,code){overflow-wrap:anywhere;}
+h1,h2,h3{text-wrap:balance;}
+p,li{text-wrap:pretty;}
 button,input,select,textarea{font:inherit;color:inherit;}
 button{cursor:pointer;touch-action:manipulation;}
 button:disabled{opacity:.42;cursor:not-allowed;transform:none !important;}
 a{color:inherit;text-decoration:none;}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
 .hidden{display:none !important;}
+.no-fs #fullscreenAppBtn{display:none !important;}
+[dir="rtl"] #narrBackBtn .icon{transform:scaleX(-1);}
 .icon{inline-size:19px;block-size:19px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;}
 .icon-sm{inline-size:16px;block-size:16px;}
 
 .app-header{
   position:relative;z-index:20;
-  padding-top:env(safe-area-inset-top);
+  padding-top:env(safe-area-inset-top,0px);
   background:var(--surface);
   border-bottom:1px solid var(--border);
 }
 .header-inner{
-  max-width:100%;margin:0 auto;block-size:var(--header-h);
-  padding-inline:clamp(12px,2.2vw,28px);display:flex;align-items:center;justify-content:space-between;gap:10px;
+  max-width:100%;margin:0 auto;min-block-size:var(--header-h);
+  padding-inline:clamp(10px,2.2vw,28px);padding-block:6px;display:flex;align-items:center;justify-content:space-between;gap:8px;
 }
 .brand-btn{
   display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 6px;border-radius:12px;text-align:start;
@@ -225,15 +232,18 @@ a{color:inherit;text-decoration:none;}
 
 .sticky-search{
   position:relative;z-index:15;
-  margin-inline:-14px;padding:12px 14px 8px;
+  margin-inline:0;padding:8px 0 6px;
   background:transparent;
 }
 .search-box-wrap{position:relative;max-width:820px;margin:0 auto;}
 .search-row{
-  display:flex;align-items:center;gap:6px;padding:5px 7px 5px 14px;min-block-size:52px;
+  display:flex;align-items:center;gap:6px;padding-block:5px;padding-inline:12px 6px;min-block-size:52px;
   background:var(--surface);border:1px solid var(--border-strong);border-radius:28px;
   box-shadow:var(--shadow-sm);transition:border-color .18s,box-shadow .18s;
 }
+.search-lead-icon{color:var(--muted);}
+.search-submit-btn{min-block-size:38px;padding:0 16px;flex-shrink:0;}
+.search-submit-ico{display:none;}
 .search-row:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-ring),var(--shadow-sm);}
 .search-input{
   flex:1;min-inline-size:0;border:0;outline:0;background:transparent;font-size:.94rem;padding-block:4px;
@@ -242,7 +252,7 @@ a{color:inherit;text-decoration:none;}
 .search-tools{display:flex;align-items:center;gap:2px;flex-shrink:0;}
 .search-mini-btn{
   inline-size:36px;block-size:36px;border-radius:50%;border:0;background:transparent;
-  color:var(--muted);display:grid;place-items:center;transition:background .15s,color .15s;position:relative;
+  color:var(--muted);display:grid;place-items:center;transition:background .15s,color .15s;position:relative;flex-shrink:0;
 }
 .search-mini-btn:hover{background:var(--surface-2);color:var(--text);}
 .search-mini-btn.listening{background:var(--danger-soft);color:var(--danger);animation:pulseDot 1s infinite;}
@@ -253,16 +263,17 @@ a{color:inherit;text-decoration:none;}
 .suggestions{
   position:absolute;top:calc(100% + 8px);inset-inline:0;z-index:50;
   background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow-lg);
-  overflow:hidden;max-block-size:320px;overflow-y:auto;display:none;
+  overflow:hidden;max-block-size:min(320px,48dvh);overflow-y:auto;overscroll-behavior:contain;display:none;
 }
 .suggestions.open{display:block;}
 .sug-item{
   inline-size:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:11px 16px;border:0;border-bottom:1px solid var(--border);background:transparent;text-align:start;font-size:.88rem;
 }
+.sug-item > span:first-child{min-inline-size:0;overflow-wrap:break-word;}
 .sug-item:last-child{border-bottom:0;}
 .sug-item:hover,.sug-item.active{background:var(--surface-2);}
-.sug-meta{font-size:.75rem;color:var(--muted);}
+.sug-meta{font-size:.75rem;color:var(--muted);flex-shrink:0;}
 
 .quick-rail{
   display:flex;gap:7px;overflow-x:auto;padding-top:9px;padding-bottom:2px;max-width:820px;margin:0 auto;
@@ -284,15 +295,16 @@ a{color:inherit;text-decoration:none;}
 .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
 
 .active-filters-bar{
-  display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px auto 0;max-width:820px;
+  display:flex;flex-wrap:wrap;flex-wrap:balance;gap:6px;align-items:center;margin:8px auto 0;max-width:820px;
 }
 
 .overview-strip{
-  margin-top:8px;padding:16px 18px;border-radius:var(--radius-lg);border:1px solid var(--border);
+  margin-top:8px;padding:clamp(13px,2vw,18px);border-radius:var(--radius-lg);border:1px solid var(--border);
   background:var(--surface);box-shadow:var(--shadow-xs);display:flex;flex-direction:column;gap:14px;
 }
 .overview-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;}
-.overview-h1{margin:0;font-size:clamp(1.12rem,2.4vw,1.45rem);line-height:1.35;font-weight:700;letter-spacing:-.01em;}
+.overview-top > div{min-inline-size:0;}
+.overview-h1{margin:0;font-size:clamp(1.1rem,2.4vw,1.45rem);line-height:1.35;font-weight:700;letter-spacing:-.01em;}
 .overview-sub{margin:3px 0 0;color:var(--muted);font-size:.83rem;}
 .overview-actions{display:flex;gap:7px;flex-wrap:wrap;}
 .metrics-bar{
@@ -307,7 +319,7 @@ a{color:inherit;text-decoration:none;}
 .metric-lbl{font-size:.71rem;color:var(--muted);font-weight:500;}
 
 .daily-card{
-  margin-top:12px;padding:18px;border-radius:var(--radius-lg);border:1px solid var(--border);
+  margin-top:12px;padding:clamp(13px,2vw,18px);border-radius:var(--radius-lg);border:1px solid var(--border);
   border-inline-start:3.5px solid var(--brand);
   background:var(--surface);box-shadow:var(--shadow-xs);display:flex;flex-direction:column;gap:11px;
 }
@@ -323,16 +335,22 @@ a{color:inherit;text-decoration:none;}
 
 .topics-rail{
   display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
 }
 .topics-rail::-webkit-scrollbar{display:none;}
-@media(min-width:720px){
-  .topics-rail{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;}
+.topics-rail .topic-tile{scroll-snap-align:start;}
+@media(min-width:520px){
+  .topics-rail{display:grid;grid-template-columns:repeat(2,1fr);overflow:visible;}
+}
+@media(min-width:860px){
+  .topics-rail{grid-template-columns:repeat(4,1fr);}
 }
 .topic-tile{
   display:flex;align-items:center;gap:10px;padding:10px 13px;border-radius:14px;flex-shrink:0;min-inline-size:148px;
   border:1px solid var(--border);background:var(--surface);text-align:start;font-weight:600;font-size:.83rem;
   box-shadow:var(--shadow-xs);transition:transform .13s var(--ease),border-color .15s,background .15s;
 }
+.topic-tile > span:last-child{min-inline-size:0;overflow-wrap:break-word;}
 .topic-tile:hover{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-ink);transform:translateY(-1px);}
 .topic-tile:active{transform:scale(.97);}
 .topic-ico{
@@ -343,23 +361,25 @@ a{color:inherit;text-decoration:none;}
 .section-head{
   display:flex;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 10px;flex-wrap:wrap;
 }
+.section-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
 .section-title{margin:0;font-size:.98rem;font-weight:700;letter-spacing:-.01em;}
 .card{
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
-  padding:15px 16px;box-shadow:var(--shadow-xs);
+  padding:clamp(12px,1.8vw,16px);box-shadow:var(--shadow-xs);
 }
 .continue-card{
   display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
   border-inline-start:3.5px solid var(--gold);
 }
+.continue-card > div{min-inline-size:0;flex:1 1 200px;}
 .books-grid{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(256px,1fr));gap:10px;
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px;
 }
 .book-card{
-  display:flex;flex-direction:column;gap:10px;padding:15px;border-radius:var(--radius-lg);
+  display:flex;flex-direction:column;gap:10px;padding:clamp(12px,1.8vw,15px);border-radius:var(--radius-lg);
   background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-xs);
   text-align:start;transition:transform .14s var(--ease),border-color .15s,box-shadow .15s;
-  content-visibility:auto;contain-intrinsic-size:auto 134px;
+  content-visibility:auto;contain-intrinsic-size:auto 134px;min-inline-size:0;
 }
 .book-card:hover{border-color:var(--brand);box-shadow:var(--shadow-md);transform:translateY(-2px);}
 .book-card:active{transform:scale(.985);}
@@ -370,8 +390,8 @@ a{color:inherit;text-decoration:none;}
   display:grid;place-items:center;font-weight:700;font-size:.82rem;flex-shrink:0;font-variant-numeric:tabular-nums;
 }
 .book-card.empty-book .book-num-emblem{background:var(--surface-2);color:var(--muted);}
-.book-ar{font-family:var(--font-ar);font-size:1.22rem;font-weight:700;line-height:1.35;}
-.book-en{font-size:.78rem;color:var(--muted);margin-top:1px;}
+.book-ar{font-family:var(--font-ar);font-size:1.22rem;font-weight:700;line-height:1.35;overflow-wrap:break-word;}
+.book-en{font-size:.78rem;color:var(--muted);margin-top:1px;overflow-wrap:break-word;}
 .book-meta-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto;}
 .tag{
   display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:8px;
@@ -385,24 +405,25 @@ a{color:inherit;text-decoration:none;}
 .results-toolbar{
   display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0 12px;
 }
+.toolbar-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
 .select-ui{
   min-block-size:38px;padding:6px 12px;border-radius:11px;border:1px solid var(--border);background:var(--surface);font-size:.82rem;font-weight:500;
 }
 .results-list{display:flex;flex-direction:column;gap:10px;}
 .result-card{
   background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);
-  padding:16px;box-shadow:var(--shadow-xs);display:flex;flex-direction:column;gap:10px;
+  padding:clamp(13px,1.8vw,16px);box-shadow:var(--shadow-xs);display:flex;flex-direction:column;gap:10px;
   transition:border-color .15s,box-shadow .15s;
-  content-visibility:auto;contain-intrinsic-size:auto 200px;
+  content-visibility:auto;contain-intrinsic-size:auto 200px;min-inline-size:0;
 }
 .result-card:hover,.result-card.kb-active{border-color:var(--brand);box-shadow:var(--shadow-md);}
 .result-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
-.result-ref{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);}
-.result-open-btn{border:0;background:none;padding:0;text-align:start;display:block;inline-size:100%;}
-.ar-txt{font-family:var(--font-ar);font-size:var(--ar-size);line-height:2.05;direction:rtl;text-align:right;color:var(--text);}
-.ur-txt{font-family:var(--font-ur);font-size:var(--ur-size);line-height:2.0;direction:rtl;text-align:right;color:var(--text);}
-.en-txt{font-size:var(--en-size);line-height:1.68;direction:ltr;text-align:left;color:var(--text);}
-.clamp-3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
+.result-ref{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.8rem;color:var(--muted);min-inline-size:0;}
+.result-open-btn{border:0;background:none;padding:0;text-align:start;display:block;inline-size:100%;min-inline-size:0;}
+.ar-txt{font-family:var(--font-ar);font-size:var(--ar-size);line-height:2.05;direction:rtl;text-align:right;color:var(--text);overflow-wrap:break-word;}
+.ur-txt{font-family:var(--font-ur);font-size:var(--ur-size);line-height:2.0;direction:rtl;text-align:right;color:var(--text);overflow-wrap:break-word;}
+.en-txt{font-size:var(--en-size);line-height:1.68;direction:ltr;text-align:left;color:var(--text);overflow-wrap:break-word;}
+.clamp-3{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:clip;}
 mark{background:var(--mark-bg);color:var(--mark-text);padding:0 3px;border-radius:4px;}
 
 .browse-grid{display:grid;grid-template-columns:1fr;gap:8px;}
@@ -410,25 +431,57 @@ mark{background:var(--mark-bg);color:var(--mark-text);padding:0 3px;border-radiu
   display:flex;align-items:center;justify-content:space-between;gap:10px;inline-size:100%;
   padding:13px 15px;border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);
   text-align:start;transition:border-color .15s,background .15s,transform .12s;
-  content-visibility:auto;contain-intrinsic-size:auto 72px;
+  content-visibility:auto;contain-intrinsic-size:auto 72px;min-inline-size:0;
 }
+.chapter-row > div{min-inline-size:0;flex:1;overflow-wrap:break-word;}
+.chapter-row > .tag,.chapter-row > .kbd{flex-shrink:0;}
 .chapter-row:hover{border-color:var(--brand);background:var(--surface-2);}
 .chapter-row:active{transform:scale(.99);}
 .browse-item{
-  padding:15px 16px;border-radius:var(--radius-lg);border:1px solid var(--border);background:var(--surface);
+  padding:clamp(13px,1.8vw,16px);border-radius:var(--radius-lg);border:1px solid var(--border);background:var(--surface);
   display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow-xs);
-  content-visibility:auto;contain-intrinsic-size:auto 175px;
+  content-visibility:auto;contain-intrinsic-size:auto 175px;min-inline-size:0;
 }
 .browse-item:hover{border-color:var(--brand);}
 
-.narrators-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px;}
+.narrators-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,248px),1fr));gap:10px;}
 .narrator-card{
   display:flex;flex-direction:column;gap:6px;padding:14px 15px;border-radius:var(--radius-lg);
   border:1px solid var(--border);background:var(--surface);text-align:start;box-shadow:var(--shadow-xs);
-  transition:border-color .15s,transform .12s,box-shadow .15s;content-visibility:auto;contain-intrinsic-size:auto 120px;
+  transition:border-color .15s,transform .12s,box-shadow .15s;content-visibility:auto;contain-intrinsic-size:auto 120px;min-inline-size:0;
 }
 .narrator-card:hover{border-color:var(--brand);transform:translateY(-1px);box-shadow:var(--shadow-md);}
-.narrator-name-ar{font-family:var(--font-ar);font-size:1.18rem;font-weight:700;line-height:1.45;}
+.narrator-name-ar{font-family:var(--font-ar);font-size:1.18rem;font-weight:700;line-height:1.45;overflow-wrap:break-word;}
+.narr-filter-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+.inline-check-lbl{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600;cursor:pointer;}
+.col-create-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.col-create-row .input-ui{flex:1 1 180px;min-inline-size:0;}
+.col-item-chip{padding-inline-end:4px;gap:4px;}
+.col-item-open{border:0;background:none;padding:0;font-weight:600;min-inline-size:0;overflow-wrap:break-word;}
+.col-item-rm{border:0;background:transparent;padding:0;color:var(--danger);font-weight:700;inline-size:26px;block-size:26px;border-radius:50%;display:inline-grid;place-items:center;flex-shrink:0;}
+.col-item-rm:hover{background:var(--danger-soft);}
+.saved-search-inp{max-inline-size:240px;}
+.book-filter-inp{max-inline-size:230px;}
+.browse-jump-inp{max-inline-size:145px;}
+.extras-search-inp{max-inline-size:240px;}
+.isnad-search-inp{max-inline-size:210px;min-block-size:34px;padding:5px 10px;font-size:.81rem;}
+.share-canvas{inline-size:100%;max-inline-size:340px;block-size:auto;display:block;margin:0 auto;border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow-sm);}
+.share-canvas.is-story{inline-size:auto;max-inline-size:100%;max-block-size:48dvh;}
+.share-card-controls{display:flex;gap:6px;flex-wrap:wrap;}
+.share-select{min-block-size:34px;padding:4px 10px;font-size:.78rem;}
+.settings-sliders-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;}
+.reader-tabs-bar{
+  padding:8px clamp(12px,2vw,16px);border-bottom:1px solid var(--border);background:var(--surface);
+  display:flex;justify-content:space-between;align-items:center;gap:8px;flex-shrink:0;
+}
+.reader-tabs-bar .seg-tabs{flex:1;min-inline-size:0;}
+.reader-font-controls{display:flex;align-items:center;gap:5px;flex-shrink:0;}
+.reader-head-main{display:flex;align-items:center;gap:8px;min-inline-size:0;flex:1;}
+.reader-head-titles{min-inline-size:0;flex:1;}
+.reader-head-actions{display:flex;align-items:center;gap:5px;flex-shrink:0;}
+.compare-head-actions{display:flex;align-items:center;gap:6px;flex-shrink:0;flex-wrap:wrap;}
+.isnad-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;}
+.isnad-toolbar-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
 
 .saved-tabs,.seg-tabs{
   display:inline-flex;gap:3px;padding:3px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border);
@@ -444,23 +497,29 @@ mark{background:var(--mark-bg);color:var(--mark-text);padding:0 3px;border-radiu
 
 .bottom-nav{
   position:fixed;bottom:0;inset-inline:0;z-index:45;
-  padding-bottom:env(safe-area-inset-bottom);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px);
   background:color-mix(in srgb,var(--surface) 96%,transparent);
   backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
   border-top:1px solid var(--border);
   box-shadow:0 -4px 20px rgba(10,28,20,.05);
-  display:grid;grid-template-columns:repeat(5,1fr);block-size:calc(var(--nav-h) + env(safe-area-inset-bottom));
+  display:grid;grid-template-columns:repeat(5,1fr);justify-content:center;
+  min-block-size:calc(var(--nav-h) + env(safe-area-inset-bottom,0px));
+}
+@media(min-width:600px){
+  .bottom-nav{grid-template-columns:repeat(5,minmax(0,128px));}
 }
 .bnav-btn{
   border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
-  color:var(--muted);font-size:.68rem;font-weight:600;padding:6px 2px;position:relative;
+  color:var(--muted);font-size:clamp(.64rem,1.8vw,.72rem);line-height:1.2;font-weight:600;padding:6px 2px;
+  min-block-size:48px;min-inline-size:0;position:relative;white-space:nowrap;
   transition:color .15s;
 }
 .bnav-btn:active .bnav-pill{transform:scale(.88);}
 .bnav-btn.active{color:var(--brand);font-weight:700;}
 .bnav-btn.active .bnav-pill{background:var(--brand-soft);color:var(--brand);}
 .bnav-pill{
-  inline-size:52px;block-size:30px;border-radius:var(--radius-pill);
+  inline-size:min(52px,86%);block-size:30px;border-radius:var(--radius-pill);
   display:grid;place-items:center;transition:background .16s var(--ease),transform .12s;
 }
 .bnav-badge{
@@ -471,7 +530,7 @@ mark{background:var(--mark-bg);color:var(--mark-text);padding:0 3px;border-radiu
 
 dialog.app-dialog{
   margin:auto;padding:0;border:1px solid var(--border);background:var(--surface);color:var(--text);
-  box-shadow:var(--shadow-lg);max-inline-size:calc(100vw - 20px);max-block-size:90dvh;border-radius:var(--radius-xl);
+  box-shadow:var(--shadow-lg);max-inline-size:calc(100% - 20px);max-block-size:90dvh;border-radius:var(--radius-xl);
   overflow:hidden;display:none;flex-direction:column;
 }
 dialog.app-dialog[open]{display:flex;animation:dlgIn .18s var(--ease);}
@@ -479,24 +538,39 @@ dialog.app-dialog[open]{display:flex;animation:dlgIn .18s var(--ease);}
 dialog.app-dialog:modal{overscroll-behavior:contain;}
 dialog.app-dialog::backdrop{
   background:rgba(8,20,14,.52);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  overflow:hidden;overscroll-behavior:contain;
 }
-dialog.sheet-dialog{inline-size:min(600px,100vw);}
+dialog.sheet-dialog{inline-size:min(600px,100%);}
 dialog.reader-dialog,dialog.wide-dialog{
-  inline-size:100vw;block-size:100dvh;max-inline-size:100vw;max-block-size:100dvh;border-radius:0;border:0;margin:0;
+  inline-size:100%;block-size:100dvh;max-inline-size:100%;max-block-size:100dvh;border-radius:0;border:0;margin:0;
 }
-dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
+dialog.confirm-dialog{inline-size:min(400px,calc(100% - 28px));}
 .dialog-head{
   display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding:10px clamp(14px,2vw,22px);border-bottom:1px solid var(--border);background:var(--surface);flex-shrink:0;
+  padding:10px clamp(12px,2vw,22px);border-bottom:1px solid var(--border);background:var(--surface);flex-shrink:0;
 }
-.dialog-body{padding:clamp(12px,2vw,22px);overflow-y:auto;flex:1;min-block-size:0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--bg);}
+.reader-dialog > .dialog-head,.wide-dialog > .dialog-head{
+  padding-top:max(10px,env(safe-area-inset-top,0px));
+  padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px));
+}
+.dialog-body{
+  padding:clamp(12px,2vw,22px);overflow-y:auto;flex:1;min-block-size:0;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;background:var(--bg);
+}
+.reader-dialog > .dialog-body,.wide-dialog > .dialog-body{
+  padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px));
+  padding-bottom:max(16px,env(safe-area-inset-bottom,0px));
+}
 .dialog-foot{
-  display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px clamp(14px,2vw,22px) calc(10px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:10px clamp(12px,2vw,22px) max(10px,env(safe-area-inset-bottom,0px));
+  padding-inline:max(12px,env(safe-area-inset-left,0px)) max(12px,env(safe-area-inset-right,0px));
   border-top:1px solid var(--border);background:var(--surface);flex-shrink:0;
 }
-@media(max-width:839px){
+.dialog-foot .pill-btn{white-space:nowrap;}
+@media(max-width:1023px){
   dialog.sheet-dialog{
-    margin:auto 0 0;inline-size:100vw;max-inline-size:100vw;max-block-size:89dvh;
+    margin:auto 0 0;inline-size:100%;max-inline-size:100%;max-block-size:88dvh;
     border-radius:24px 24px 0 0;border-bottom:0;
   }
   dialog.sheet-dialog[open]{animation:sheetUp .22s var(--ease);}
@@ -505,7 +579,8 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
     inline-size:38px;block-size:4px;border-radius:999px;background:var(--border-strong);margin:9px auto 2px;flex-shrink:0;
   }
 }
-@media(min-width:840px){
+@media(min-width:1024px){
+  html{scroll-padding-bottom:24px;}
   body{padding-bottom:32px;}
   .bottom-nav{display:none;}
   .desktop-nav{display:flex;}
@@ -517,11 +592,11 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 
 .matn-card{
   background:var(--surface);border:1px solid var(--border);border-inline-start:3.5px solid var(--brand);
-  border-radius:var(--radius-lg);padding:18px 20px;box-shadow:var(--shadow-xs);
+  border-radius:var(--radius-lg);padding:clamp(14px,2vw,20px);box-shadow:var(--shadow-xs);
 }
 .narrator-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
 .narrator-pill{
-  display:inline-flex;align-items:center;gap:5px;min-block-size:32px;padding:4px 12px;border-radius:999px;
+  display:inline-flex;align-items:center;gap:5px;min-block-size:34px;padding:4px 12px;border-radius:999px;
   border:1px solid var(--border);background:var(--surface-2);font-size:.86rem;font-family:var(--font-ar);
   transition:border-color .15s,background .15s,transform .12s;
 }
@@ -532,29 +607,34 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 .isnad-node{
   display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
   padding:9px 13px;border-radius:12px;border:1px solid var(--border);background:var(--surface);
-  margin-inline-start:calc(min(var(--depth,0),8) * 16px);box-shadow:var(--shadow-xs);
+  margin-inline-start:calc(min(var(--depth,0),8) * 16px);box-shadow:var(--shadow-xs);min-inline-size:0;
 }
+.isnad-node > div{min-inline-size:0;}
 .isnad-node.madar{border-color:var(--gold);background:var(--gold-soft);}
 .isnad-node.root{border-color:var(--brand);background:var(--brand-soft);}
 .grade-dot{inline-size:8px;block-size:8px;border-radius:50%;display:inline-block;flex-shrink:0;}
 .grade-dot.thiqah{background:#16a34a;}.grade-dot.saduq{background:#2563eb;}.grade-dot.weak{background:#dc2626;}.grade-dot.other{background:#9ca3af;}
 .isnad-stage{
-  position:relative;inline-size:100%;block-size:min(68dvh,640px);min-block-size:360px;
+  position:relative;inline-size:100%;block-size:clamp(280px,60dvh,640px);min-block-size:260px;
   border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);
   overflow:hidden;touch-action:none;user-select:none;box-shadow:var(--shadow-xs);
 }
 .isnad-stage.is-immersive{
-  position:fixed;inset:0;z-index:95;inline-size:100vw;block-size:100dvh;max-block-size:100dvh;
+  position:fixed;inset:0;z-index:95;inline-size:100%;block-size:100dvh;max-block-size:100dvh;
   border-radius:0;border:0;background:var(--bg);
 }
 .isnad-immersive-bar{
-  position:absolute;top:10px;inset-inline:10px;z-index:6;display:flex;align-items:center;
-  justify-content:space-between;gap:8px;flex-wrap:wrap;pointer-events:none;
+  position:absolute;top:max(10px,env(safe-area-inset-top,0px));
+  inset-inline:max(10px,env(safe-area-inset-left,0px)) max(10px,env(safe-area-inset-right,0px));
+  z-index:6;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;pointer-events:none;
 }
 .isnad-immersive-pill{
-  pointer-events:auto;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;
+  pointer-events:auto;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;max-inline-size:100%;
   padding:5px 8px;border-radius:14px;background:color-mix(in srgb,var(--surface) 92%,transparent);
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--border);box-shadow:var(--shadow-sm);
+}
+.isnad-bar-title{
+  font-size:.8rem;color:var(--brand);max-inline-size:min(42vw,240px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .isnad-svg{inline-size:100%;block-size:100%;display:block;cursor:grab;}
 .isnad-svg:active{cursor:grabbing;}
@@ -570,18 +650,19 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 .isnad-svg-name{font-family:var(--font-ar);font-size:13px;font-weight:700;fill:var(--text);}
 .isnad-svg-meta{font-family:var(--font-ui);font-size:10.5px;font-weight:600;fill:var(--muted);}
 .isnad-zoom-hud{
-  position:absolute;bottom:10px;inset-inline-end:10px;z-index:5;display:flex;gap:4px;
+  position:absolute;bottom:max(10px,env(safe-area-inset-bottom,0px));
+  inset-inline-end:max(10px,env(safe-area-inset-right,0px));z-index:5;display:flex;gap:4px;
   padding:4px;border-radius:12px;background:color-mix(in srgb,var(--surface) 92%,transparent);
   border:1px solid var(--border);box-shadow:var(--shadow-sm);
 }
 
 .rel-card,.quote-card{
-  padding:14px 16px;border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);
-  display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow-xs);
+  padding:clamp(12px,1.8vw,16px);border-radius:var(--radius);border:1px solid var(--border);background:var(--surface);
+  display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow-xs);min-inline-size:0;
 }
 
-.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:12px;}
-.compare-col{padding:15px;border-radius:var(--radius-lg);border:1px solid var(--border);background:var(--surface);display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow-xs);}
+.compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;}
+.compare-col{padding:clamp(12px,1.8vw,15px);border-radius:var(--radius-lg);border:1px solid var(--border);background:var(--surface);display:flex;flex-direction:column;gap:9px;box-shadow:var(--shadow-xs);min-inline-size:0;}
 
 .field-group{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;}
 .field-label{font-size:.8rem;font-weight:600;color:var(--text-2);}
@@ -616,24 +697,90 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 }
 
 .fab-top{
-  position:fixed;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px);inset-inline-end:14px;z-index:35;
+  position:fixed;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 14px);
+  inset-inline-end:max(14px,env(safe-area-inset-right,0px));z-index:35;
   inline-size:44px;block-size:44px;border-radius:50%;border:1px solid var(--border);background:var(--surface);
   box-shadow:var(--shadow-md);display:none;place-items:center;transition:transform .14s;
 }
 .fab-top:active{transform:scale(.92);}
 .fab-top.show{display:grid;}
-@media(min-width:840px){.fab-top{bottom:22px;}}
+@media(min-width:1024px){.fab-top{bottom:22px;}}
 
 .toast{
-  position:fixed;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 18px);inset-inline-start:50%;
-  transform:translateX(-50%) translateY(14px);z-index:100;background:var(--text);color:var(--surface);
+  position:fixed;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 18px);
+  inset-inline:0;margin-inline:auto;inline-size:fit-content;max-inline-size:min(calc(100% - 24px),440px);
+  transform:translateY(14px);z-index:100;background:var(--text);color:var(--surface);
   padding:10px 18px;border-radius:999px;font-size:.83rem;font-weight:600;box-shadow:var(--shadow-lg);
-  opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;max-inline-size:min(92vw,440px);text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;text-align:center;
 }
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+.toast.show{opacity:1;transform:translateY(0);}
+@media(min-width:1024px){.toast{bottom:24px;}}
 .empty-state{
   padding:36px 18px;text-align:center;border-radius:var(--radius-lg);border:1px dashed var(--border-strong);
   background:var(--surface);color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:.9rem;
+}
+@media(max-width:639px){
+  #fullscreenAppBtn{display:none;}
+  .metrics-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:6px;}
+  .metrics-bar .metric-item{min-inline-size:0;padding:8px 10px;}
+  .metrics-bar .metric-item:last-child:nth-child(odd){grid-column:1 / -1;}
+  .section-controls{inline-size:100%;}
+  .section-controls .select-ui,.section-controls .input-ui{flex:1 1 130px;min-inline-size:0;max-inline-size:none;}
+  .saved-search-inp,.extras-search-inp,.isnad-search-inp{inline-size:100%;max-inline-size:none;}
+  .book-filter-inp{max-inline-size:none;}
+  .browse-jump-inp{flex:1 1 110px;max-inline-size:none;}
+  .results-toolbar > .toolbar-controls{inline-size:100%;justify-content:space-between;}
+  .results-toolbar > .toolbar-controls .select-ui{flex:1;min-inline-size:0;}
+  .isnad-node{margin-inline-start:calc(min(var(--depth,0),6) * 10px);padding:8px 10px;}
+  .isnad-toolbar-actions{inline-size:100%;}
+  .isnad-stage:not(.is-immersive) .isnad-bar-title{display:none;}
+  .share-card-controls .share-select{flex:1 1 100px;min-inline-size:0;}
+}
+@media(max-width:639px) and (min-width:390px){
+  .metrics-bar:has(> .metric-item:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));}
+  .metrics-bar:has(> .metric-item:nth-child(3):last-child) .metric-item:last-child{grid-column:auto;}
+}
+@media(max-width:559px){
+  #reader > .dialog-head{flex-wrap:wrap;gap:6px;padding-block:8px;}
+  #reader .reader-head-main{flex:1 1 100%;}
+  #reader .reader-head-actions{flex:1 1 100%;justify-content:space-between;padding-top:4px;border-top:1px solid var(--border);}
+  #compareModal > .dialog-head{flex-wrap:wrap;gap:6px;}
+  #compareModal .compare-head-actions{inline-size:100%;justify-content:flex-end;}
+  .reader-tabs-bar{gap:6px;padding-inline:10px;}
+  .reader-font-controls .pill-btn.sm{padding-inline:9px;}
+  .dialog-foot .pill-btn.sm{padding-inline:10px;font-size:.75rem;}
+}
+@media(max-width:519px){
+  .header-inner{padding-inline:10px;gap:6px;}
+  .brand-btn{padding:2px 4px;gap:8px;}
+  .brand-sub{display:none;}
+  .header-actions{gap:4px;}
+  .status-pill{inline-size:32px;block-size:32px;padding:0;justify-content:center;border-radius:50%;}
+  #indexStatusText{display:none;}
+  .search-row{gap:4px;padding-inline:12px 5px;}
+  .search-lead-icon{display:none;}
+  .search-submit-btn{inline-size:40px;block-size:40px;padding:0;border-radius:50%;}
+  .search-submit-lbl{display:none;}
+  .search-submit-ico{display:block;}
+  .search-tools{gap:1px;}
+  .narr-filter-row .select-ui{flex:1 1 140px;min-inline-size:0;}
+  .narr-filter-row .input-ui{flex:1 1 100%;min-inline-size:0;}
+}
+@media(max-width:839px),(pointer:coarse){
+  .search-input,.input-ui,.select-ui,.textarea-ui,.share-select{font-size:16px;}
+}
+@media(pointer:coarse){
+  .icon-btn{inline-size:42px;block-size:42px;}
+  .search-mini-btn{inline-size:40px;block-size:40px;}
+  .pill-btn{min-block-size:42px;}
+  .pill-btn.sm{min-block-size:38px;}
+  .chip{block-size:auto;min-block-size:38px;padding-block:6px;}
+  .seg-tab{min-block-size:38px;}
+  .select-ui,.input-ui{min-block-size:44px;}
+  label:has(input[type="checkbox"]){min-block-size:42px;display:inline-flex;align-items:center;cursor:pointer;}
+  input[type="checkbox"]{inline-size:18px;block-size:18px;accent-color:var(--brand);flex-shrink:0;}
+  input[type="range"]{inline-size:100%;min-block-size:36px;accent-color:var(--brand);}
+  .col-item-rm{inline-size:32px;block-size:32px;}
 }
 @media(prefers-reduced-motion:reduce){
   *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
@@ -680,7 +827,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
     <search>
       <form class="search-box-wrap" id="searchForm">
         <div class="search-row">
-          <svg class="icon" style="color:var(--muted)" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <svg class="icon search-lead-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input id="q" class="search-input" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="حدیث نمبر، عربی/اردو/انگریزی متن یا book:1 grade:صحیح لکھیں…">
           <div class="search-tools">
             <button type="button" class="search-mini-btn hidden" id="clearSearchBtn" data-i18n-aria="clearSearch" aria-label="Clear">
@@ -693,7 +840,10 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
               <svg class="icon" viewBox="0 0 24 24"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
               <span class="badge-dot hidden" id="filterBadge">0</span>
             </button>
-            <button type="submit" class="pill-btn brand" style="min-block-size:38px;padding:0 16px" data-i18n="searchGo">تلاش</button>
+            <button type="submit" class="pill-btn brand search-submit-btn" data-i18n-aria="searchGo" aria-label="Search">
+              <svg class="icon icon-sm search-submit-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <span class="search-submit-lbl" data-i18n="searchGo">تلاش</span>
+            </button>
           </div>
         </div>
         <div class="suggestions" id="suggestions" role="listbox"></div>
@@ -747,14 +897,14 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 
     <div class="section-head">
       <h2 class="section-title" data-i18n="allBooksHeading">تمام کتب احادیث</h2>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="section-controls">
         <select id="bookSortSelect" class="select-ui" aria-label="Sort Books">
           <option value="id" data-i18n="sortBookDefault">ترتیب مکتبہ</option>
           <option value="hadiths_desc" data-i18n="sortBookSize">زیادہ احادیث</option>
           <option value="en_only" data-i18n="sortBookEn">مع انگریزی ترجمہ</option>
           <option value="isnad_only" data-i18n="sortBookIsnad">مع شجرۃ الاسناد</option>
         </select>
-        <input id="bookFilterInput" class="input-ui" style="max-inline-size:230px;" type="search" data-i18n-placeholder="filterBooksPh" placeholder="کتاب کا نام تلاش کریں…">
+        <input id="bookFilterInput" class="input-ui book-filter-inp" type="search" data-i18n-placeholder="filterBooksPh" placeholder="کتاب کا نام تلاش کریں…">
       </div>
     </div>
     <div class="books-grid" id="homeBooksGrid"></div>
@@ -767,7 +917,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
         <span id="resultsSummary" style="font-weight:700;font-size:.88rem;"></span>
         <span id="typoHint" class="hidden"></span>
       </div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+      <div class="toolbar-controls">
         <select id="sortSelect" class="select-ui" aria-label="Sort">
           <option value="relevance" data-i18n="sortRel">بہترین مطابقت</option>
           <option value="num_asc" data-i18n="sortNumAsc">حدیث نمبر (کم سے زیادہ)</option>
@@ -785,8 +935,8 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
   <section id="browseView" class="hidden">
     <div class="results-toolbar">
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;" id="browseBreadcrumbs"></div>
-      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-        <input id="browseJumpInput" class="input-ui" style="max-inline-size:145px;" type="text" data-i18n-placeholder="jumpNumPh" placeholder="حدیث نمبر…">
+      <div class="toolbar-controls">
+        <input id="browseJumpInput" class="input-ui browse-jump-inp" type="text" data-i18n-placeholder="jumpNumPh" placeholder="حدیث نمبر…">
         <button type="button" class="pill-btn sm brand" id="browseJumpBtn" data-i18n="jumpGo">کھولیں</button>
       </div>
     </div>
@@ -806,15 +956,15 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
         </div>
         <button type="button" class="pill-btn sm soft" id="narratorsExtrasBtn" data-i18n="scholarsInsightsBtn">مؤلفین و تعارف کتب</button>
       </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-        <input id="narrQueryInput" class="input-ui" style="flex:1;min-inline-size:210px;" type="search" data-i18n-placeholder="narrSearchPh" placeholder="راوی کا نام، کنیت، نسب یا ID لکھیں…">
+      <div class="narr-filter-row">
+        <input id="narrQueryInput" class="input-ui" style="flex:1;min-inline-size:0;" type="search" data-i18n-placeholder="narrSearchPh" placeholder="راوی کا نام، کنیت، نسب یا ID لکھیں…">
         <select id="narrGradeFilter" class="select-ui" aria-label="Narrator Grade">
           <option value="" data-i18n="allGradesOpt">تمام مراتب</option>
           <option value="thiqah" data-i18n="gradeThiqah">ثقہ / حافظ / صحابی</option>
           <option value="saduq" data-i18n="gradeSaduq">صدوق / حسن</option>
           <option value="weak" data-i18n="gradeWeak">ضعیف / متروک</option>
         </select>
-        <label style="display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;">
+        <label class="inline-check-lbl">
           <input type="checkbox" id="narrOnlyProfile">
           <span data-i18n="narrOnlyProf">مکمل سوانح</span>
         </label>
@@ -841,7 +991,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
         <button type="button" class="seg-tab" data-saved-tab="notes" data-i18n="savedNotes">نوٹس</button>
         <button type="button" class="seg-tab" data-saved-tab="history" data-i18n="savedHistory">تاریخچہ</button>
       </div>
-      <input id="savedSearchInput" class="input-ui" style="max-inline-size:240px;" type="search" data-i18n-placeholder="savedSearchPh" placeholder="محفوظ مواد میں تلاش…">
+      <input id="savedSearchInput" class="input-ui saved-search-inp" type="search" data-i18n-placeholder="savedSearchPh" placeholder="محفوظ مواد میں تلاش…">
     </div>
     <div id="savedContent"></div>
   </section>
@@ -867,7 +1017,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
         </div>
       </div>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;">
+      <div class="settings-sliders-grid">
         <div class="field-group" style="margin:0;">
           <label class="field-label" for="arSizeRange"><span data-i18n="arSizeLbl">عربی متن کا سائز</span>: <span id="arSizeVal"></span></label>
           <input id="arSizeRange" type="range" min="1.15" max="2.2" step="0.05">
@@ -889,11 +1039,11 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
       </div>
 
       <div style="display:flex;flex-wrap:wrap;gap:16px;">
-        <label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;">
+        <label class="inline-check-lbl">
           <input type="checkbox" id="tashkeelSetting">
           <span data-i18n="tashkeelLbl">عربی اعراب (تشکیل) دکھائیں</span>
         </label>
-        <label style="display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;">
+        <label class="inline-check-lbl">
           <input type="checkbox" id="showEnSetting">
           <span data-i18n="showEnLbl">انگریزی ترجمہ ساتھ دکھائیں</span>
         </label>
@@ -984,11 +1134,11 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
         </select>
       </div>
       <div style="display:flex;gap:16px;flex-wrap:wrap;">
-        <label style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.85rem;">
+        <label class="inline-check-lbl">
           <input type="checkbox" id="fHasIsnad">
           <span data-i18n="onlyIsnadLbl">صرف جن کا شجرہ اسناد موجود ہو</span>
         </label>
-        <label style="display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.85rem;">
+        <label class="inline-check-lbl">
           <input type="checkbox" id="fHasJadwal">
           <span data-i18n="onlyJadwalLbl">مع جدول و شواہد</span>
         </label>
@@ -1016,16 +1166,16 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 
 <dialog id="reader" class="app-dialog reader-dialog">
   <div class="dialog-head">
-    <div style="display:flex;align-items:center;gap:8px;min-inline-size:0;flex:1;">
+    <div class="reader-head-main">
       <button type="button" class="icon-btn" id="readerCloseBtn" aria-label="Close Reader">
         <svg class="icon" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
       </button>
-      <div style="min-inline-size:0;">
+      <div class="reader-head-titles">
         <div id="readerTitle" style="font-weight:700;font-size:.93rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"></div>
         <div id="readerSub" style="font-size:.73rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"></div>
       </div>
     </div>
-    <div style="display:flex;align-items:center;gap:5px;flex-shrink:0;">
+    <div class="reader-head-actions">
       <button type="button" class="icon-btn" id="readerSpeakBtn" data-i18n-aria="speakAria" aria-label="Speak">
         <svg class="icon" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
       </button>
@@ -1059,14 +1209,14 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
     <button type="button" class="pill-btn sm danger-soft" id="stopAudioBtn" data-i18n="stopAudioBtn">روکیں</button>
   </div>
 
-  <div style="padding:8px 16px;border-bottom:1px solid var(--border);background:var(--surface);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;flex-shrink:0;">
+  <div class="reader-tabs-bar">
     <div class="seg-tabs" id="readerTabs">
       <button type="button" class="seg-tab active" data-rtab="text" data-i18n="tabText">متن و ترجمہ</button>
       <button type="button" class="seg-tab" data-rtab="isnad"><span data-i18n="tabIsnad">شجرۃ الاسناد</span> <span id="tabIsnadCnt"></span></button>
       <button type="button" class="seg-tab" data-rtab="jadwal"><span data-i18n="tabJadwal">تخریج و شواہد</span> <span id="tabJadwalCnt"></span></button>
       <button type="button" class="seg-tab" data-rtab="notes" data-i18n="tabNotes">نوٹس و معلومات</button>
     </div>
-    <div style="display:flex;align-items:center;gap:5px;">
+    <div class="reader-font-controls">
       <button type="button" class="pill-btn sm" id="readerFontMinus" aria-label="Smaller font">A-</button>
       <button type="button" class="pill-btn sm" id="readerFontPlus" aria-label="Larger font">A+</button>
     </div>
@@ -1103,25 +1253,25 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
     <div class="card">
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
         <strong style="font-size:.84rem;" data-i18n="pngCardHeading">خوبصورت گرافک کارڈ (PNG)</strong>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <select id="cardThemeSel" class="select-ui" style="min-block-size:32px;padding:4px 10px;font-size:.77rem;">
+        <div class="share-card-controls">
+          <select id="cardThemeSel" class="select-ui share-select" aria-label="Card Theme">
             <option value="emerald">Emerald & Gold</option>
             <option value="cream">Classic Cream</option>
             <option value="night">Midnight Ink</option>
             <option value="royal">Royal Navy</option>
           </select>
-          <select id="cardRatioSel" class="select-ui" style="min-block-size:32px;padding:4px 10px;font-size:.77rem;">
+          <select id="cardRatioSel" class="select-ui share-select" aria-label="Card Ratio">
             <option value="square">1:1 Square</option>
             <option value="story">9:16 Story</option>
           </select>
-          <select id="cardLangSel" class="select-ui" style="min-block-size:32px;padding:4px 10px;font-size:.77rem;">
+          <select id="cardLangSel" class="select-ui share-select" aria-label="Card Language">
             <option value="ar_ur">AR + UR</option>
             <option value="ar_en">AR + EN</option>
             <option value="ar_only">AR Only</option>
           </select>
         </div>
       </div>
-      <canvas id="shareCanvas" width="1080" height="1080" style="inline-size:100%;max-inline-size:340px;display:block;margin:0 auto;border-radius:14px;border:1px solid var(--border);box-shadow:var(--shadow-sm);"></canvas>
+      <canvas id="shareCanvas" class="share-canvas" width="1080" height="1080"></canvas>
     </div>
   </div>
   <div class="dialog-foot">
@@ -1133,7 +1283,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 <dialog id="compareModal" class="app-dialog wide-dialog">
   <div class="dialog-head">
     <strong data-i18n="compareTitle">احادیث کا موازنہ (Compare)</strong>
-    <div style="display:flex;gap:6px;">
+    <div class="compare-head-actions">
       <button type="button" class="pill-btn sm" id="copyCompareBtn" data-i18n="copyCompareBtn">موازنہ کاپی</button>
       <button type="button" class="pill-btn sm" id="clearCompareBtn" data-i18n="resetFilters">صاف کریں</button>
       <button type="button" class="icon-btn" data-close-dialog="compareModal" aria-label="Close">
@@ -1146,7 +1296,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
 
 <dialog id="narratorModal" class="app-dialog wide-dialog">
   <div class="dialog-head">
-    <div style="display:flex;align-items:center;gap:8px;min-inline-size:0;">
+    <div style="display:flex;align-items:center;gap:8px;min-inline-size:0;flex:1;">
       <button type="button" class="icon-btn hidden" id="narrBackBtn" aria-label="Back">
         <svg class="icon" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
       </button>
@@ -1172,7 +1322,7 @@ dialog.confirm-dialog{inline-size:min(400px,calc(100vw - 28px));}
       <button type="button" class="seg-tab" data-xtab="insights" data-i18n="xInsights">معلومات کتب</button>
       <button type="button" class="seg-tab" data-xtab="features" data-i18n="xFeatures">خصوصیات مکتبہ</button>
     </div>
-    <input id="extrasSearch" class="input-ui" style="max-inline-size:240px;" type="search" data-i18n-placeholder="extrasSearchPh" placeholder="تلاش کریں…">
+    <input id="extrasSearch" class="input-ui extras-search-inp" type="search" data-i18n-placeholder="extrasSearchPh" placeholder="تلاش کریں…">
   </div>
   <div class="dialog-body" id="extrasBody"></div>
 </dialog>
@@ -3098,8 +3248,21 @@ self.onmessage = async (e) => {
       }
       closeDialog(dlg.id, false);
     });
-    dlg.addEventListener("click", (e) => {
-      if (e.target === dlg) closeDialog(dlg.id, false);
+    const isOutsideDialog = (e, dlg) => {
+      const r = dlg.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dlg.addEventListener("pointerdown", (e) => {
+      if (dlg.classList.contains("reader-dialog") || dlg.classList.contains("wide-dialog")) {
+        pressedOutside = false;
+        return;
+      }
+      pressedOutside = isOutsideDialog(e, dlg);
+    });
+    dlg.addEventListener("pointerup", (e) => {
+      if (pressedOutside && isOutsideDialog(e, dlg)) closeDialog(dlg.id, false);
+      pressedOutside = false;
     });
   });
 
@@ -3167,7 +3330,7 @@ self.onmessage = async (e) => {
     if ($("compareModal").open) openCompare();
   }
 
-  function applyPrefs() {
+  function applyPrefs(resetTashkeel) {
     safeStorage.set(STORAGE_KEYS.prefs, state.prefs);
     document.documentElement.style.setProperty("--ar-size", state.prefs.arSize + "rem");
     document.documentElement.style.setProperty("--ur-size", state.prefs.urSize + "rem");
@@ -3185,7 +3348,7 @@ self.onmessage = async (e) => {
     $("tashkeelSetting").checked = Boolean(state.prefs.tashkeel);
     $("showEnSetting").checked = Boolean(state.prefs.showEn);
     if ($("previewEnLine")) $("previewEnLine").classList.toggle("hidden", !state.prefs.showEn);
-    state.readerTashkeel = Boolean(state.prefs.tashkeel);
+    if (resetTashkeel !== false) state.readerTashkeel = Boolean(state.prefs.tashkeel);
   }
 
   function switchView(view) {
@@ -3203,7 +3366,7 @@ self.onmessage = async (e) => {
       if (state.narrItems.length === 0) fetchNarratorList();
       else renderNarratorsGrid();
     } else if (view === "saved") renderSavedView();
-    window.scrollTo({ top: 0, behavior: "instant" });
+    try { window.scrollTo({ top: 0, behavior: "instant" }); } catch (e) { window.scrollTo(0, 0); }
   }
 
   function updateSavedBadges() {
@@ -4401,6 +4564,12 @@ self.onmessage = async (e) => {
         sign.style.fontWeight = "700";
         sign.style.fill = "var(--brand)";
         sign.textContent = d._collapsed ? "+" + d._childCount : "−";
+        const touchHit = document.createElementNS(ns, "circle");
+        touchHit.setAttribute("cx", String(cx));
+        touchHit.setAttribute("cy", String(cy));
+        touchHit.setAttribute("r", "18");
+        touchHit.style.fill = "transparent";
+        hit.appendChild(touchHit);
         hit.appendChild(circ);
         hit.appendChild(sign);
         hit.addEventListener("click", (ev) => {
@@ -4419,7 +4588,7 @@ self.onmessage = async (e) => {
     topBar.className = "isnad-immersive-bar";
     topBar.innerHTML =
       '<div class="isnad-immersive-pill">' +
-      '<strong style="font-size:.8rem;color:var(--brand);">' + escapeHtml($("readerTitle") ? $("readerTitle").textContent : "") + '</strong>' +
+      '<strong class="isnad-bar-title">' + escapeHtml($("readerTitle") ? $("readerTitle").textContent : "") + '</strong>' +
       '<span class="tag">' + nodes.length + '</span>' +
       '<button type="button" class="pill-btn sm" id="treeBarDirBtn">' + escapeHtml(state.readerIsnadDir === "vert" ? t("horizTree") : t("vertTree")) + '</button>' +
       (state.readerIsnadCollapsed.size > 0 ? '<button type="button" class="pill-btn sm" id="treeExpandAllBtn">' + escapeHtml(t("expandAllTree")) + '</button>' : '') +
@@ -4470,11 +4639,14 @@ self.onmessage = async (e) => {
 
     const w = stage.clientWidth || 600;
     const h = stage.clientHeight || 420;
+    const topOffset = Math.max(58, (topBar.offsetHeight || 52) + 14);
+    const bottomOffset = Math.max(54, (hud.offsetHeight || 44) + 14);
+    const availH = Math.max(140, h - topOffset - bottomOffset);
     const treeW = Math.max(200, (maxX - minX) + 60);
     const treeH = Math.max(200, (maxY - minY) + 60);
-    const initScale = Math.min(1.05, Math.max(0.28, Math.min((w - 32) / treeW, (h - 32) / treeH)));
+    const initScale = Math.min(1.05, Math.max(0.28, Math.min((w - 28) / treeW, availH / treeH)));
     const initTx = (w - (minX + maxX) * initScale) / 2;
-    const initTy = Math.max(24 - minY * initScale, (h - (minY + maxY) * initScale) / 2);
+    const initTy = topOffset + Math.max(0, (availH - (maxY - minY) * initScale) / 2) - minY * initScale;
 
     if (window.d3 && typeof window.d3.zoom === "function") {
       const d3Svg = window.d3.select(svgEl);
@@ -4495,18 +4667,26 @@ self.onmessage = async (e) => {
       let curScale = initScale, curTx = initTx, curTy = initTy;
       const applyT = () => gRoot.setAttribute("transform", "translate(" + curTx + "," + curTy + ") scale(" + curScale + ")");
       applyT();
-      let dragging = false, sx = 0, sy = 0;
+      let dragging = false, moved = false, sx = 0, sy = 0;
+      const stopDrag = () => { dragging = false; };
       svgEl.addEventListener("pointerdown", (e) => {
-        if (e.target.closest(".isnad-svg-card")) return;
-        dragging = true; sx = e.clientX; sy = e.clientY;
-        svgEl.setPointerCapture(e.pointerId);
+        if (e.target.closest(".isnad-collapse-hit")) return;
+        dragging = true; moved = false; sx = e.clientX; sy = e.clientY;
+        try { svgEl.setPointerCapture(e.pointerId); } catch (err) {}
       });
       svgEl.addEventListener("pointermove", (e) => {
         if (!dragging) return;
-        curTx += e.clientX - sx; curTy += e.clientY - sy;
+        const dx = e.clientX - sx, dy = e.clientY - sy;
+        if (!moved && Math.hypot(dx, dy) < 6) return;
+        moved = true;
+        curTx += dx; curTy += dy;
         sx = e.clientX; sy = e.clientY; applyT();
       });
-      svgEl.addEventListener("pointerup", () => { dragging = false; });
+      svgEl.addEventListener("pointerup", stopDrag);
+      svgEl.addEventListener("pointercancel", stopDrag);
+      svgEl.addEventListener("click", (e) => {
+        if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; }
+      }, true);
       $("treeZoomInBtn").addEventListener("click", () => { curScale = Math.min(2.5, curScale * 1.25); applyT(); });
       $("treeZoomOutBtn").addEventListener("click", () => { curScale = Math.max(0.2, curScale * 0.8); applyT(); });
       $("treeFitBtn").addEventListener("click", () => { curScale = initScale; curTx = initTx; curTy = initTy; applyT(); });
@@ -4652,8 +4832,8 @@ self.onmessage = async (e) => {
           '<div class="metric-item"><span class="metric-val">' + escapeHtml(isnad[1] ?? "-") + '</span><span class="metric-lbl">' + escapeHtml(t("isnadChains")) + "</span></div>" +
           '<div class="metric-item"><span class="metric-val">' + escapeHtml(isnad[2] ?? "-") + '</span><span class="metric-lbl">' + escapeHtml(t("isnadCompanions")) + "</span></div>" +
           '</div>' +
-          '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">' +
-          '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">' +
+          '<div class="isnad-toolbar">' +
+          '<div class="isnad-toolbar-actions">' +
           '<div class="seg-tabs" id="isnadModeTabs">' +
           '<button type="button" class="seg-tab' + (state.readerIsnadMode === "tree" ? " active" : "") + '" data-imode="tree">' + escapeHtml(t("treeView")) + '</button>' +
           '<button type="button" class="seg-tab' + (state.readerIsnadMode === "list" ? " active" : "") + '" data-imode="list">' + escapeHtml(t("listView")) + '</button>' +
@@ -4662,7 +4842,7 @@ self.onmessage = async (e) => {
             ? '<button type="button" class="pill-btn sm" id="toggleIsnadDirBtn">' + escapeHtml(state.readerIsnadDir === "vert" ? t("horizTree") : t("vertTree")) + '</button>'
             : '') +
           '</div>' +
-          '<input id="isnadSearchInput" class="input-ui" style="max-inline-size:210px;min-block-size:34px;padding:5px 10px;font-size:.81rem;" type="search" value="' + escapeHtml(state.readerIsnadQuery) + '" placeholder="' + escapeHtml(t("isnadSearchPh")) + '">' +
+          '<input id="isnadSearchInput" class="input-ui isnad-search-inp" type="search" value="' + escapeHtml(state.readerIsnadQuery) + '" placeholder="' + escapeHtml(t("isnadSearchPh")) + '">' +
           '</div>' +
           '<div class="isnad-legend" style="margin-bottom:10px;">' +
           '<span><span class="grade-dot thiqah"></span> ' + escapeHtml(t("gradeThiqah")) + '</span>' +
@@ -4762,7 +4942,7 @@ self.onmessage = async (e) => {
         const has = col.items.some((i) => i.bookId === state.readerBookId && i.pk === r.pk);
         return '<button type="button" class="chip' + (has ? " active" : "") + '" data-toggle-col="' + escapeHtml(col.id) + '">' + escapeHtml(col.name) + "</button>";
       }).join("") + '</div>' +
-      '<div style="display:flex;gap:6px;"><input id="readerNewColInp" class="input-ui" style="max-inline-size:240px;" placeholder="' + escapeHtml(t("newColPh")) + '">' +
+      '<div class="col-create-row"><input id="readerNewColInp" class="input-ui" placeholder="' + escapeHtml(t("newColPh")) + '">' +
       '<button type="button" class="pill-btn sm brand" id="readerAddColBtn">' + escapeHtml(t("createColBtn")) + '</button></div></div>' +
       (r.src ? '<div style="margin-top:12px;"><a class="pill-btn sm" href="' + escapeHtml(r.src) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t("sourceLinkLbl")) + "</a></div>" : "");
 
@@ -4839,7 +5019,7 @@ self.onmessage = async (e) => {
 
     if (state.savedTab === "collections") {
       const cols = state.collections.filter((c) => !sq || c.name.toLowerCase().includes(sq));
-      el.innerHTML = '<div style="display:flex;gap:8px;margin-bottom:12px;"><input id="newColInput" class="input-ui" placeholder="' + escapeHtml(t("newColPh")) +
+      el.innerHTML = '<div class="col-create-row" style="margin-bottom:12px;"><input id="newColInput" class="input-ui" placeholder="' + escapeHtml(t("newColPh")) +
         '"><button type="button" class="pill-btn brand" id="createColBtn">' + escapeHtml(t("createColBtn")) + "</button></div>" +
         (cols.length
           ? '<div style="display:flex;flex-direction:column;gap:10px;">' + cols.map((c) =>
@@ -4848,9 +5028,9 @@ self.onmessage = async (e) => {
               '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">' +
               (c.items.length
                 ? c.items.map((it) =>
-                    '<span class="chip" style="padding-inline-end:6px;">' +
-                    '<button type="button" style="border:0;background:none;padding:0;font-weight:600;" data-col-open="' + it.bookId + ":" + it.pk + '">' + escapeHtml((it.bookName || "") + " #" + it.num) + "</button>" +
-                    '<button type="button" style="border:0;background:none;padding:0 4px;color:var(--danger);font-weight:700;" data-col-rm="' + escapeHtml(c.id) + '|' + it.bookId + ':' + it.pk + '">×</button></span>'
+                    '<span class="chip col-item-chip">' +
+                    '<button type="button" class="col-item-open" data-col-open="' + it.bookId + ":" + it.pk + '">' + escapeHtml((it.bookName || "") + " #" + it.num) + "</button>" +
+                    '<button type="button" class="col-item-rm" aria-label="' + escapeHtml(t("deleteBtn")) + '" data-col-rm="' + escapeHtml(c.id) + '|' + it.bookId + ':' + it.pk + '">×</button></span>'
                   ).join("")
                 : '<span style="font-size:.82rem;color:var(--muted);">-</span>') +
               "</div></div>"
@@ -4995,6 +5175,7 @@ self.onmessage = async (e) => {
     const H = ratio === "story" ? 1920 : 1080;
     canvas.width = W;
     canvas.height = H;
+    canvas.classList.toggle("is-story", ratio === "story");
     const ctx = canvas.getContext("2d");
 
     const palettes = {
@@ -5303,12 +5484,12 @@ self.onmessage = async (e) => {
   $("readerFontMinus").addEventListener("click", () => {
     state.prefs.arSize = Math.max(1.15, +(state.prefs.arSize - 0.1).toFixed(2));
     state.prefs.urSize = Math.max(0.9, +(state.prefs.urSize - 0.05).toFixed(2));
-    applyPrefs();
+    applyPrefs(false);
   });
   $("readerFontPlus").addEventListener("click", () => {
     state.prefs.arSize = Math.min(2.2, +(state.prefs.arSize + 0.1).toFixed(2));
     state.prefs.urSize = Math.min(1.6, +(state.prefs.urSize + 0.05).toFixed(2));
-    applyPrefs();
+    applyPrefs(false);
   });
   $("readerSpeakBtn").addEventListener("click", () => {
     if (activeSpeech) stopSpeech();
@@ -5322,12 +5503,24 @@ self.onmessage = async (e) => {
     b.addEventListener("click", () => { state.readerTab = b.dataset.rtab; renderReader(); });
   });
 
-  let touchStartX = 0, touchStartY = 0;
+  let touchStartX = 0, touchStartY = 0, touchSwipeAllowed = false;
   $("readerBody").addEventListener("touchstart", (e) => {
+    if (e.touches.length !== 1 || (e.target.closest && e.target.closest("#isnadGraphStage,.quick-rail,.metrics-bar,.seg-tabs,.saved-tabs,input,textarea,select,button,a"))) {
+      touchSwipeAllowed = false;
+      return;
+    }
+    touchSwipeAllowed = true;
     touchStartX = e.changedTouches[0].clientX;
     touchStartY = e.changedTouches[0].clientY;
   }, { passive: true });
+  $("readerBody").addEventListener("touchmove", (e) => {
+    if (e.touches.length > 1) touchSwipeAllowed = false;
+  }, { passive: true });
   $("readerBody").addEventListener("touchend", (e) => {
+    if (!touchSwipeAllowed) return;
+    touchSwipeAllowed = false;
+    const sel = window.getSelection && window.getSelection();
+    if (sel && String(sel).trim()) return;
     const dx = e.changedTouches[0].clientX - touchStartX;
     const dy = e.changedTouches[0].clientY - touchStartY;
     if (Math.abs(dx) > 78 && Math.abs(dy) < 46) {
@@ -5336,6 +5529,24 @@ self.onmessage = async (e) => {
       if (goNext && state.readerNextPk) openReader(state.readerBookId, state.readerNextPk);
       else if (!goNext && state.readerPrevPk) openReader(state.readerBookId, state.readerPrevPk);
     }
+  }, { passive: true });
+  let isnadResizeTimer = null;
+  let lastIsnadW = window.innerWidth;
+  let lastIsnadH = window.innerHeight;
+  window.addEventListener("resize", () => {
+    const nw = window.innerWidth, nh = window.innerHeight;
+    if (nw === lastIsnadW && Math.abs(nh - lastIsnadH) < 40) return;
+    if (nw === lastIsnadW && document.activeElement && document.activeElement.id === "isnadSearchInput") return;
+    lastIsnadW = nw;
+    lastIsnadH = nh;
+    if (!$("reader").open || state.readerTab !== "isnad" || state.readerIsnadMode !== "tree") return;
+    if (!state.readerEnrich || !state.readerEnrich.i || !state.readerEnrich.i[3]) return;
+    clearTimeout(isnadResizeTimer);
+    isnadResizeTimer = setTimeout(() => {
+      if ($("reader").open && state.readerTab === "isnad" && state.readerIsnadMode === "tree" && state.readerEnrich && state.readerEnrich.i && state.readerEnrich.i[3]) {
+        renderIsnadGraph(state.readerEnrich.i[3]);
+      }
+    }, 150);
   }, { passive: true });
 
   $("readerShareBtn").addEventListener("click", () => { openDialog("shareSheet"); renderShareCard(); });
@@ -5539,6 +5750,9 @@ self.onmessage = async (e) => {
 
   document.addEventListener("click", (e) => { if (!e.target.closest(".search-box-wrap")) $("suggestions").classList.remove("open"); });
 
+  if (!document.fullscreenEnabled && !document.webkitFullscreenEnabled) {
+    document.documentElement.classList.add("no-fs");
+  }
   applyTheme(safeStorage.get(STORAGE_KEYS.theme, "light"));
   applyLang(state.lang);
   applyPrefs();
