@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://islamicurdubooks-scraper.local/schema/hadith.schema.json",
+  "title": "Hadith Record",
+  "description": "One hadith record as exported in export/hadith/*.jsonl. UTF-8, one object per line.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "book",
+    "chapter",
+    "bab",
+    "hadith_number",
+    "numbering",
+    "arabic",
+    "narrators",
+    "translations",
+    "takhreej",
+    "grading",
+    "features_meta",
+    "cross_references",
+    "isnad_tree",
+    "source_url",
+    "retrieved_at"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "book": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "slug", "name_ar", "name_en"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "slug": { "type": "string" },
+        "name_ar": { "type": "string" },
+        "name_en": { "type": ["string", "null"] }
+      }
+    },
+    "chapter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "number", "title_ar", "title_ur", "title_en"],
+      "properties": {
+        "id": { "type": "integer" },
+        "number": { "type": ["integer", "null"] },
+        "title_ar": { "type": ["string", "null"] },
+        "title_ur": { "type": ["string", "null"] },
+        "title_en": { "type": ["string", "null"] }
+      }
+    },
+    "bab": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["number", "title_ar", "title_ur", "title_en"],
+      "properties": {
+        "number": { "type": ["integer", "null"] },
+        "title_ar": { "type": ["string", "null"] },
+        "title_ur": { "type": ["string", "null"] },
+        "title_en": { "type": ["string", "null"] }
+      }
+    },
+    "hadith_number": { "type": "string" },
+    "numbering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scheme", "number", "suffix", "raw"],
+      "properties": {
+        "scheme": { "type": "string" },
+        "number": { "type": ["integer", "null"] },
+        "suffix": { "type": ["string", "null"] },
+        "raw": { "type": ["string", "null"] }
+      }
+    },
+    "arabic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["with_tashkeel", "plain", "notes"],
+      "properties": {
+        "with_tashkeel": { "type": ["string", "null"] },
+        "plain": { "type": ["string", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "narrators": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rawy_id", "name_ar"],
+        "properties": {
+          "rawy_id": { "type": ["integer", "null"] },
+          "name_ar": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "translations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["translator", "language", "text"],
+        "properties": {
+          "translator": { "type": ["string", "null"] },
+          "language": { "type": "string" },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "takhreej": { "type": ["string", "null"] },
+    "grading": { "type": ["string", "null"] },
+    "features_meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mukarrarat_count",
+        "atraf_count",
+        "shawahid_count",
+        "takhreej_count",
+        "jadwal_count",
+        "has_isnad_tree",
+        "has_tashkeel_toggle",
+        "new_badges",
+        "urls"
+      ],
+      "properties": {
+        "mukarrarat_count": { "type": ["integer", "null"] },
+        "atraf_count": { "type": ["integer", "null"] },
+        "shawahid_count": { "type": ["integer", "null"] },
+        "takhreej_count": { "type": ["integer", "null"] },
+        "jadwal_count": { "type": ["integer", "null"] },
+        "has_isnad_tree": { "type": "boolean" },
+        "has_tashkeel_toggle": { "type": "boolean" },
+        "new_badges": { "type": "array", "items": { "type": "string" } },
+        "urls": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["mukarrat", "itraf", "shawahid", "takhreej", "isnad_tree", "jadwal", "english"],
+          "properties": {
+            "mukarrat": { "type": ["string", "null"] },
+            "itraf": { "type": ["string", "null"] },
+            "shawahid": { "type": ["string", "null"] },
+            "takhreej": { "type": ["string", "null"] },
+            "isnad_tree": { "type": ["string", "null"] },
+            "jadwal": { "type": ["string", "null"] },
+            "english": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relation_types",
+          "target_book_id",
+          "target_book_name",
+          "target_hadith_number",
+          "target_url",
+          "sahabi_name",
+          "similarity_pct",
+          "grading",
+          "matn_preview"
+        ],
+        "properties": {
+          "relation_types": { "type": "array", "items": { "type": "string" } },
+          "target_book_id": { "type": ["integer", "null"] },
+          "target_book_name": { "type": ["string", "null"] },
+          "target_hadith_number": { "type": ["string", "null"] },
+          "target_url": { "type": ["string", "null"] },
+          "sahabi_name": { "type": ["string", "null"] },
+          "similarity_pct": { "type": ["integer", "null"] },
+          "grading": { "type": ["string", "null"] },
+          "matn_preview": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "isnad_tree": {
+      "type": ["object", "null"],
+      "properties": {
+        "narrations_count": { "type": ["integer", "null"] },
+        "chains_count": { "type": ["integer", "null"] },
+        "sahabi_count": { "type": ["integer", "null"] },
+        "source_url": { "type": ["string", "null"] },
+        "tree": { "type": ["object", "null"] }
+      }
+    },
+    "source_url": { "type": "string", "format": "uri" },
+    "retrieved_at": { "type": "string", "format": "date-time" }
+  }
+}

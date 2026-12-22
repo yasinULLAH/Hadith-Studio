@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://islamicurdubooks-scraper.local/schema/narrator.schema.json",
+  "title": "Narrator Profile Record",
+  "description": "One narrator record as exported in export/narrators/narrators.jsonl. UTF-8, one object per line.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rawy_id",
+    "name_full",
+    "name_short",
+    "kunyah",
+    "laqab",
+    "nasab",
+    "tabaqah",
+    "residence",
+    "death_text",
+    "country_of_death",
+    "kinship",
+    "travel_countries",
+    "ranks",
+    "narrations_count",
+    "classifications",
+    "jarh_wa_tadil",
+    "teachers",
+    "students",
+    "sources",
+    "books_of_narration",
+    "source_url",
+    "retrieved_at"
+  ],
+  "properties": {
+    "rawy_id": { "type": "integer", "minimum": 1 },
+    "name_full": { "type": ["string", "null"] },
+    "name_short": { "type": ["string", "null"] },
+    "kunyah": { "type": ["string", "null"] },
+    "laqab": { "type": ["string", "null"] },
+    "nasab": { "type": ["string", "null"] },
+    "tabaqah": { "type": ["string", "null"] },
+    "residence": { "type": ["string", "null"] },
+    "death_text": { "type": ["string", "null"] },
+    "country_of_death": { "type": ["string", "null"] },
+    "kinship": { "type": ["string", "null"] },
+    "travel_countries": { "type": ["string", "null"] },
+    "ranks": {
+      "type": "object",
+      "required": ["ibn_hajar", "dhahabi"],
+      "properties": {
+        "ibn_hajar": { "type": ["string", "null"] },
+        "dhahabi": { "type": ["string", "null"] }
+      }
+    },
+    "narrations_count": { "type": ["integer", "null"] },
+    "classifications": { "type": "array" },
+    "jarh_wa_tadil": { "type": "array" },
+    "teachers": { "type": "array" },
+    "students": { "type": "array" },
+    "sources": { "type": "array", "items": { "type": "string" } },
+    "books_of_narration": { "type": "array", "items": { "type": "string" } },
+    "source_url": { "type": ["string", "null"] },
+    "retrieved_at": { "type": "string", "format": "date-time" }
+  }
+}
