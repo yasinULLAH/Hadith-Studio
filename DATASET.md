@@ -1,5 +1,8 @@
 # Dataset Documentation & Data Dictionary
 
+> **📦 Dec 2026:** the generated dataset exports (`data/islamic_urdu_books.sqlite3.gz`, `export/hadith/book-*.jsonl`) moved to the [data-v1 release](../../releases/tag/data-v1) and out of Git LFS. Re-run the export modules to regenerate them locally.
+
+
 This document describes the structure, schemas, coverage notes, and citation guidelines for the **Hadith Studio** multilingual corpus.
 
 ---
